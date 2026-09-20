@@ -100,7 +100,7 @@ public class StartingWeapons : MonoBehaviour
         //Story 6
         new string[] { "Newspaper", "Flamethrower", "Victory streak" },
 
-        new string[] { "Adrenaline", "Sidearm", "Smoke" },
+        new string[] { "Adrenaline", "Sidearm", "Smoke", "Poison" },
         new string[] { "Teeth", "Mallet", "Hat" },
         new string[] { "Airbag", "Rock", "Throwing knife" },
         new string[] { "Scissors", "Paper", "Mountain" },

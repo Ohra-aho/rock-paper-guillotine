@@ -194,12 +194,12 @@ public class StoryController : MonoBehaviour
         new string[] { "Was it worth it? 12" },
 
         //Story 1
-        new string[] { "Whoah... The Shadow of Gial in the flesh. 11", "I almost rooted for you, but I guess life has a price in the end.", "Shame. 4", " Reading about your heists was quite entertaining.", "This should be interesting." },
+        new string[] { "Whoah... The Shadow of Gial in the flesh. 11", "I almost rooted for you, but I guess life has a price in the end.", "Shame. 4", " Reading about your heists was quite entertaining." },
         
         //Abyssal twin 1
         new string[] { "You look terrible.", "No matter what, you didn't tell where your brother was. That's commendable.", "I would die to have that close relationship with my brother. 16" },
         new string[] { "No last meal, no talk, no nothing. 1", "Strange fella, you are. Strange one indeed. 1" },
-        new string[] { "Oh. I was wondering, if you would end up here.", " What happened to that other one? 5", "That case about the statue. Few years in prison? 5", "It's interesting, how one child can change ones fate.", "Regardless. Shall we? 17" },
+        new string[] { "Oh. I was wondering, if you would end up here.", " What happened to that other one? 5", "Few years in prison? 5", "It's interesting, how one child can change ones fate." },
         //Abyssal twin 2
         new string[] { "Abyssal twins and only half left.", "Your sister did ok.", "Lets see if you can crack this last problem. 15" },
         new string[] { "Hello. 3", " I have read about your case. A bit boring, if you ask me.", "Still can't remember why you killed them? 5", "Well I doubt I will remember you either. 16" },
@@ -215,7 +215,7 @@ public class StoryController : MonoBehaviour
         new string[] { "Hello. 3", "You know. I never got my money back.", "I will enjoy this. 16" },
 
         //Story 3
-        new string[] { "You don't look that shady to me. But that might just be a boon in your line of work.", "Please, tell me. Are they planning something? 5", "I will take that secret to the grave, I promise. 16" },
+        new string[] { "You don't look that shady to me. But that might just be a boon in your line of work.", "Please, tell me. Are they planning something? 5", "I will take the secret to the grave, I promise. 16" },
 
         new string[] { "Could you explain to me:", "How do you even betray a country? 5", "It is a landmass in the end. Dirt. How do you betray dirt? 10" },
         //new string[] { "Word, five letters, keywords being finality and end of the road.", "Think, think, think..", "Why do they make these so hard..." }, //Newspaper
@@ -229,7 +229,7 @@ public class StoryController : MonoBehaviour
         new string[] { "Those corpses never walked in the end.", "Did they? 11" },
         new string[] { "I have seen a quite may people here.", "But never someone as disgusting as you.", "They were children. 0" },
         new string[] { "You know, sometimes I thought it would be interesting to ask:", "How it felt? 5" },
-        new string[] { "For the Gore Lord you said. 11", "Sad to see fellow brother of faith ending up here. 7", "But lets end this as it should; with blood. 14" },
+        new string[] { "For the Gore Lord you said. 11", "Sad to see fellow brother of faith ending up here. 7", "But let's end this as it should; with blood. 14" },
         new string[] { "What are you so afraid of losing that you would do all those things just to end up here. 1" },
 
         //Story 5
@@ -244,7 +244,7 @@ public class StoryController : MonoBehaviour
         //Story 6
         new string[] { "Definiton for an identity theft has become quite broad.", "Yes, a large margin of what you wrote was never said, but still. 10", "Well, this you can quote however you like:", "I hope you have a fun game. 12" },
 
-        new string[] { "You know, sometimes I think about quitting this gig.", "But then I would not meet such nice people like you. 1" },
+        new string[] { "You know, sometimes I think about quitting this job.", "But then I would not meet such nice people like you. 1" },
         new string[] { "Don't worry, the tax payers didn't pay for this.", "I built this myself. 16" },
         new string[] { "Hmm... I never understood those numbers.", "Was it code? Was it key? 5", " Actually, do not tell me. 3", " It's funnier to keep on guessing." },
         new string[] { "I saw the picture in a newspaper.", "That was an impressive feat of logistics. You should have been a truck driver. 9" },
@@ -267,11 +267,11 @@ public class StoryController : MonoBehaviour
         new string[] {  "Hush now. 12", "I believe you to be innosent for this. I really do. 12", "But I also believed the last one. 11" },
 
         //Story 9
-        new string[] {  "Sometimes I wonder why they bother with the trials and all when people start dying. 1", "The officers should have just executed you after you gunned one of them down. 1", "Well, at least I get something out of this. 7" },
+        new string[] {  "Sometimes I wonder why they bother with the trials when people start dying. 1", "The officers should have just executed you after you gunned one of them down. 1", "Well, at least I get something out of this. 7" },
 
-        new string[] {  "Ok. This is refreshing.", "A basic barfight.", " I will drink to your memory, my firend. 12" },
-        new string[] {  "..As dawn rises we shall envelope ourselves into dusk..", "Oh, sorry. I lost myself to your works.", "Let's make their value go up." }, //Runot
-        new string[] {  "Well, another spy. It has been awile.", "Let's see if you dragged some of our officals down with you.", "This might actually be somewhat effective assasination tactic. 10" },
+        new string[] {  "Ok. This is refreshing.", "A basic barfight.", "I will drink to your memory, my firend. 12" },
+        new string[] {  "..As dawn rises we shall envelope ourselves into dusk.. 19", "Oh, sorry. I lost myself to your works.", "Let's make their value go up. 12" }, //Runot
+        new string[] {  "Well, another spy. It has been awhile.", "Let's see if you dragged some of our officals down with you.", "This might actually be somewhat effective assasination tactic. 10" },
         
         //Story 10
         new string[] {  "Well this is a first.", "Did you paralyze them or something? 5", "Heh... I guess you should not give those coppers a reason.", "And it's not like I ever needed one." },
@@ -321,7 +321,7 @@ public class StoryController : MonoBehaviour
         
         new string[] {  "A kiosk, really? 5" },
         new string[] {  "I don't care." },
-        new string[] {  "Heh. And they still let me do the honors. 12", "Didn't know I was included under an assault of an officer. 10" },
+        new string[] {  "Heh. And they still let me do the honors. 12", "Didn't know I was included under \"an assault of an officer\". 10" },
         new string[] {  "All that money and you chose to make more. 1", "Have you any idea how many innocent souls ended up to streets just because of that substance? 1" },
 
         //Story 14
