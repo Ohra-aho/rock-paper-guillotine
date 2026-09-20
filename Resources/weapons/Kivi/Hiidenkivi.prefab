@@ -117,10 +117,11 @@ MonoBehaviour:
   damage: 0
   armor: 0
   name: Glacial erratic
-  description: After use, +3 HP until the end of the fight.
+  description: After use, +3 HP until the end of the fight and self-destructs.
   sprite: {fileID: 21300000, guid: ad6e9e11aa93f2a41b0802c24bc21b29, type: 3}
   tiers: []
   tier: 0
+  prize: 0
   toughness: 0
   first_turn:
     m_PersistentCalls:

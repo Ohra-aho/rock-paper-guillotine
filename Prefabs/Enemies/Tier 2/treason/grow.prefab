@@ -101,13 +101,14 @@ MonoBehaviour:
   type: 1
   og_type: 0
   damage: 1
-  armor: 1
+  armor: 0
   name: Grow
   description: If wins, removes up to 2 debuffs from your inventory and gains +1
     damage to all other weapons and heals 1 for each debuff removed.
   sprite: {fileID: 21300000, guid: 6f31ba2285f7dce4785e7922ed7a0559, type: 3}
   tiers: []
   tier: 0
+  prize: 0
   toughness: 0
   first_turn:
     m_PersistentCalls:

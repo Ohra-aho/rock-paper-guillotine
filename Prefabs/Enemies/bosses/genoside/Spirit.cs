@@ -38,9 +38,9 @@ public class Spirit : MonoBehaviour
 	{
 		List<int> indexes = new List<int>();
 		List<Weapon> weapons = GetComponent<Weapon>().opponent.player_owner.GetWeapons();
-		if(weapons.Count > 3)
+		if(weapons.Count > 2)
 		{
-			for(int i = 0; i < 3; i++)
+			for(int i = 0; i < 2; i++)
 			{
 				int index = Random.Range(0, weapons.Count);
 				while(indexes.Contains(index))
@@ -49,7 +49,7 @@ public class Spirit : MonoBehaviour
 				}
 				indexes.Add(index);
 			}
-		} else if(weapons.Count <= 3)
+		} else if(weapons.Count <= 2)
 		{
 			for(int i = 0; i < weapons.Count; i++)
 			{

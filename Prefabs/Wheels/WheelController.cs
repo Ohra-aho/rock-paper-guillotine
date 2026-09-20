@@ -15,7 +15,7 @@ public class WheelController : MonoBehaviour
     {
         if(!MC.CompareState(MainController.State.re_arming) && !MC.CompareState(MainController.State.favourite_pick))
         {
-            MC.SetNewState(MainController.State.re_arming);
+            //MC.SetNewState(MainController.State.re_arming);
         }
     }
 

@@ -58669,7 +58669,7 @@ MonoBehaviour:
   interactable: 1
   individual_interactable: 1
   manual: 0
-  usable_states: 0200000004000000
+  usable_states: 04000000
 --- !u!212 &2018902157
 SpriteRenderer:
   m_ObjectHideFlags: 0

@@ -102,11 +102,12 @@ MonoBehaviour:
   damage: 2
   armor: 0
   name: Cacophony
-  description: "After use, 3 of your weapons become \u201Duseless\u201D and will
+  description: "After use, 2 of your weapons become \u201Duseless\u201D and will
     give Grind 2 points after use. This lasts for one turn."
   sprite: {fileID: 21300000, guid: 7d0c2d450f4aa1944b9daaf633701f99, type: 3}
   tiers: []
   tier: 0
+  prize: 0
   toughness: 0
   first_turn:
     m_PersistentCalls:

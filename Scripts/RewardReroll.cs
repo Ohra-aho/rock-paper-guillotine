@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class RewardReroll : MonoBehaviour
@@ -13,6 +14,16 @@ public class RewardReroll : MonoBehaviour
     {
         MC = GameObject.Find("EventSystem").GetComponent<MainController>();
     }
+
+	private void Update() {
+		if(!unlocked || used)
+		{
+			GetComponent<NonUIButton>().interactable = false;
+		} else
+		{
+			GetComponent<NonUIButton>().interactable = true;
+		}
+	}
 
     public void Reroll()
     {

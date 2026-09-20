@@ -97,7 +97,7 @@ MonoBehaviour:
   player_owner: {fileID: 0}
   player: 0
   opponent: {fileID: 0}
-  penetrating: 0
+  penetrating: 1
   draw_winner: 0
   spammable: 0
   type: 1
@@ -105,13 +105,14 @@ MonoBehaviour:
   damage: 1
   armor: 0
   name: Gladiator mark
-  description: If you draw with any weapon, deals 1 damage to both.
+  description: If you draw with any weapon, deals 1 damage to both. Pierces armor.
   sprite: {fileID: 21300000, guid: cc839e77f95e47f4ca10331337029c30, type: 3}
   tiers:
   - {fileID: 21300000, guid: 97b5b00782b0b474fa59e2cb07562f1a, type: 3}
   - {fileID: 21300000, guid: 3a240671df9813341b93bf5e6caeb7eb, type: 3}
   - {fileID: 21300000, guid: 4bfec1fcc837111449725ed56728ceac, type: 3}
   tier: 0
+  prize: 0
   toughness: 0
   first_turn:
     m_PersistentCalls:

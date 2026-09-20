@@ -31,16 +31,16 @@ public class StartButton : MonoBehaviour
     private string[] forfeit_barks =
     {
         "Suit yourself.",
-        "Oh... Sorry about that. 3",
+        "Oh... Sorry about that.",
         "Pathetic",
         "What's the rush? 5",
-        "If you insist. 3",
+        "If you insist.",
         "Won't even go down fighting?",
-        "Pity. 3",
+        "Pity. 4",
         "Have peace. 1",
         "Why give up? 5",
         "Going already?",
-        "Can't even have fun with you people. 3"
+        "Can't even have fun with you people."
     };
     private string executioner_forfeit = "See you soon.";
 
