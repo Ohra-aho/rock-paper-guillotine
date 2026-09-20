@@ -77,21 +77,24 @@ public class InventoryMenu : MonoBehaviour
 					
 					for(int i = 0; i < weapons.Count; i++)
 					{
-						switch(weapons[i].GetComponent<Weapon>().og_type)
+						if(weapons[i] != null) 
 						{
-							case MainController.Choise.kivi: rocks.Add(weapons[i]); break;
-							case MainController.Choise.paperi: papers.Add(weapons[i]); break;
-							case MainController.Choise.sakset: scissors.Add(weapons[i]); break;
-							case MainController.Choise.voittamaton: unbeatables.Add(weapons[i]); break;
-							case MainController.Choise.useless: 
-								if(weapons[i].GetComponent<Weapon>().name != "Weakness" && weapons[i].GetComponent<Weapon>().name != "Poison" && weapons[i].GetComponent<Weapon>().name != "Bleed")
-								{
-									useless.Add(weapons[i]); 
-								} else
-								{
-									debuffs.Add(weapons[i]);
-								}
-							break;
+							switch(weapons[i].GetComponent<Weapon>().og_type)
+							{
+								case MainController.Choise.kivi: rocks.Add(weapons[i]); break;
+								case MainController.Choise.paperi: papers.Add(weapons[i]); break;
+								case MainController.Choise.sakset: scissors.Add(weapons[i]); break;
+								case MainController.Choise.voittamaton: unbeatables.Add(weapons[i]); break;
+								case MainController.Choise.useless: 
+									if(weapons[i].GetComponent<Weapon>().name != "Weakness" && weapons[i].GetComponent<Weapon>().name != "Poison" && weapons[i].GetComponent<Weapon>().name != "Bleed")
+									{
+										useless.Add(weapons[i]); 
+									} else
+									{
+										debuffs.Add(weapons[i]);
+									}
+								break;
+							}	
 						}
 					}
 					
