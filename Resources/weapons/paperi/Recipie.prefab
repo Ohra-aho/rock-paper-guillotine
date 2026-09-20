@@ -205,8 +205,8 @@ MonoBehaviour:
   - What are you cooking up?
   - Little hard to make work, but effective when it triggers. 9
   - You have a favourite food?
-  executioner_comment: 
-  favourite: 
+  executioner_comment: Let's break the machine.
+  favourite: At least it didn't overload.
   dont_load: 0
   token: 0
 --- !u!114 &2737496747128900489

@@ -109,6 +109,7 @@ MonoBehaviour:
   sprite: {fileID: 21300000, guid: d82dd31bf21591842a819b9641b2543d, type: 3}
   tiers: []
   tier: 0
+  prize: 1
   toughness: 0
   first_turn:
     m_PersistentCalls:
@@ -215,7 +216,7 @@ MonoBehaviour:
   used_this_game: 0
   pick_barks: []
   executioner_comment: 
-  favourite: 
+  favourite: You never saw you were tricked.
   dont_load: 0
   token: 0
 --- !u!114 &-1370091643545174471

@@ -104,13 +104,12 @@ MonoBehaviour:
   og_type: 0
   damage: 1
   armor: 0
-  real_damage: 0
-  real_armor: 0
   name: Boomerang
   description: After use, deals 1 damage, gives you a copy of itself self-destructs.
   sprite: {fileID: 21300000, guid: e2eeec3f1ba5cc746820663cb3a439f7, type: 3}
   tiers: []
   tier: 0
+  toughness: 0
   first_turn:
     m_PersistentCalls:
       m_Calls: []
@@ -222,10 +221,16 @@ MonoBehaviour:
   on_death:
     m_PersistentCalls:
       m_Calls: []
+  any_equip:
+    m_PersistentCalls:
+      m_Calls: []
   used_this_game: 0
-  pick_barks: []
-  executioner_comment: 
-  favourite: 
+  pick_barks:
+  - Let the spamming begin.
+  executioner_comment: I can combo that with a lot  of things.
+  favourite: It is an okay finisher.
+  dont_load: 0
+  token: 0
 --- !u!114 &8046109909000621213
 MonoBehaviour:
   m_ObjectHideFlags: 0

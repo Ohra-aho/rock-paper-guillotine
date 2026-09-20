@@ -214,8 +214,8 @@ MonoBehaviour:
   used_this_game: 0
   pick_barks:
   - Yeah. Sure. Just throw your weapons away.
-  executioner_comment: 
-  favourite: 
+  executioner_comment: Neat...
+  favourite: You could at least humored me.
   dont_load: 0
   token: 0
 --- !u!114 &3174986441044653427

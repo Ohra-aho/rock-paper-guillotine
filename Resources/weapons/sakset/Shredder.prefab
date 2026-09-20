@@ -211,9 +211,10 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   used_this_game: 0
-  pick_barks: []
-  executioner_comment: 
-  favourite: 
+  pick_barks:
+  - You will propably surprise us both.
+  executioner_comment: I will tear it all apart.
+  favourite: Rip and tear and now it is done.
   dont_load: 0
   token: 0
 --- !u!114 &-6169268825566707884

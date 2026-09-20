@@ -25,6 +25,7 @@ public class Weapon : MonoBehaviour
     public Sprite sprite;
 	[HideInInspector] public List<Sprite> tiers = new List<Sprite>();
 	public int tier = 0;
+	public bool prize = false;
 
 	[HideInInspector] public int toughness = 0; 
 

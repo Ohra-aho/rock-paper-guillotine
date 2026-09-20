@@ -107,6 +107,7 @@ MonoBehaviour:
   sprite: {fileID: 21300000, guid: 47a4a441b0018e4409e1f356f0eab32a, type: 3}
   tiers: []
   tier: 0
+  toughness: 0
   first_turn:
     m_PersistentCalls:
       m_Calls: []
@@ -214,9 +215,10 @@ MonoBehaviour:
   - All the possible papers, and that's what you go with? 17
   - Just a tank, through and through.
   - I hope that's just an early pick.
-  executioner_comment: 
-  favourite: 
+  executioner_comment: One free HP.
+  favourite: You could have just gotten rid of that. I don't get you. 17
   dont_load: 1
+  token: 0
 --- !u!114 &2484647238378204995
 MonoBehaviour:
   m_ObjectHideFlags: 0

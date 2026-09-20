@@ -101,13 +101,12 @@ MonoBehaviour:
   og_type: 0
   damage: 1
   armor: 0
-  real_damage: 0
-  real_armor: 0
   name: Joker
   description: After use, self-destructs.
   sprite: {fileID: 21300000, guid: a162f9c5d17c4e14585b27a1938a0c06, type: 3}
   tiers: []
   tier: 0
+  toughness: 0
   first_turn:
     m_PersistentCalls:
       m_Calls: []
@@ -195,11 +194,17 @@ MonoBehaviour:
   on_death:
     m_PersistentCalls:
       m_Calls: []
+  any_equip:
+    m_PersistentCalls:
+      m_Calls: []
   used_this_game: 0
   pick_barks:
   - Funny you shoud pick that.
-  executioner_comment: 
-  favourite: 
+  - One safe turn.
+  executioner_comment: I guess the joke is on me now.
+  favourite: Waste. 19
+  dont_load: 0
+  token: 0
 --- !u!114 &3603452539436064434
 MonoBehaviour:
   m_ObjectHideFlags: 0

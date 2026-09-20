@@ -99,7 +99,7 @@ MonoBehaviour:
   penetrating: 0
   draw_winner: 0
   spammable: 0
-  type: 0
+  type: 1
   og_type: 0
   damage: 1
   armor: 0
@@ -109,6 +109,7 @@ MonoBehaviour:
   sprite: {fileID: 21300000, guid: 026997e2acceda9469980db2cc2f9e09, type: 3}
   tiers: []
   tier: 0
+  prize: 1
   toughness: 0
   first_turn:
     m_PersistentCalls:
@@ -203,7 +204,7 @@ MonoBehaviour:
   used_this_game: 0
   pick_barks: []
   executioner_comment: 
-  favourite: 
+  favourite: You could have done some real good, but no.
   dont_load: 0
   token: 0
 --- !u!114 &-5020577489463505278

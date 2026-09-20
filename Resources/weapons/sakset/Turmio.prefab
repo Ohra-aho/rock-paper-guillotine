@@ -103,13 +103,12 @@ MonoBehaviour:
   og_type: 0
   damage: 2
   armor: 0
-  real_damage: 0
-  real_armor: 0
   name: Ruin
   description: After use, deals 1 damage to you and the enemy.
   sprite: {fileID: 21300000, guid: f3e671672bb5ff344a1199889639a05f, type: 3}
   tiers: []
   tier: 1
+  toughness: 0
   first_turn:
     m_PersistentCalls:
       m_Calls: []
@@ -209,11 +208,17 @@ MonoBehaviour:
   on_death:
     m_PersistentCalls:
       m_Calls: []
+  any_equip:
+    m_PersistentCalls:
+      m_Calls: []
   used_this_game: 0
   pick_barks:
-  - That was one of my earliest creations actually.
-  executioner_comment: 
-  favourite: 
+  - That was one of my earliest creations actually. 1
+  - Certain death... To both.
+  executioner_comment: You can say that again.
+  favourite: More blood on the blades. 15
+  dont_load: 0
+  token: 0
 --- !u!114 &4253422903725897790
 MonoBehaviour:
   m_ObjectHideFlags: 0

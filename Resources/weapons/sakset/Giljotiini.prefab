@@ -106,7 +106,7 @@ MonoBehaviour:
   description: If loses or draws, you die.
   sprite: {fileID: 21300000, guid: 95c188f7ff3d0a84cad5273e299936e7, type: 3}
   tiers: []
-  tier: 1
+  tier: 0
   toughness: 0
   first_turn:
     m_PersistentCalls:
@@ -213,8 +213,9 @@ MonoBehaviour:
   used_this_game: 0
   pick_barks:
   - Honest and true. One choise, one chance.
-  executioner_comment: 
-  favourite: 
+  - I hope you really use that. Not just while it is "unbeatable".
+  executioner_comment: I have waited for you.
+  favourite: I... 4
   dont_load: 0
   token: 0
 --- !u!114 &2529801539375396388

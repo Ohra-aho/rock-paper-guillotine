@@ -108,6 +108,7 @@ MonoBehaviour:
   sprite: {fileID: 21300000, guid: 1131c617e6e1c4a43817f2d8b6d26db2, type: 3}
   tiers: []
   tier: 0
+  toughness: 0
   first_turn:
     m_PersistentCalls:
       m_Calls: []
@@ -200,10 +201,12 @@ MonoBehaviour:
       m_Calls: []
   used_this_game: 0
   pick_barks:
-  - 'Unstopabble force meets imovable object. '
-  executioner_comment: 
-  favourite: 
+  - 'Unstopabble force meets immovable object. '
+  - Let's see how long you stay ahead.
+  executioner_comment: Less dead weapons.
+  favourite: I get it.
   dont_load: 0
+  token: 0
 --- !u!114 &-1840290319814650153
 MonoBehaviour:
   m_ObjectHideFlags: 0

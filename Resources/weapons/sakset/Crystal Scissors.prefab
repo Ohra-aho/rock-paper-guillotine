@@ -212,9 +212,11 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   used_this_game: 0
-  pick_barks: []
-  executioner_comment: 
-  favourite: 
+  pick_barks:
+  - Couple one of shots.
+  - Few chips with that and then it is chip damage.
+  executioner_comment: I will tear them apart.
+  favourite: You made it surprisingly effective.
   dont_load: 0
   token: 0
 --- !u!114 &8052938824773061975

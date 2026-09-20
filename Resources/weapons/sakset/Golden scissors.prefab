@@ -99,15 +99,15 @@ MonoBehaviour:
   draw_winner: 0
   spammable: 0
   type: 2
+  og_type: 0
   damage: 1
   armor: 0
-  real_damage: 0
-  real_armor: 0
   name: Golden scissors
   description: All weapons have always at least 1 point.
   sprite: {fileID: 21300000, guid: 92b0d53570d76e9448ea79c51ed2a80d, type: 3}
   tiers: []
   tier: 0
+  toughness: 0
   first_turn:
     m_PersistentCalls:
       m_Calls: []
@@ -180,6 +180,12 @@ MonoBehaviour:
   eachTurn:
     m_PersistentCalls:
       m_Calls: []
+  damage_modifier:
+    m_PersistentCalls:
+      m_Calls: []
+  heal_modifier:
+    m_PersistentCalls:
+      m_Calls: []
   unequipped:
     m_PersistentCalls:
       m_Calls: []
@@ -189,11 +195,18 @@ MonoBehaviour:
   on_death:
     m_PersistentCalls:
       m_Calls: []
+  any_equip:
+    m_PersistentCalls:
+      m_Calls: []
   used_this_game: 0
-  pick_barks: []
-  executioner_comment: 
-  favourite: 
-  damage_soft_cap: 7
+  pick_barks:
+  - Yeah, just skip the first parts of you build.
+  - I never liked the art on that.
+  - I actually didn't test that a lot. 1
+  executioner_comment: Hehe. The long overdue testing.
+  favourite: Heh. Rich kid... 16
+  dont_load: 0
+  token: 0
 --- !u!114 &6735585248747491916
 MonoBehaviour:
   m_ObjectHideFlags: 0

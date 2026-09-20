@@ -214,9 +214,11 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   used_this_game: 0
-  pick_barks: []
-  executioner_comment: 
-  favourite: 
+  pick_barks:
+  - Weapon for the cornered.
+  - Weak, but reliable.
+  executioner_comment: I think it's good that they outlawed these.
+  favourite: I guess you just like trinkets.
   dont_load: 0
   token: 0
 --- !u!114 &1895750179673793303

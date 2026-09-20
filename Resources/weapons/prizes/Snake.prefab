@@ -98,15 +98,16 @@ MonoBehaviour:
   penetrating: 0
   draw_winner: 0
   spammable: 0
-  type: 2
+  type: 0
   og_type: 0
   damage: 1
   armor: 0
   name: Snake
-  description: At the beginning of each fight, removes one Poison from your inventory.
+  description: At the beginning of each fight, removes 1 Poison from your inventory.
   sprite: {fileID: 21300000, guid: 4602963c410749e41b95fa808f894485, type: 3}
   tiers: []
   tier: 0
+  prize: 1
   toughness: 0
   first_turn:
     m_PersistentCalls:
@@ -201,7 +202,7 @@ MonoBehaviour:
   used_this_game: 0
   pick_barks: []
   executioner_comment: 
-  favourite: 
+  favourite: Cute.
   dont_load: 0
   token: 0
 --- !u!114 &-7219122627726181007

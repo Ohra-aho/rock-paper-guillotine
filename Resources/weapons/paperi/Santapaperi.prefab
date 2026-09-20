@@ -108,6 +108,7 @@ MonoBehaviour:
   sprite: {fileID: 21300000, guid: ca2d1ea240ac7dc4a8f436e93441a84c, type: 3}
   tiers: []
   tier: 0
+  toughness: 0
   first_turn:
     m_PersistentCalls:
       m_Calls: []
@@ -191,9 +192,10 @@ MonoBehaviour:
   - Maybe carving tools would be more accurate.
   - From health to offence.
   - Bit of a dull pick. Effective, but dull.
-  executioner_comment: 
-  favourite: 
+  executioner_comment: Why complicate things. Rocks are good.
+  favourite: Come back was always real.
   dont_load: 0
+  token: 0
 --- !u!114 &2715692804178075999
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -246,6 +248,8 @@ MonoBehaviour:
   destructive: 0
   heal_disabler: 0
   stackable: 0
+  visible_buff: 0
+  visible_debuff: 0
 --- !u!114 &5330278861995227741
 MonoBehaviour:
   m_ObjectHideFlags: 0

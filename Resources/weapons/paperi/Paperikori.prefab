@@ -207,8 +207,8 @@ MonoBehaviour:
   - Might be an ok payoff. 17
   - Let's see if you are a hoarder or not. 1
   - The mechanism for that was annoying to make.
-  executioner_comment: 
-  favourite: 
+  executioner_comment: Let's just find the Ender.
+  favourite: Spamming the same thing over and over is always fun. 17
   dont_load: 0
   token: 0
 --- !u!114 &-732074612584006314
@@ -263,6 +263,8 @@ MonoBehaviour:
   destructive: 0
   heal_disabler: 0
   stackable: 0
+  visible_buff: 0
+  visible_debuff: 0
 --- !u!114 &-4969264796874221006
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -108,6 +108,7 @@ MonoBehaviour:
   sprite: {fileID: 21300000, guid: b6412ea05ec4a1a4fa7d8880701590c2, type: 3}
   tiers: []
   tier: 0
+  prize: 1
   toughness: 0
   first_turn:
     m_PersistentCalls:
@@ -215,7 +216,7 @@ MonoBehaviour:
   pick_barks:
   - This should not be here.
   executioner_comment: 
-  favourite: 
+  favourite: Well you will love what come next.
   dont_load: 0
   token: 0
 --- !u!114 &-249106101545597668

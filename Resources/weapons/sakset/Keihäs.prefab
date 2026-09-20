@@ -100,15 +100,15 @@ MonoBehaviour:
   draw_winner: 0
   spammable: 0
   type: 2
+  og_type: 0
   damage: 1
   armor: 1
-  real_damage: 0
-  real_armor: 0
   name: Spear
   description: -1 to armor after use. Restores lost armor when not used.
   sprite: {fileID: 21300000, guid: 1727d2d2e374e3a47a6b626233268382, type: 3}
   tiers: []
   tier: 0
+  toughness: 0
   first_turn:
     m_PersistentCalls:
       m_Calls: []
@@ -208,12 +208,17 @@ MonoBehaviour:
   on_death:
     m_PersistentCalls:
       m_Calls: []
+  any_equip:
+    m_PersistentCalls:
+      m_Calls: []
   used_this_game: 0
   pick_barks:
   - A bit dull choise.
-  executioner_comment: ---
-  favourite: ---
-  damage_soft_cap: 7
+  - Safe but slow.
+  executioner_comment: At least I have to think a little.
+  favourite: Well that was a popular pick... in the dark ages.
+  dont_load: 0
+  token: 0
 --- !u!114 &-5265876101798179791
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -277,6 +282,9 @@ MonoBehaviour:
   reminder: 
   destructive: 0
   heal_disabler: 0
+  stackable: 0
+  visible_buff: 0
+  visible_debuff: 0
 --- !u!114 &8373210498749127311
 MonoBehaviour:
   m_ObjectHideFlags: 0

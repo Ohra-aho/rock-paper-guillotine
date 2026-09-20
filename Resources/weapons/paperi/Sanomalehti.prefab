@@ -107,6 +107,7 @@ MonoBehaviour:
   sprite: {fileID: 21300000, guid: 753faf83cfdcdea40b9535c2095501c5, type: 3}
   tiers: []
   tier: 0
+  toughness: 0
   first_turn:
     m_PersistentCalls:
       m_Calls: []
@@ -215,9 +216,10 @@ MonoBehaviour:
     Then I found a fly in my coffee.
   - It is good to stay informed.
   - From information to mostly entertainment.
-  executioner_comment: 
-  favourite: 
+  executioner_comment: Let's swat some bugs.
+  favourite: 'Unga bunga I guess. Each to their own. '
   dont_load: 0
+  token: 0
 --- !u!114 &-6143591333916454339
 MonoBehaviour:
   m_ObjectHideFlags: 0

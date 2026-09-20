@@ -108,6 +108,7 @@ MonoBehaviour:
   sprite: {fileID: 21300000, guid: 07d02b3fc8e2c734080aadc765d1fb19, type: 3}
   tiers: []
   tier: 0
+  toughness: 0
   first_turn:
     m_PersistentCalls:
       m_Calls: []
@@ -189,9 +190,11 @@ MonoBehaviour:
   used_this_game: 0
   pick_barks:
   - Could anyone actually die from a paper cuts?
-  executioner_comment: 
-  favourite: 
+  - Papers are not that strong without that.
+  executioner_comment: Papers always laked a true identity.
+  favourite: The most bland buffer? Really? 5
   dont_load: 0
+  token: 0
 --- !u!114 &2715692804178075999
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -244,6 +247,8 @@ MonoBehaviour:
   destructive: 0
   heal_disabler: 0
   stackable: 0
+  visible_buff: 0
+  visible_debuff: 0
 --- !u!114 &6881115892157218613
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -121,6 +121,7 @@ MonoBehaviour:
   sprite: {fileID: 21300000, guid: adb08b2bcba747f4b89de82783c6d35a, type: 3}
   tiers: []
   tier: 0
+  toughness: 0
   first_turn:
     m_PersistentCalls:
       m_Calls: []
@@ -225,10 +226,12 @@ MonoBehaviour:
       m_Calls: []
   used_this_game: 0
   pick_barks:
-  - Enough to end some fight outright
-  executioner_comment: 
-  favourite: 
+  - Enough to end some fights outright
+  - Use that well.
+  executioner_comment: One strike and it's done. And nothing felt any different.
+  favourite: You never get to use that now.
   dont_load: 0
+  token: 0
 --- !u!114 &3174986441044653427
 MonoBehaviour:
   m_ObjectHideFlags: 0

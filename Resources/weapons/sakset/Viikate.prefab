@@ -103,14 +103,13 @@ MonoBehaviour:
   og_type: 0
   damage: 1
   armor: 0
-  real_damage: 0
-  real_armor: 0
   name: Sithe
   description: Whenever one of your weapons is destroyed, +2 damage until the end
     of the fight.
   sprite: {fileID: 21300000, guid: 582f8d9e69c65f84b897ddda466beea5, type: 3}
   tiers: []
   tier: 0
+  toughness: 0
   first_turn:
     m_PersistentCalls:
       m_Calls: []
@@ -186,11 +185,17 @@ MonoBehaviour:
   on_death:
     m_PersistentCalls:
       m_Calls: []
+  any_equip:
+    m_PersistentCalls:
+      m_Calls: []
   used_this_game: 0
   pick_barks:
   - The Reaper comes knocking.
-  executioner_comment: 
-  favourite: 
+  - Have fun with that.
+  executioner_comment: Hi old friend.
+  favourite: Mine as well. 12
+  dont_load: 0
+  token: 0
 --- !u!114 &606049651646200694
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -254,6 +259,9 @@ MonoBehaviour:
   reminder: 
   destructive: 0
   heal_disabler: 0
+  stackable: 0
+  visible_buff: 0
+  visible_debuff: 0
 --- !u!114 &-5784380176329071597
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -202,9 +202,9 @@ MonoBehaviour:
       m_Calls: []
   used_this_game: 0
   pick_barks:
-  - You will run out of weapons with that one.
-  executioner_comment: 
-  favourite: 
+  - Always some value.
+  executioner_comment: Why I want to speed things up?
+  favourite: A true warrior.
   dont_load: 0
   token: 0
 --- !u!114 &-1488876996524214490

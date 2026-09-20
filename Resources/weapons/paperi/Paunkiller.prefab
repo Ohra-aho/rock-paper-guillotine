@@ -109,6 +109,7 @@ MonoBehaviour:
   sprite: {fileID: 21300000, guid: 16e0e73c85f760643a139fa06ada8014, type: 3}
   tiers: []
   tier: 0
+  toughness: 0
   first_turn:
     m_PersistentCalls:
       m_Calls: []
@@ -192,9 +193,10 @@ MonoBehaviour:
   - 'That''s some strong stuff. '
   - You know what they use in the military?
   - Not many people use that.
-  executioner_comment: 
-  favourite: 
+  executioner_comment: Yeah... That wouldn't mix well with alcohol.
+  favourite: It is good to see someone recless.
   dont_load: 0
+  token: 0
 --- !u!114 &5235243321378818865
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -273,6 +275,8 @@ MonoBehaviour:
   destructive: 0
   heal_disabler: 0
   stackable: 0
+  visible_buff: 0
+  visible_debuff: 0
 --- !u!114 &-3592314790785032549
 MonoBehaviour:
   m_ObjectHideFlags: 0

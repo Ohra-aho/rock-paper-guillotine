@@ -104,12 +104,13 @@ MonoBehaviour:
   damage: 1
   armor: 0
   name: Corruption
-  description: If not equipped, one of your weapons becomes useless at the start
-    of each fight until it is used. After use, next weapon used gains +1 damage,
-    but is returned to your inventory.
+  description: If not equipped, one of your weapons becomes "useless" at the start
+    of each fight until used. After use, next weapon used gains +1 damage, but is
+    returned to your inventory.
   sprite: {fileID: 21300000, guid: b747a529ba261684b9b3b5eac8ddb063, type: 3}
   tiers: []
   tier: 0
+  prize: 1
   toughness: 0
   first_turn:
     m_PersistentCalls:
@@ -216,7 +217,7 @@ MonoBehaviour:
   used_this_game: 0
   pick_barks: []
   executioner_comment: 
-  favourite: 
+  favourite: Corrupt must be put down.
   dont_load: 0
   token: 0
 --- !u!114 &3775377076240939114

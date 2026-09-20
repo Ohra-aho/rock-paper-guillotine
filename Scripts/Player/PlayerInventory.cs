@@ -129,26 +129,33 @@ public class PlayerInventory : MonoBehaviour
 			for(int i = 0; i < loaded_weapons[0].Length; i++)
 			{
 				string folder = "";
-				switch(loaded_weapons[0][i].type)
+				if(loaded_weapons[0][i].prize)
 				{
-					case "kivi": folder += "Kivi"; break;
-					case "paperi": folder += "paperi"; break;
-					case "sakset": folder += "sakset"; break;
-					case "useless": folder += "hyödytön"; break;
-					case "voittamaton": folder += "voittamaton"; break;
-				}
-				switch(loaded_weapons[0][i].name)
+					folder += "prizes";
+				} else
 				{
-					case "Bleed": folder += "/Debuffs"; break;
-					case "Dept": folder += "/Debuffs"; break;
-					case "Poison": folder += "/Debuffs"; break;
-					case "Authority": folder += "/eldritch power"; break;
-					case "immortality": folder += "/eldritch power"; break;
-					case "Strength": folder += "/eldritch power"; break;
-					case "Mercy": folder += "/miracle"; break;
-					case "Sanctuary": folder += "/miracle"; break;
-					case "Smite": folder += "/miracle"; break;
+					switch(loaded_weapons[0][i].type)
+					{
+						case "kivi": folder += "Kivi"; break;
+						case "paperi": folder += "paperi"; break;
+						case "sakset": folder += "sakset"; break;
+						case "useless": folder += "hyödytön"; break;
+						case "voittamaton": folder += "voittamaton"; break;
+					}
+					switch(loaded_weapons[0][i].name)
+					{
+						case "Bleed": folder += "/Debuffs"; break;
+						case "Dept": folder += "/Debuffs"; break;
+						case "Poison": folder += "/Debuffs"; break;
+						case "Authority": folder += "/eldritch power"; break;
+						case "immortality": folder += "/eldritch power"; break;
+						case "Strength": folder += "/eldritch power"; break;
+						case "Mercy": folder += "/miracle"; break;
+						case "Sanctuary": folder += "/miracle"; break;
+						case "Smite": folder += "/miracle"; break;
+					}
 				}
+				
 				folder += "/"+loaded_weapons[0][i].name;
 				GameObject weapon = Resources.Load<GameObject>("weapons/"+folder);
 				if(weapon != null)
@@ -163,25 +170,31 @@ public class PlayerInventory : MonoBehaviour
 			for(int i = 0; i < loaded_weapons[1].Length; i++)
 			{
 				string folder = "";
-				switch(loaded_weapons[1][i].type)
+				if(loaded_weapons[1][i].prize)
 				{
-					case "kivi": folder += "Kivi"; break;
-					case "paperi": folder += "paperi"; break;
-					case "sakset": folder += "sakset"; break;
-					case "useless": folder += "hyödytön"; break;
-					case "voittamaton": folder += "voittamaton"; break;
-				}
-				switch(loaded_weapons[1][i].name)
+					folder += "prizes";
+				} else
 				{
-					case "Bleed": folder += "/Debuffs"; break;
-					case "Dept": folder += "/Debuffs"; break;
-					case "Poison": folder += "/Debuffs"; break;
-					case "Authority": folder += "/eldritch power"; break;
-					case "Immortality": folder += "/eldritch power"; break;
-					case "Strength": folder += "/eldritch power"; break;
-					case "Mercy": folder += "/miracle"; break;
-					case "Sanctuary": folder += "/miracle"; break;
-					case "Smite": folder += "/miracle"; break;
+					switch(loaded_weapons[1][i].type)
+					{
+						case "kivi": folder += "Kivi"; break;
+						case "paperi": folder += "paperi"; break;
+						case "sakset": folder += "sakset"; break;
+						case "useless": folder += "hyödytön"; break;
+						case "voittamaton": folder += "voittamaton"; break;
+					}
+					switch(loaded_weapons[1][i].name)
+					{
+						case "Bleed": folder += "/Debuffs"; break;
+						case "Dept": folder += "/Debuffs"; break;
+						case "Poison": folder += "/Debuffs"; break;
+						case "Authority": folder += "/eldritch power"; break;
+						case "Immortality": folder += "/eldritch power"; break;
+						case "Strength": folder += "/eldritch power"; break;
+						case "Mercy": folder += "/miracle"; break;
+						case "Sanctuary": folder += "/miracle"; break;
+						case "Smite": folder += "/miracle"; break;
+					}
 				}
 				folder += "/"+loaded_weapons[1][i].name;
 				GameObject weapon = Resources.Load<GameObject>("weapons/"+folder);

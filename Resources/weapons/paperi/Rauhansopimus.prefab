@@ -111,6 +111,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 3a240671df9813341b93bf5e6caeb7eb, type: 3}
   - {fileID: 21300000, guid: 4bfec1fcc837111449725ed56728ceac, type: 3}
   tier: 0
+  toughness: 0
   first_turn:
     m_PersistentCalls:
       m_Calls: []
@@ -206,9 +207,10 @@ MonoBehaviour:
   - The very definition of stalling.
   - There will be no peace.
   - What is a peace treaty without a little extortion. 16
-  executioner_comment: 
-  favourite: 
+  executioner_comment: I never agreed on that. Not with anyone.
+  favourite: A fool till the end.
   dont_load: 0
+  token: 0
 --- !u!114 &5239540486493636854
 MonoBehaviour:
   m_ObjectHideFlags: 0

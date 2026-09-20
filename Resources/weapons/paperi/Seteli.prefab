@@ -107,6 +107,7 @@ MonoBehaviour:
   sprite: {fileID: 21300000, guid: ba18a203de1d47f4094e14ff0720dee4, type: 3}
   tiers: []
   tier: 0
+  toughness: 0
   first_turn:
     m_PersistentCalls:
       m_Calls:
@@ -202,9 +203,10 @@ MonoBehaviour:
   - Pocket change. That's all that is.
   - Remember to pay the boatman. 21
   - And they say crime doesn't pay. 16
-  executioner_comment: 
-  favourite: 
+  executioner_comment: My last paycheck.
+  favourite: Slow but steady. I get that.
   dont_load: 0
+  token: 0
 --- !u!114 &-773870869169075467
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -102,13 +102,12 @@ MonoBehaviour:
   og_type: 0
   damage: 1
   armor: 0
-  real_damage: 0
-  real_armor: 0
   name: Smoke
   description: After use, -1 damage to all enemy weapons for one turn.
   sprite: {fileID: 21300000, guid: 03bee612b201c464cb757217af0b96cc, type: 3}
   tiers: []
   tier: 0
+  toughness: 0
   first_turn:
     m_PersistentCalls:
       m_Calls: []
@@ -196,13 +195,18 @@ MonoBehaviour:
   on_death:
     m_PersistentCalls:
       m_Calls: []
+  any_equip:
+    m_PersistentCalls:
+      m_Calls: []
   used_this_game: 0
   pick_barks:
   - You sure you need training wheels? 5
   - Where are the mirrors?
   - More space to take risks.
-  executioner_comment: 111111111111111111111
-  favourite: 
+  executioner_comment: Damn I could use one right now.
+  favourite: I can open up some interesting combos, but I personally don't like stalling.
+  dont_load: 0
+  token: 0
 --- !u!114 &-6239510560893176992
 MonoBehaviour:
   m_ObjectHideFlags: 0

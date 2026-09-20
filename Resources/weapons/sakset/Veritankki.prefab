@@ -204,8 +204,9 @@ MonoBehaviour:
   used_this_game: 0
   pick_barks:
   - Make them bleed, so you can bleed more. Smart I guess.
-  executioner_comment: 
-  favourite: 
+  - They can't hurt you, if you just kill them you know. 17
+  executioner_comment: Time to take some risks. As if I had something to lose.
+  favourite: You had heart.
   dont_load: 0
   token: 0
 --- !u!114 &8947393005657488649

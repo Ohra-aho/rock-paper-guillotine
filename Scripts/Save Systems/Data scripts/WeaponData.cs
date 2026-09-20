@@ -14,6 +14,7 @@ public class WeaponData
 	public bool copy;
 	public string path;
 	public int special_token;
+	public bool prize = false;
 
     public WeaponData(Weapon weapon)
     {
@@ -32,6 +33,8 @@ public class WeaponData
 		if(weapon.GetComponent<HealthIncrease>()) health_increase = weapon.GetComponent<HealthIncrease>().amount;
 
         buffs = ExtractBuffInfo(weapon);
+		Debug.Log(weapon.prize);
+		prize = weapon.prize;
 		if(weapon.name.Contains("Copy")) copy = true;
 		if(weapon.special_token != null) special_token = weapon.special_token.Invoke();
     }

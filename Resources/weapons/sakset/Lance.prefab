@@ -100,10 +100,9 @@ MonoBehaviour:
   draw_winner: 0
   spammable: 0
   type: 2
+  og_type: 0
   damage: 1
   armor: 0
-  real_damage: 0
-  real_armor: 0
   name: Lance
   description: During the first turn, +1 damage and deals 1 damage after use. Pierces
     armor.
@@ -113,6 +112,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 3a240671df9813341b93bf5e6caeb7eb, type: 3}
   - {fileID: 21300000, guid: 4bfec1fcc837111449725ed56728ceac, type: 3}
   tier: 0
+  toughness: 0
   first_turn:
     m_PersistentCalls:
       m_Calls:
@@ -209,6 +209,12 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+  damage_modifier:
+    m_PersistentCalls:
+      m_Calls: []
+  heal_modifier:
+    m_PersistentCalls:
+      m_Calls: []
   unequipped:
     m_PersistentCalls:
       m_Calls: []
@@ -218,11 +224,17 @@ MonoBehaviour:
   on_death:
     m_PersistentCalls:
       m_Calls: []
+  any_equip:
+    m_PersistentCalls:
+      m_Calls: []
   used_this_game: 0
-  pick_barks: []
-  executioner_comment: 
-  favourite: 
-  damage_soft_cap: 7
+  pick_barks:
+  - That can be devastating.
+  - You seem like a no nonsense king of person.
+  executioner_comment: Win or draw and it is over.
+  favourite: So impatient... 4
+  dont_load: 0
+  token: 0
 --- !u!114 &1529892551586220731
 MonoBehaviour:
   m_ObjectHideFlags: 0

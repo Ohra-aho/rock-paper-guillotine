@@ -206,8 +206,8 @@ MonoBehaviour:
   - To wipe away the blood.
   - You should always keep one on you. Just in case. 9
   - Do you think anyone will cry for you?
-  executioner_comment: 
-  favourite: 
+  executioner_comment: It has been a long since I last cried.
+  favourite: Did you bring your own?
   dont_load: 0
   token: 0
 --- !u!114 &6873274728737089563

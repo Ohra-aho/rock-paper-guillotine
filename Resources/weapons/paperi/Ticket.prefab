@@ -109,6 +109,7 @@ MonoBehaviour:
   sprite: {fileID: 21300000, guid: 2daf240366991a740a5a4d05ecee6496, type: 3}
   tiers: []
   tier: 0
+  toughness: 0
   first_turn:
     m_PersistentCalls:
       m_Calls: []
@@ -201,10 +202,11 @@ MonoBehaviour:
       m_Calls: []
   used_this_game: 0
   pick_barks:
-  - 
-  executioner_comment: 
-  favourite: 
+  - You wan't more room for strategy? Well there you go.
+  executioner_comment: This is going to be fun.
+  favourite: Time to cash that in. 21
   dont_load: 0
+  token: 0
 --- !u!114 &-7712328934299092260
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -257,6 +259,8 @@ MonoBehaviour:
   destructive: 0
   heal_disabler: 0
   stackable: 0
+  visible_buff: 0
+  visible_debuff: 0
 --- !u!114 &5107342651325962250
 MonoBehaviour:
   m_ObjectHideFlags: 0

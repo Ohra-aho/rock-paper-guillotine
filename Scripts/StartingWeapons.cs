@@ -13,6 +13,7 @@ public class StartingWeapons : MonoBehaviour
         all_weapons.AddRange(Resources.LoadAll<GameObject>("weapons/paperi"));
         all_weapons.AddRange(Resources.LoadAll<GameObject>("weapons/kivi"));
         all_weapons.AddRange(Resources.LoadAll<GameObject>("weapons/voittamaton"));
+        all_weapons.AddRange(Resources.LoadAll<GameObject>("weapons/hyödytön/Debuffs"));
     }
 
     public List<GameObject> GiveStartingWeapons()
@@ -82,7 +83,7 @@ public class StartingWeapons : MonoBehaviour
         new string[] { "Flag", "Cape", "Peace treaty" },
 
         new string[] { "Dynamo", "Hit list", "Scalpel" },
-        new string[] { "Sin eater", "Prosthesis", "Paper" },
+        new string[] { "Sin eater", "Bleed", "Bleed", "Bleed" },
         new string[] { "Gun", "Shotgun", "Granade" },
         new string[] { "Blood blade", "Victory sign", "Paper" },
         new string[] { "Silver", "Cardboard", "Scalpel" },
@@ -108,7 +109,7 @@ public class StartingWeapons : MonoBehaviour
         new string[] { "Gun", "Archnode", "Paper" },
 
         new string[] { "Rock", "Paper", "Scissors" },
-        new string[] { "Recycler", "Rock", "Bladestorm", "Paper" },
+        new string[] { "Rock", "Bladestorm", "Paper" },
         new string[] { "Pickaxe", "Smoke", "Medical supplies" },
         new string[] { "Middle finger", "Hit list", "Handkerchief" },
 
@@ -119,13 +120,13 @@ public class StartingWeapons : MonoBehaviour
         new string[] { "Access code", "Knife belt", "Buckshot" },
         new string[] { "Diamond", "Paper", "Scissors" },
         new string[] { "Boulder", "Shield", "Sword" },
-        new string[] { "Giant Scissors", "Whetstone", "Anvil" },
+        new string[] { "Giant Scissors", "Handle", "Whetstone", "Anvil" },
 
         //Story 9
         new string[] { "Medical supplies", "Smoke", "Ruin" },
 
         new string[] { "Beer", "Granade", "Disinfectant" },
-        new string[] { "Smoke", "Cape", "Monument" },
+        new string[] { "Sidearm", "Cape", "Monument" },
         new string[] { "Armor", "Defence manifest", "Scissors" },
 
         //Story 10
@@ -139,7 +140,7 @@ public class StartingWeapons : MonoBehaviour
         //Story 11
         new string[] { "Archnode", "Recipe", "Battery" },
 
-        new string[] { "Flesh render", "Wall", "Origami" },
+        new string[] { "Flesh render", "Origami" },
         new string[] { "Pencil", "Whetstone", "Sandpaper" },
         //new string[] { "Deck", "Teeth", "Clay" },
 
@@ -184,20 +185,20 @@ public class StartingWeapons : MonoBehaviour
         new string[] { "Law Book", "Law Book", "Blood blade", "Victory streak" },
 
         new string[] { "Fireball", "Reinforced glass", "Glacial erratic" },
-        new string[] { "Die", "Cape", "Shredder" },
+        new string[] { "Victory streak", "Shredder" },
         new string[] { "Needle", "Paper", "Scissors" },
 
         //Story 15
         new string[] { "Ender", "Handkerchief", "Drill" },
 
         new string[] { "Lava", "Bunker", "Cardboard" },
-        new string[] { "Battery", "Lightning", "Wire" },
-        new string[] { "Bone", "Paper plane", "Gaint scissors" },
+        new string[] { "Battery", "Time bomb", "Wire" },
+        new string[] { "Bone", "Paper plane", "Gaint scissors", "Handle" },
 
         //Story 16
         new string[] { "Thumb", "Middle finger", "Victory sign" },
         new string[] { "Diamond", "Sithe", "Sponge" },
-        new string[] { "Airbag", "Scalpel", "Time bomb" },
+        new string[] { "Airbag", "Scalpel" },
 
         new string[] { "Pact" },
         //Executioner

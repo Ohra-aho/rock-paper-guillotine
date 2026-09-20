@@ -103,14 +103,13 @@ MonoBehaviour:
   og_type: 0
   damage: 1
   armor: 0
-  real_damage: 0
-  real_armor: 0
   name: Recycler
   description: Whenever one of your weapons is destroyed, the weapon with the least
     points gain 2 points.
   sprite: {fileID: 21300000, guid: 9d00f1eae60686a44a1d1ee5c595a90a, type: 3}
   tiers: []
   tier: 0
+  toughness: 0
   first_turn:
     m_PersistentCalls:
       m_Calls: []
@@ -186,10 +185,17 @@ MonoBehaviour:
   on_death:
     m_PersistentCalls:
       m_Calls: []
+  any_equip:
+    m_PersistentCalls:
+      m_Calls: []
   used_this_game: 0
-  pick_barks: []
-  executioner_comment: 
-  favourite: 
+  pick_barks:
+  - Waste not. 9
+  - The effects of the destructives are not good enough?
+  executioner_comment: I basically need two builds to make this work. Lets' see...
+  favourite: At least someone appriciates it.
+  dont_load: 0
+  token: 0
 --- !u!114 &2120291191654528003
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -241,6 +247,9 @@ MonoBehaviour:
   reminder: 
   destructive: 0
   heal_disabler: 0
+  stackable: 0
+  visible_buff: 0
+  visible_debuff: 0
 --- !u!114 &-4228527785483944349
 MonoBehaviour:
   m_ObjectHideFlags: 0

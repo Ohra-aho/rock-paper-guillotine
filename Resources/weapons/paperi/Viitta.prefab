@@ -202,8 +202,9 @@ MonoBehaviour:
   used_this_game: 0
   pick_barks:
   - To be honest, that is one of my favourites.
-  executioner_comment: 
-  favourite: 
+  - You think yourself a hero or something?
+  executioner_comment: I was hoping for that.
+  favourite: It's nice to have like minded company. Pity tho.
   dont_load: 0
   token: 0
 --- !u!114 &5419796846845610242
@@ -258,6 +259,8 @@ MonoBehaviour:
   destructive: 0
   heal_disabler: 0
   stackable: 0
+  visible_buff: 0
+  visible_debuff: 0
 --- !u!114 &8040888928295333974
 MonoBehaviour:
   m_ObjectHideFlags: 0

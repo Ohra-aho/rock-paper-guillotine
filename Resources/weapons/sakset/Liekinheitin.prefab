@@ -109,6 +109,7 @@ MonoBehaviour:
   sprite: {fileID: 21300000, guid: 72b68a017367b1645b0e8d61325d3601, type: 3}
   tiers: []
   tier: 0
+  toughness: 0
   first_turn:
     m_PersistentCalls:
       m_Calls: []
@@ -202,9 +203,10 @@ MonoBehaviour:
   used_this_game: 0
   pick_barks:
   - Raost them.
-  executioner_comment: 
-  favourite: 
+  executioner_comment: I won't need much after that.
+  favourite: I believe that's a war crime.
   dont_load: 0
+  token: 0
 --- !u!114 &6405204930903503939
 MonoBehaviour:
   m_ObjectHideFlags: 0

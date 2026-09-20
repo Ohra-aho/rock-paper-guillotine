@@ -108,6 +108,7 @@ MonoBehaviour:
   sprite: {fileID: 21300000, guid: d745a0183b968ef44a8eefcc5715fac4, type: 3}
   tiers: []
   tier: 0
+  toughness: 0
   first_turn:
     m_PersistentCalls:
       m_Calls: []
@@ -187,10 +188,12 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   used_this_game: 0
-  pick_barks: []
-  executioner_comment: 
-  favourite: 
+  pick_barks:
+  - And let the loop begin.
+  executioner_comment: Healing will now be a little more exiting
+  favourite: You made a couple of good connections.
   dont_load: 0
+  token: 0
 --- !u!114 &1253349514668812889
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -243,6 +246,8 @@ MonoBehaviour:
   destructive: 0
   heal_disabler: 0
   stackable: 0
+  visible_buff: 0
+  visible_debuff: 0
 --- !u!114 &-1587339504007213773
 MonoBehaviour:
   m_ObjectHideFlags: 0

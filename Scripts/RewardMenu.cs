@@ -126,6 +126,7 @@ public class RewardMenu : MonoBehaviour
 
     private void makeRewardList()
     {
+		rewards1.AddRange(healing);
         //Achievement check
         bool neurotic = false;
 		
@@ -148,6 +149,7 @@ public class RewardMenu : MonoBehaviour
             if (CheckIfPlayerIsHurt())
             {
                 int heal_chance = Random.Range(1, 4);
+				heal_chance = 1;
                 if (heal_chance == 3)
                 {
                     rewards.Add(SubChooseRandomWeapon(healing));

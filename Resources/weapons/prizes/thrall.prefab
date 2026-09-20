@@ -100,16 +100,17 @@ MonoBehaviour:
   penetrating: 0
   draw_winner: 0
   spammable: 0
-  type: 2
+  type: 1
   og_type: 0
   damage: 1
   armor: 0
   name: Thrall
-  description: After use, all weapons gain 1 point, but has a chance to turn against
+  description: After use, all weapons gain 1 point. Has a chance to turn against
     you.
   sprite: {fileID: 21300000, guid: 4d08ad8afa555bc46a10a73daa47681a, type: 3}
   tiers: []
   tier: 0
+  prize: 1
   toughness: 0
   first_turn:
     m_PersistentCalls:
@@ -204,7 +205,7 @@ MonoBehaviour:
   used_this_game: 0
   pick_barks: []
   executioner_comment: 
-  favourite: 
+  favourite: Now they will never be free.
   dont_load: 0
   token: 0
 --- !u!114 &-6209912774970049484

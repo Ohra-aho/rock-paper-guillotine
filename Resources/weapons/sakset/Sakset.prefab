@@ -101,13 +101,12 @@ MonoBehaviour:
   og_type: 0
   damage: 1
   armor: 0
-  real_damage: 0
-  real_armor: 0
   name: Scissors
   description: 
   sprite: {fileID: 21300000, guid: 2a3f8c3cc78346d4090fffc01e5318af, type: 3}
   tiers: []
   tier: 0
+  toughness: 0
   first_turn:
     m_PersistentCalls:
       m_Calls: []
@@ -183,10 +182,15 @@ MonoBehaviour:
   on_death:
     m_PersistentCalls:
       m_Calls: []
+  any_equip:
+    m_PersistentCalls:
+      m_Calls: []
   used_this_game: 0
   pick_barks: []
   executioner_comment: 
-  favourite: 
+  favourite: Whatever you say.
+  dont_load: 0
+  token: 0
 --- !u!114 &7112666532829987355
 MonoBehaviour:
   m_ObjectHideFlags: 0

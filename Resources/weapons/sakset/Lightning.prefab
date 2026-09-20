@@ -111,6 +111,7 @@ MonoBehaviour:
   sprite: {fileID: 21300000, guid: 1b6b3a29e6a3e1b4b9d24297fa36211b, type: 3}
   tiers: []
   tier: 0
+  toughness: 0
   first_turn:
     m_PersistentCalls:
       m_Calls: []
@@ -202,10 +203,12 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   used_this_game: 0
-  pick_barks: []
-  executioner_comment: 
-  favourite: 
+  pick_barks:
+  - Celestial power
+  executioner_comment: I am done playing god.
+  favourite: I will remember you as a thunder bringer.
   dont_load: 0
+  token: 0
 --- !u!114 &-96212619047660622
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -319,3 +322,5 @@ MonoBehaviour:
   destructive: 0
   heal_disabler: 0
   stackable: 0
+  visible_buff: 0
+  visible_debuff: 0

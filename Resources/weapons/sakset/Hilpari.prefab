@@ -201,8 +201,9 @@ MonoBehaviour:
   used_this_game: 0
   pick_barks:
   - Are you getting a little impatient?
-  executioner_comment: 
-  favourite: 
+  - Ready for a counter attack.
+  executioner_comment: Infinite power at my fingertips.
+  favourite: You couldn't handle aything more complicated? 16
   dont_load: 0
   token: 0
 --- !u!114 &8739701864854071170

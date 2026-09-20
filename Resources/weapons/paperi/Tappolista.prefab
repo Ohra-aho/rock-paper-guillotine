@@ -227,8 +227,8 @@ MonoBehaviour:
   used_this_game: 0
   pick_barks:
   - Good luck getting the first kill.
-  executioner_comment: 
-  favourite: 
+  executioner_comment: Oh yeah... I had one of those every day.
+  favourite: And now your list is done... Or was I on it?
   dont_load: 0
   token: 0
 --- !u!114 &3743869549810819751
@@ -295,6 +295,8 @@ MonoBehaviour:
   destructive: 0
   heal_disabler: 0
   stackable: 0
+  visible_buff: 0
+  visible_debuff: 0
 --- !u!114 &-2532318668423137337
 MonoBehaviour:
   m_ObjectHideFlags: 0

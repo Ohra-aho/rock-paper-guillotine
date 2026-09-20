@@ -109,6 +109,7 @@ MonoBehaviour:
   sprite: {fileID: 21300000, guid: 6f3ee77e33bd3084cb4c9f3fd6e45c4d, type: 3}
   tiers: []
   tier: 0
+  toughness: 0
   first_turn:
     m_PersistentCalls:
       m_Calls: []
@@ -190,9 +191,12 @@ MonoBehaviour:
   used_this_game: 0
   pick_barks:
   - Haven't got enough beating already?
-  executioner_comment: 
-  favourite: 
+  - Wierd to think that they actually mined with those. 1
+  - Pain and gain.
+  executioner_comment: I need more health.
+  favourite: Yearnign for the mines? Well you will be undeground in no time.
   dont_load: 0
+  token: 0
 --- !u!114 &8377459506818662379
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -257,6 +261,8 @@ MonoBehaviour:
   destructive: 0
   heal_disabler: 0
   stackable: 0
+  visible_buff: 0
+  visible_debuff: 0
 --- !u!114 &-5826417876289901
 MonoBehaviour:
   m_ObjectHideFlags: 0

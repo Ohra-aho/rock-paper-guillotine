@@ -110,6 +110,7 @@ MonoBehaviour:
   sprite: {fileID: 21300000, guid: 69208b79ab32b494bb9f664ec6c4e379, type: 3}
   tiers: []
   tier: 0
+  toughness: 0
   first_turn:
     m_PersistentCalls:
       m_Calls: []
@@ -217,9 +218,10 @@ MonoBehaviour:
   - That will keep you safe. For now.
   - At first I didn't believe that people actually made armor from paper in the past.
   - Death by thousand cuts.
-  executioner_comment: 
-  favourite: 
+  executioner_comment: That never does anything.
+  favourite: You still have that?
   dont_load: 0
+  token: 0
 --- !u!114 &8578841849468338333
 MonoBehaviour:
   m_ObjectHideFlags: 0

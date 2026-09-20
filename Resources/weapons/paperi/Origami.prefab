@@ -107,6 +107,7 @@ MonoBehaviour:
   sprite: {fileID: 21300000, guid: 269754a3542437345ab70bd34a613a3f, type: 3}
   tiers: []
   tier: 0
+  toughness: 0
   first_turn:
     m_PersistentCalls:
       m_Calls: []
@@ -202,9 +203,10 @@ MonoBehaviour:
   - I always wonder who made the first origami? 10
   - In the end, paper can be anything you want.
   - We used to make those as kids. 4
-  executioner_comment: 
-  favourite: 
+  executioner_comment: You are somewhat comforting.
+  favourite: I took you as a thinker.
   dont_load: 0
+  token: 0
 --- !u!114 &-5169444263074053859
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -211,8 +211,8 @@ public class StoryController : MonoBehaviour
         new string[] { "Butcher of Narubaaz, welcome! 15", "It is rather ironic how differently we both do the same job. 16" },
         new string[] { "Yeah, It is good that Dr Grainwel does his health inspections.", "Wouldn't want anyone to get sick, would we. 16" },
         //new string[] { "Daddies? Sisters? Drugs under the sea?", "Not sure what you had, but please; give me the same dose. 17" },
-        new string[] { "YOU! 0",". . .", "Go to hell." },
-        new string[] { "Hello. 3", "You know. I never got my money back.", " I will enjoy this. 16" },
+        new string[] { "YOU! 0",". . .", "May your name never be spoken again." },
+        new string[] { "Hello. 3", "You know. I never got my money back.", "I will enjoy this. 16" },
 
         //Story 3
         new string[] { "You don't look that shady to me. But that might just be a boon in your line of work.", "Please, tell me. Are they planning something? 5", "I will take that secret to the grave, I promise. 16" },

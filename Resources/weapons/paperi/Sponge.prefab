@@ -107,6 +107,7 @@ MonoBehaviour:
   sprite: {fileID: 21300000, guid: f7b96ec387b33c54f976fe4dbacef557, type: 3}
   tiers: []
   tier: 1
+  toughness: 0
   first_turn:
     m_PersistentCalls:
       m_Calls:
@@ -200,9 +201,10 @@ MonoBehaviour:
   used_this_game: 0
   pick_barks:
   - At least you won't need to fight for the heals anymore.
-  executioner_comment: 
-  favourite: 
+  executioner_comment: Do I have space for that?
+  favourite: And what did that get you?
   dont_load: 0
+  token: 0
 --- !u!114 &-1696805691321598520
 MonoBehaviour:
   m_ObjectHideFlags: 0

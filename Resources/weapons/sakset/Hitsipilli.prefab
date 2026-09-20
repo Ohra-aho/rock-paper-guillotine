@@ -203,8 +203,9 @@ MonoBehaviour:
   used_this_game: 0
   pick_barks:
   - Soon you will see, that's the only thing you have.
-  executioner_comment: 
-  favourite: 
+  - Lot of points, but a little weapons.
+  executioner_comment: Damn you are clunky.
+  favourite: You truly are a hoarder.
   dont_load: 0
   token: 0
 --- !u!114 &5101497510755020665
@@ -283,3 +284,5 @@ MonoBehaviour:
   destructive: 0
   heal_disabler: 0
   stackable: 0
+  visible_buff: 0
+  visible_debuff: 0

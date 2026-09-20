@@ -108,6 +108,7 @@ MonoBehaviour:
   sprite: {fileID: 21300000, guid: e2f98cf03d783634d8473cb57a398ae9, type: 3}
   tiers: []
   tier: 0
+  toughness: 0
   first_turn:
     m_PersistentCalls:
       m_Calls: []
@@ -190,10 +191,11 @@ MonoBehaviour:
   pick_barks:
   - May your hope never shatter.
   - At least it will take the worst sting away.
-  - That will srug off most hits.
-  executioner_comment: 
-  favourite: 
+  - That will shrug off most hits.
+  executioner_comment: Maybe I could chain some "useless" ones.
+  favourite: You were always so... confident.
   dont_load: 0
+  token: 0
 --- !u!114 &-114064825214814029
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -258,6 +260,8 @@ MonoBehaviour:
   destructive: 0
   heal_disabler: 0
   stackable: 0
+  visible_buff: 0
+  visible_debuff: 0
 --- !u!114 &-466322237101860013
 MonoBehaviour:
   m_ObjectHideFlags: 0

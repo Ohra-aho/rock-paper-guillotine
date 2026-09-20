@@ -199,9 +199,11 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   used_this_game: 0
-  pick_barks: []
-  executioner_comment: 
-  favourite: 
+  pick_barks:
+  - Weapon for the damned.
+  - Living on the edge. 2
+  executioner_comment: I will one-shot the final boss.
+  favourite: You had a lot to eat. 16
   dont_load: 0
   token: 0
 --- !u!114 &6317542729122416242

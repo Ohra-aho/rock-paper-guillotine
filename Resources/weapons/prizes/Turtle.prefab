@@ -108,6 +108,7 @@ MonoBehaviour:
   sprite: {fileID: 21300000, guid: a358bb0d857408f4fba11f0738b1bd30, type: 3}
   tiers: []
   tier: 0
+  prize: 1
   toughness: 0
   first_turn:
     m_PersistentCalls:
@@ -190,7 +191,7 @@ MonoBehaviour:
   used_this_game: 0
   pick_barks: []
   executioner_comment: 
-  favourite: 
+  favourite: Cute.
   dont_load: 0
   token: 0
 --- !u!114 &-7219122627726181007
@@ -258,6 +259,8 @@ MonoBehaviour:
   destructive: 0
   heal_disabler: 0
   stackable: 0
+  visible_buff: 0
+  visible_debuff: 0
 --- !u!114 &-4265039712590369018
 MonoBehaviour:
   m_ObjectHideFlags: 0

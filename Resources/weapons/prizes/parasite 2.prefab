@@ -106,11 +106,11 @@ MonoBehaviour:
   damage: 0
   armor: 0
   name: Parasite
-  description: After use, +1 HP permanently and -2 HP temporarily until the end of
-    the fight. Then self-destructs.
+  description: After use, +1 HP permanently and -2 HP temporarily. Then self-destructs.
   sprite: {fileID: 21300000, guid: 0795109e832e1aa4ba96a6894d9f7917, type: 3}
   tiers: []
   tier: 0
+  prize: 1
   toughness: 0
   first_turn:
     m_PersistentCalls:
@@ -241,7 +241,7 @@ MonoBehaviour:
   used_this_game: 0
   pick_barks: []
   executioner_comment: 
-  favourite: 
+  favourite: You are wierd.
   dont_load: 0
   token: 0
 --- !u!114 &-5119790670031430154

@@ -99,15 +99,15 @@ MonoBehaviour:
   draw_winner: 0
   spammable: 0
   type: 2
+  og_type: 0
   damage: 3
   armor: 0
-  real_damage: 0
-  real_armor: 0
   name: Double edged sword
   description: If wins, you take 1 damage.
   sprite: {fileID: 21300000, guid: bc2c5687dcce0ed4ca8dc30ec8426c94, type: 3}
   tiers: []
   tier: 0
+  toughness: 0
   first_turn:
     m_PersistentCalls:
       m_Calls: []
@@ -180,6 +180,12 @@ MonoBehaviour:
   eachTurn:
     m_PersistentCalls:
       m_Calls: []
+  damage_modifier:
+    m_PersistentCalls:
+      m_Calls: []
+  heal_modifier:
+    m_PersistentCalls:
+      m_Calls: []
   unequipped:
     m_PersistentCalls:
       m_Calls: []
@@ -189,12 +195,16 @@ MonoBehaviour:
   on_death:
     m_PersistentCalls:
       m_Calls: []
+  any_equip:
+    m_PersistentCalls:
+      m_Calls: []
   used_this_game: 0
   pick_barks:
   - Everyone has an appetite for a little risk it seems.
-  executioner_comment: 
-  favourite: 
-  damage_soft_cap: 7
+  executioner_comment: This should be fun.
+  favourite: You were fun.
+  dont_load: 0
+  token: 0
 --- !u!114 &1841428768365020520
 MonoBehaviour:
   m_ObjectHideFlags: 0
