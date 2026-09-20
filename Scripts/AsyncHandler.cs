@@ -6,15 +6,15 @@ using UnityEngine.SceneManagement;
 public class AsyncHandler : MonoBehaviour
 {
 	public GameObject loading_screen;
-    public void DisplayLoadingScreen()
+    public void DisplayLoadingScreen(string scene)
 	{
 		loading_screen.SetActive(true);
-		StartCoroutine(LoadMainScene());
+		StartCoroutine(LoadMainScene(scene));
 	}
 
-	IEnumerator LoadMainScene()
+	IEnumerator LoadMainScene(string scene)
 	{
-		AsyncOperation load_operation = SceneManager.LoadSceneAsync("SampleScene");
+		AsyncOperation load_operation = SceneManager.LoadSceneAsync(scene);
 		while(!load_operation.isDone)
 		{
 			yield return null;

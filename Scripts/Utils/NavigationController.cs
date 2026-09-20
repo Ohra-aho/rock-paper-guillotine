@@ -8,7 +8,7 @@ public class NavigationController : MonoBehaviour
 	public GameObject async_handler;
     public void changeScene(string scene)
     {
-		async_handler.GetComponent<AsyncHandler>().DisplayLoadingScreen();
+		async_handler.GetComponent<AsyncHandler>().DisplayLoadingScreen(scene);
         //SceneManager.LoadScene(scene);
     }
 
