@@ -8,7 +8,7 @@ public class AccessCode : MonoBehaviour
 	{
 		GetComponent<BuffController>().timer = 2;
 		GetComponent<BuffController>().temporary = true;
-		GetComponent<BuffController>().buff_requirement = (Weapon w) => { return true; };
+		GetComponent<BuffController>().buff_requirement = (Weapon w) => { return w.GiveEffectiveType() != MainController.Choise.voittamaton; };
 		GetComponent<BuffController>().special_apply = true;
 		GetComponent<BuffController>().type_change = MainController.Choise.voittamaton;
 		GetComponent<BuffController>().endPhase = true;

@@ -104,10 +104,11 @@ MonoBehaviour:
   damage: 1
   armor: 0
   name: Buckshot
-  description: After use, +2 to all effect damage for one turn.
+  description: After use, +2 to effect damage to all weapons until used.
   sprite: {fileID: 21300000, guid: b24559ae82064b043bc78337b12a910d, type: 3}
   tiers: []
   tier: 0
+  prize: 0
   toughness: 0
   first_turn:
     m_PersistentCalls:

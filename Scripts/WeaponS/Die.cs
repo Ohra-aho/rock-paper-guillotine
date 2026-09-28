@@ -11,7 +11,8 @@ public class Die : MonoBehaviour
 		GetComponent<BuffController>().special_apply = true;
 		GetComponent<BuffController>().damage_bonus = 0;
 		GetComponent<BuffController>().temporary = true;
-		GetComponent<BuffController>().timer = 2;
+		GetComponent<BuffController>().timer = 1000;
+		GetComponent<BuffController>().until_used = true;
 		GetComponent<BuffController>().buff_requirement = (Weapon w) => { return true; };
 	}
 
@@ -34,9 +35,17 @@ public class Die : MonoBehaviour
 			if(buff != null)
 			{
 				buff.GetComponent<Buff>().damage_buff = damage;
-				buff.GetComponent<Buff>().timer = 2;
+				buff.GetComponent<Buff>().timer = 1000;
+				if(buff.GetComponent<Buff>().damage_buff > 0) {
+					buff.GetComponent<Buff>().reminder = "+"+buff.GetComponent<Buff>().damage_buff+" damage until used.";
+					buff.GetComponent<Buff>().visible_buff = true;
+				}
 			} else
 			{
+				if(GetComponent<BuffController>().damage_bonus > 0) {
+					GetComponent<BuffController>().reminder = "+"+GetComponent<BuffController>().damage_bonus+" damage until used.";
+					GetComponent<BuffController>().visible_buff = true;
+				}
 				GetComponent<BuffController>().AddBuff(RI.transform.GetChild(i));
 			}
 		}

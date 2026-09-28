@@ -9,9 +9,11 @@ public class Buckshot : MonoBehaviour
         GetComponent<BuffController>().buff_requirement = (Weapon w) => { return w.GetComponent<EffectDamage>(); };
         GetComponent<BuffController>().special_apply = true;
         GetComponent<BuffController>().temporary = true;
-        GetComponent<BuffController>().timer = 2;
+        GetComponent<BuffController>().timer = 1000;
+		GetComponent<BuffController>().until_used = true;
         GetComponent<BuffController>().effect_damage_bonus = 2;
-		GetComponent<BuffController>().reminder = "+2 to effect damage";
+		GetComponent<BuffController>().reminder = "+2 to effect damage until used.";
+		GetComponent<BuffController>().visible_buff = true;
     }
 
 

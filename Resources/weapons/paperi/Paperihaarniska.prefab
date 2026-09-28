@@ -105,11 +105,12 @@ MonoBehaviour:
   damage: 1
   armor: 0
   name: Paper armor
-  description: After use, uses 1 point. When the last point is used, destroys itself.
+  description: After use, uses 1 point. When the last point is used, self-destructs.
     This weapons armor is equal to its points.
   sprite: {fileID: 21300000, guid: 69208b79ab32b494bb9f664ec6c4e379, type: 3}
   tiers: []
   tier: 0
+  prize: 0
   toughness: 0
   first_turn:
     m_PersistentCalls:

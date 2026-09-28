@@ -32,7 +32,9 @@ public class Laava : MonoBehaviour
             new_buff.GetComponent<Buff>().id = GetComponent<Weapon>().name+"_2";
             new_buff.GetComponent<Buff>().damage_buff = 1;
 			new_buff.GetComponent<Buff>().temporary = true;
-			new_buff.GetComponent<Buff>().timer = 2;
+			new_buff.GetComponent<Buff>().timer = 1000;
+			new_buff.GetComponent<Buff>().visible_buff = true;
+			new_buff.GetComponent<Buff>().reminder = "+1 damage until used.";
         }
     }
 

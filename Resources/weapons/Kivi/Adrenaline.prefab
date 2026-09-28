@@ -104,11 +104,12 @@ MonoBehaviour:
   damage: 1
   armor: 0
   name: Adrenaline
-  description: Whenever you take damage with any weapon, +1 damage to all weapons
-    for one turn.
+  description: Whenever you take damage with any weapon, +1 damage to all weapon
+    until used.
   sprite: {fileID: 21300000, guid: 03e302ebbd2114149b168eaeb1781204, type: 3}
   tiers: []
   tier: 0
+  prize: 0
   toughness: 0
   first_turn:
     m_PersistentCalls:
