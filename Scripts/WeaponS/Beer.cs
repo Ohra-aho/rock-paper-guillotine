@@ -18,7 +18,7 @@ public class Beer : MonoBehaviour
         if(GetComponent<Stacking>().stacks > 0)
         {
             GetComponent<Stacking>().DecreaseStacks(1);
-            GetComponent<BuffController>().Equip();
+            //GetComponent<BuffController>().Equip();
             GetComponent<Healing>().Heal();
         }
     }

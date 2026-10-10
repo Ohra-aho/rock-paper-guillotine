@@ -104,10 +104,11 @@ MonoBehaviour:
   damage: 1
   armor: 0
   name: Disinfectant
-  description: Each time you heal, heal an additional damage.
+  description: After use, the next time you would heal, you heal an additional damage.
   sprite: {fileID: 21300000, guid: 734058c97cab082428ccf11feccbdf4f, type: 3}
   tiers: []
   tier: 0
+  prize: 0
   toughness: 0
   first_turn:
     m_PersistentCalls:
@@ -123,7 +124,19 @@ MonoBehaviour:
       m_Calls: []
   endPhase:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: -7783867195882298360}
+        m_TargetAssemblyTypeName: BuffController, Assembly-CSharp
+        m_MethodName: Equip
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   victory:
     m_PersistentCalls:
       m_Calls: []
@@ -174,19 +187,7 @@ MonoBehaviour:
       m_Calls: []
   heal_modifier:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 5810372262768151894}
-        m_TargetAssemblyTypeName: Disinfectant, Assembly-CSharp
-        m_MethodName: ExtraHeal
-        m_Mode: 2
-        m_Arguments:
-          m_ObjectArgument: {fileID: 3098424137161797902}
-          m_ObjectArgumentAssemblyTypeName: Weapon, Assembly-CSharp
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
   unequipped:
     m_PersistentCalls:
       m_Calls: []
