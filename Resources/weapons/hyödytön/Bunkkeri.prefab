@@ -103,11 +103,11 @@ MonoBehaviour:
   damage: 0
   armor: 0
   name: Bunker
-  description: Once each fight, after use, you are immune to damage through other
-    weapons for 2 turns.
+  description: Once each fight, after use, you are immune to damage for 2 turns.
   sprite: {fileID: 21300000, guid: 862a509c4609a8540881e50f868dfaef, type: 3}
   tiers: []
   tier: 1
+  prize: 0
   toughness: 0
   first_turn:
     m_PersistentCalls:

@@ -7,7 +7,7 @@ public class Bunker : MonoBehaviour
 	bool used = false;
 	void Awake()
 	{
-		GetComponent<BuffController>().buff_requirement = (Weapon w) => { return w.name != GetComponent<Weapon>().name; };
+		GetComponent<BuffController>().buff_requirement = (Weapon w) => { return true; };
 		GetComponent<BuffController>().special_apply = true;
 		GetComponent<BuffController>().temporary = true;
 		GetComponent<BuffController>().timer = 3;

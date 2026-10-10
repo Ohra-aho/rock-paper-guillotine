@@ -13,8 +13,6 @@ GameObject:
   - component: {fileID: 8405579031819043326}
   - component: {fileID: 3098424137161797902}
   - component: {fileID: 3234056374793999739}
-  - component: {fileID: -1588361536695442013}
-  - component: {fileID: -4627739864903255956}
   - component: {fileID: 8765974617288179714}
   m_Layer: 5
   m_Name: Avalance
@@ -105,10 +103,12 @@ MonoBehaviour:
   damage: 1
   armor: 0
   name: Avalance
-  description: After use, deals damage equal to half of your current health and self-destructs
+  description: After use, +1 damage to the next other "rock" you use until the end
+    of the fight.
   sprite: {fileID: 21300000, guid: abe08fccc15d51e4eb8605de0a45828a, type: 3}
   tiers: []
   tier: 0
+  prize: 0
   toughness: 0
   first_turn:
     m_PersistentCalls:
@@ -127,7 +127,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 3234056374793999739}
         m_TargetAssemblyTypeName: Avalance, Assembly-CSharp
-        m_MethodName: Use
+        m_MethodName: ApplyBuff
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -205,7 +205,7 @@ MonoBehaviour:
   - From defence to offence.
   - Rock and roll. 15
   - Just pick a play style. 17
-  executioner_comment: '*Sigh*... That is good yes. '
+  executioner_comment: '*Sigh*... That is good, yes. '
   favourite: Clearly...
   dont_load: 0
   token: 0
@@ -221,35 +221,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7dd90a89210e1f84d95f832bb3e6a7f3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
---- !u!114 &-1588361536695442013
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1944698211339908181}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f67a2ecf47bdb504495f59a790358c65, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  amount: 0
-  armor_piercing: 0
---- !u!114 &-4627739864903255956
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1944698211339908181}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 30ad2f991facad9459f1b8ead3851193, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  destroyed: 0
-  disabled: 0
-  toughness: 0
+  buff: {fileID: 6801857526931469561, guid: c28dfd92411732c4bb8a69c06bbf1fd6, type: 3}
 --- !u!114 &8765974617288179714
 MonoBehaviour:
   m_ObjectHideFlags: 0
