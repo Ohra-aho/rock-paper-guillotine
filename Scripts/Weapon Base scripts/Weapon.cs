@@ -302,7 +302,7 @@ public class Weapon : MonoBehaviour
                 GameObject infoHolder = GameObject.Find("enemy weapon rack");
 				infoHolder.GetComponent<WeaponInfoRack>().TrueReset();
                 infoHolder.GetComponent<WeaponInfoRack>().ClearInfoRack();
-                GameObject.Find("EventSystem").GetComponent<MainController>().Win();
+                GameObject.Find("EventSystem").GetComponent<MainController>().Win(owner.GetComponent<BasicEnemy>().boss);
                 on_death.Invoke();
                 hb.dead = false;
             }

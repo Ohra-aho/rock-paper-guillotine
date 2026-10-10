@@ -140,3 +140,4 @@ MonoBehaviour:
   commented: 0
   HB: {fileID: 0}
   off_balance_triggered: 0
+  boss: 1

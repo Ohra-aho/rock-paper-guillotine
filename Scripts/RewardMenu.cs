@@ -19,6 +19,8 @@ public class RewardMenu : MonoBehaviour
     MainController MC;
 	MainController.State prev_state = MainController.State.idle;
 
+	public bool boss_rewards = false;
+
     //Might need some sort of connection to what player already has
 
     void Awake()
@@ -29,7 +31,7 @@ public class RewardMenu : MonoBehaviour
         rewards2.AddRange(rewards1);
         real_inventory = GameObject.Find("Real inventory");
 
-        RemovePossibleRewards();
+        if(!boss_rewards) RemovePossibleRewards();
         if(transform.childCount == 3) makeRewardList();
 		else if(transform.childCount == 4) CollectorRewardList();
 		else CollectorAndWinnerRewardList();
@@ -126,54 +128,62 @@ public class RewardMenu : MonoBehaviour
 
     private void makeRewardList()
     {
-		rewards1.AddRange(healing);
-        //Achievement check
-        bool neurotic = false;
-		
-        for (int i = 0; i < MC.GetComponent<RLController>().chosen_buffs.Count; i++)
-        {
-            if(MC.GetComponent<RLController>().chosen_buffs[i].GetComponent<Neurotic>())
-            {
-                neurotic = true;
-                break;
-            }
-        }
+		if(!boss_rewards)
+		{
+			rewards1.AddRange(healing);
+			//Achievement check
+			bool neurotic = false;
+			
+			for (int i = 0; i < MC.GetComponent<RLController>().chosen_buffs.Count; i++)
+			{
+				if(MC.GetComponent<RLController>().chosen_buffs[i].GetComponent<Neurotic>())
+				{
+					neurotic = true;
+					break;
+				}
+			}
 
-        if(!neurotic)
-        {
-            //Get at least one random reward
-            rewards.Add(GetRandomReward());
-            rewards.Add(GetRandomReward());
+			if(!neurotic)
+			{
+				//Get at least one random reward
+				rewards.Add(GetRandomReward());
+				rewards.Add(GetRandomReward());
 
-            //Change to get at least one healing weapon
-            if (CheckIfPlayerIsHurt())
-            {
-                int heal_chance = Random.Range(1, 4);
-				heal_chance = 1;
-                if (heal_chance == 3)
-                {
-                    rewards.Add(SubChooseRandomWeapon(healing));
-                }
-                else
-                {
-                    rewards.Add(GetRandomReward());
-                }
-            }
-            else
-            {
-                rewards.Add(GetRandomReward());
-            }
-        } else
-        {
-            rewards.Add(GetRandomRewardByType(MainController.Choise.kivi));
-            rewards.Add(GetRandomRewardByType(MainController.Choise.paperi));
-            rewards.Add(GetRandomRewardByType(MainController.Choise.sakset));
-        }
-        for (int i = 0; i < rewards.Count; i++)
-        {
-            transform.GetChild(i).GetChild(0).GetComponent<Revard>().actualReward = rewards[i];
-            transform.GetChild(i).GetChild(0).GetComponent<Revard>().Invoke();
-        }
+				//Change to get at least one healing weapon
+				if (CheckIfPlayerIsHurt())
+				{
+					int heal_chance = Random.Range(1, 4);
+					heal_chance = 1;
+					if (heal_chance == 3)
+					{
+						rewards.Add(SubChooseRandomWeapon(healing));
+					}
+					else
+					{
+						rewards.Add(GetRandomReward());
+					}
+				}
+				else
+				{
+					rewards.Add(GetRandomReward());
+				}
+			} else
+			{
+				rewards.Add(GetRandomRewardByType(MainController.Choise.kivi));
+				rewards.Add(GetRandomRewardByType(MainController.Choise.paperi));
+				rewards.Add(GetRandomRewardByType(MainController.Choise.sakset));
+			}
+			
+		} else {
+			rewards.Add(GetRandomReward());
+			rewards.Add(GetRandomReward());
+			rewards.Add(GetRandomReward());
+		}
+		for (int i = 0; i < rewards.Count; i++)
+		{
+			transform.GetChild(i).GetChild(0).GetComponent<Revard>().actualReward = rewards[i];
+			transform.GetChild(i).GetChild(0).GetComponent<Revard>().Invoke();
+		}
 
     }
 
@@ -347,17 +357,23 @@ public class RewardMenu : MonoBehaviour
     }
 
     private GameObject GetRandomReward()
-    {
-        switch (MC.reward_tier)
-        {
-            case 1:
-                return SubChooseRandomWeapon(rewards1); 
-            case 2:
-                return SubChooseRandomWeapon(rewards2);
-            case 3:
-                return SubChooseRandomWeapon(rewards3);
-        }
-        return null;
+    {	
+		if(!boss_rewards)
+		{
+			switch (MC.reward_tier)
+			{
+				case 1:
+					return SubChooseRandomWeapon(rewards1); 
+				case 2:
+					return SubChooseRandomWeapon(rewards2);
+				case 3:
+					return SubChooseRandomWeapon(rewards3);
+			}
+			return null;	
+		} else
+		{
+			return SubChooseRandomWeapon(rewards1); 
+		}
     }
 
 	private GameObject GetRandomRewardByType(MainController.Choise type)

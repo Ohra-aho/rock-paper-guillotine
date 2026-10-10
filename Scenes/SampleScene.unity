@@ -25119,6 +25119,7 @@ MonoBehaviour:
   rewardMenu: {fileID: 2431177580254377231, guid: 1708befa56baac344b0cba57fa780508, type: 3}
   rewardMenu2: {fileID: 2431177580254377231, guid: ca0a0ea86f395a748a73a83c7dab546c, type: 3}
   rewardMenu3: {fileID: 2431177580254377231, guid: cb4786c58fae20d46bc8fbc5e9539313, type: 3}
+  rewardMenu4: {fileID: 2431177580254377231, guid: 5843ca7bc05075546aa2f2904a721f66, type: 3}
   quilliotine: {fileID: 1891357473}
   story_event_holder: {fileID: 710133546}
   firstRewardMenu: 0
@@ -33870,7 +33871,6 @@ MonoBehaviour:
   - {fileID: 1944698211339908181, guid: ebf3e4fcc83193d4e9f5d0940b693605, type: 3}
   - {fileID: 1944698211339908181, guid: 405c03564d6157745a18644d35f52eb8, type: 3}
   - {fileID: 1944698211339908181, guid: 7ca9901d0f223e24eb783636c31ed2ef, type: 3}
-  - {fileID: 1944698211339908181, guid: 1555180087b55f6429ba6e87264a53d2, type: 3}
   all: []
   all_weapons: 0
 --- !u!114 &1366762623

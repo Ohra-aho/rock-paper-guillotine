@@ -29,6 +29,8 @@ public class MainController : MonoBehaviour
     public GameObject rewardMenu;
     public GameObject rewardMenu2;
     public GameObject rewardMenu3;
+    public GameObject rewardMenu4;
+
 
     public GameObject quilliotine;
     public GameObject story_event_holder;
@@ -318,7 +320,7 @@ public class MainController : MonoBehaviour
         EndGame();
     }
 
-    public void Win()
+    public void Win(bool boss)
     {
 		GetComponent<RLController>().martyr_counter++;
         victory = true;
@@ -347,7 +349,7 @@ public class MainController : MonoBehaviour
             !rewards_disabled
             )
 		{
-			SpawnRewardMenu();
+			SpawnRewardMenu(boss);
 		} 
 
         //Barks
@@ -377,17 +379,23 @@ public class MainController : MonoBehaviour
         }
     }
 
-    public void SpawnRewardMenu()
+    public void SpawnRewardMenu(bool boss)
     {
-		if(!collector && !winner)
+		if(!boss)
 		{
-        	Instantiate(rewardMenu, rewardmenuHolder.transform);
-		} else if(collector && winner)
+			if(!collector && !winner)
+			{
+				Instantiate(rewardMenu, rewardmenuHolder.transform);
+			} else if(collector && winner)
+			{
+				Instantiate(rewardMenu3, rewardmenuHolder.transform);
+			} else if(collector || winner)
+			{
+				Instantiate(rewardMenu2, rewardmenuHolder.transform);
+			}	
+		} else
 		{
-			Instantiate(rewardMenu3, rewardmenuHolder.transform);
-		} else if(collector || winner)
-		{
-			Instantiate(rewardMenu2, rewardmenuHolder.transform);
+			Instantiate(rewardMenu4, rewardmenuHolder.transform);
 		}
     }
 

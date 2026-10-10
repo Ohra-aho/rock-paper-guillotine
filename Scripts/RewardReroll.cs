@@ -32,7 +32,7 @@ public class RewardReroll : MonoBehaviour
         {
             reward_menus[i].GetComponent<Test>().UnPauseAnimation();
         }
-        MC.SpawnRewardMenu();
+        MC.SpawnRewardMenu(false);
         used = true;
     }
 }

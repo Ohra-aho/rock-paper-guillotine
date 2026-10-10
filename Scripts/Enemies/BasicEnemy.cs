@@ -44,6 +44,8 @@ public class BasicEnemy : MonoBehaviour
 
     [HideInInspector] public bool off_balance_triggered = false;
 
+	public bool boss = false;
+
     private void Awake()
     {
         controller = GameObject.FindGameObjectWithTag("EnemyHolder");
@@ -154,8 +156,8 @@ public class BasicEnemy : MonoBehaviour
             }
         } else
         {
-            HB.InstaKill();
-            GameObject.Find("EventSystem").GetComponent<MainController>().Win();
+            //HB.InstaKill();
+            //GameObject.Find("EventSystem").GetComponent<MainController>().Win();
         }
     }
 
@@ -209,10 +211,10 @@ public class BasicEnemy : MonoBehaviour
                 current_pair.AddRange(temp);
             }
 
-            if(current_pair.Count == 0)
+            /*if(current_pair.Count == 0)
             {
                 GameObject.Find("EventSystem").GetComponent<MainController>().Win();
-            }
+            }*/
         }
     }
 

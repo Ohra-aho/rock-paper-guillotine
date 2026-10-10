@@ -28,9 +28,13 @@ public class Anvil : MonoBehaviour
 					buff_two.timer = 0;
 					buff_two.damage_buff = 1;
 					buff_two.id = "Anvil_2";
+					new_buff.visible_buff = false;
+					new_buff.reminder = "";
 				}
 			};
 			new_buff.id = GetComponent<Weapon>().name;
+			new_buff.visible_buff = true;
+			new_buff.reminder = "After use, +1 damage permanently.";
 			new_buff.AddBuff();
 		}
 	}

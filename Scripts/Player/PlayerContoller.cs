@@ -10,7 +10,7 @@ public class PlayerContoller : MonoBehaviour
     private EnemyController currentEnemy;
     public HealthBar HB;
 
-    private int maxHealth = 2;
+    private int maxHealth = 3;
     [HideInInspector] public int damage = 0;
     [HideInInspector] public int armor = 0;
 
@@ -229,10 +229,10 @@ public class PlayerContoller : MonoBehaviour
         PlayerWheels[unlocked_wheel].SetActive(true);
         PlayerWheels[unlocked_wheel].transform.SetAsFirstSibling();
         GameObject.Find("PlayerWeaponDetector").GetComponent<WeaponDetector>().weaponWheel = PlayerWheels[unlocked_wheel];
-        maxHealth = unlocked_wheel + 1;
-		HB.removed_damage = 0;
-        HB.IncreaseHealthBar(1, false);
-        HB.HealToFull();
+        //maxHealth = unlocked_wheel + 1;
+		//HB.removed_damage = 0;
+        //HB.IncreaseHealthBar(1, false);
+        //HB.HealToFull();
 		if(!start) MC.GetComponent<SaveHub>().SaveAll();
     }
 
