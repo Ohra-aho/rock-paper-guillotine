@@ -34,19 +34,19 @@ public class Die : MonoBehaviour
 			GameObject buff = RI.transform.GetChild(i).GetComponent<Weapon>().GetCertainBuff(GetComponent<Weapon>().name);
 			if(buff != null)
 			{
-				buff.GetComponent<Buff>().damage_buff = damage;
+				/*buff.GetComponent<Buff>().damage_buff = damage;
 				buff.GetComponent<Buff>().timer = 1000;
 				if(buff.GetComponent<Buff>().damage_buff > 0) {
 					buff.GetComponent<Buff>().reminder = "+"+buff.GetComponent<Buff>().damage_buff+" damage until used.";
 					buff.GetComponent<Buff>().visible_buff = true;
-				}
+				}*/
 			} else
 			{
 				if(GetComponent<BuffController>().damage_bonus > 0) {
 					GetComponent<BuffController>().reminder = "+"+GetComponent<BuffController>().damage_bonus+" damage until used.";
 					GetComponent<BuffController>().visible_buff = true;
+					GetComponent<BuffController>().AddBuff(RI.transform.GetChild(i));
 				}
-				GetComponent<BuffController>().AddBuff(RI.transform.GetChild(i));
 			}
 		}
 	}
