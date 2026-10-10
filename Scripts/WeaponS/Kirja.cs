@@ -22,6 +22,8 @@ public class Kirja : MonoBehaviour
 		if(!used)
 		{
 			used = true;
+			GetComponent<BuffController>().armor_bonus = CountPapers();
+			GetComponent<BuffController>().reminder = "+"+CountPapers()+" armor.";
 			GetComponent<BuffController>().Equip();
 		}
 	}
@@ -29,5 +31,19 @@ public class Kirja : MonoBehaviour
 	public void Reset()
 	{
 		used = false;
+	}
+
+	private int CountPapers()
+	{
+		int temp = 0;
+		List<Weapon> weapons = GetComponent<Weapon>().player_owner.GetComponent<PlayerContoller>().GetWeapons();
+		for(int i = 0; i < weapons.Count; i++)
+		{
+			if(weapons[i].GetComponent<Weapon>().GiveEffectiveType() == MainController.Choise.paperi)
+			{
+				temp++;
+			}
+		}
+		return temp;
 	}
 }

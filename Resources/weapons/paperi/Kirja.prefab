@@ -104,10 +104,12 @@ MonoBehaviour:
   damage: 1
   armor: 0
   name: Book
-  description: Once each fight, after use, +1 armor to all weapons for 2 turns.
+  description: Once each fight, after use, +1 armor to all weapons for each "paper"
+    you have equipped for 2 turns.
   sprite: {fileID: 21300000, guid: 34e3e244d74991241b6800a2c43e7ebe, type: 3}
   tiers: []
   tier: 0
+  prize: 0
   toughness: 0
   first_turn:
     m_PersistentCalls:
