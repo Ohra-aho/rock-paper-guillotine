@@ -108,6 +108,8 @@ MonoBehaviour:
   sprite: {fileID: 21300000, guid: 00adc4a6e34b4d04ca28dbb8bc694812, type: 3}
   tiers: []
   tier: 1
+  prize: 0
+  toughness: 0
   first_turn:
     m_PersistentCalls:
       m_Calls: []
@@ -167,7 +169,19 @@ MonoBehaviour:
       m_Calls: []
   eachTurn:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 5823301112484596032}
+        m_TargetAssemblyTypeName: BuffController, Assembly-CSharp
+        m_MethodName: Equip
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   damage_modifier:
     m_PersistentCalls:
       m_Calls: []
@@ -194,6 +208,7 @@ MonoBehaviour:
   executioner_comment: 
   favourite: 
   dont_load: 0
+  token: 0
 --- !u!114 &5823301112484596032
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -246,6 +261,8 @@ MonoBehaviour:
   destructive: 0
   heal_disabler: 0
   stackable: 0
+  visible_buff: 0
+  visible_debuff: 0
 --- !u!114 &6798209522052519100
 MonoBehaviour:
   m_ObjectHideFlags: 0

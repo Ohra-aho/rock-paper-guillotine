@@ -101,7 +101,7 @@ MonoBehaviour:
   spammable: 0
   type: 0
   og_type: 0
-  damage: 1
+  damage: 0
   armor: 0
   name: Die
   description: After use, +0 - +3 damage to all weapons until used.
