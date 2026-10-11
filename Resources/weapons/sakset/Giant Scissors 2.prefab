@@ -107,6 +107,7 @@ MonoBehaviour:
   sprite: {fileID: 21300000, guid: 8079ea8aaec100743a2a5bdcf6c38154, type: 3}
   tiers: []
   tier: 0
+  prize: 0
   toughness: 0
   first_turn:
     m_PersistentCalls:
@@ -164,7 +165,19 @@ MonoBehaviour:
       m_Calls: []
   onDestruction:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 5125933731921651048}
+        m_TargetAssemblyTypeName: GiantScissors, Assembly-CSharp
+        m_MethodName: DebuffGiantScissors
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   eachTurn:
     m_PersistentCalls:
       m_Calls: []

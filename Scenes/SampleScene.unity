@@ -33873,6 +33873,7 @@ MonoBehaviour:
   - {fileID: 1944698211339908181, guid: 7ca9901d0f223e24eb783636c31ed2ef, type: 3}
   - {fileID: 1944698211339908181, guid: 92260c6108919504fb85524999eb4c0b, type: 3}
   - {fileID: 1944698211339908181, guid: d13bf3d6526630c4db5fb05ebdbbd059, type: 3}
+  - {fileID: 1944698211339908181, guid: dce2e8d034c82094694ad80e5bb98517, type: 3}
   all: []
   all_weapons: 0
 --- !u!114 &1366762623

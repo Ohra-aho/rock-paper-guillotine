@@ -4,28 +4,17 @@ using UnityEngine;
 
 public class Drill : MonoBehaviour
 {
-    private void Awake()
-	{
-		GetComponent<BuffController>().endPhase = true;
-		GetComponent<BuffController>().buff_requirement = (Weapon w) => {return true; };
-		GetComponent<BuffController>().special = (Weapon) => { GiveStacks(); };
-	}
-
-	public void GiveStacks()
-	{
-		TableController TC = GameObject.Find("Table").GetComponent<TableController>();
-		if(TC.player_damage > 0 && TC.player_armor > 0)
+   	public void Activate()
+    {
+		List<Weapon> weapons = GetComponent<Weapon>().player_owner.GetWeapons();
+		List<Weapon> possible_weapons = new List<Weapon>();
+		for(int i = 0; i < weapons.Count; i++)
 		{
-			GetComponent<Stacking>().IncreaseStacks(1);
+			if(weapons[i].GetComponent<Stacking>())
+			{
+				possible_weapons.Add(weapons[i]);
+			}
 		}
-	}
-
-	public void UseStacks()
-	{
-		if(GetComponent<Stacking>().stacks >= 2)
-		{
-			GetComponent<Stacking>().DecreaseStacks(2);
-			GetComponent<EffectDamage>().DealDamage(GetComponent<Weapon>());
-		}
-	}
+		if(possible_weapons.Count > 0) possible_weapons[Random.Range(0, possible_weapons.Count)].GetComponent<Stacking>().IncreaseStacks(1);
+    }
 }

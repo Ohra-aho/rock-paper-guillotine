@@ -6,13 +6,13 @@ public class Rituaali : MonoBehaviour
 {
     private void Awake()
     {
-        GetComponent<BuffController>().special = DealDamage;
-        GetComponent<BuffController>().endPhase = true;
-        GetComponent<BuffController>().buff_requirement = (Weapon weapon) => { return true; };
+        GetComponent<BuffController>().special = GivePoints;
+        GetComponent<BuffController>().gain_points = true;
+        GetComponent<BuffController>().buff_requirement = (Weapon weapon) => { return weapon.GetComponent<Stacking>(); };
     }
 
-    public void DealDamage(Weapon weapon)
+    public void GivePoints(Weapon weapon)
     {
-        GetComponent<EffectDamage>().DealDamage(weapon);
+        weapon.GetComponent<Stacking>().stacks++;
     }
 }
