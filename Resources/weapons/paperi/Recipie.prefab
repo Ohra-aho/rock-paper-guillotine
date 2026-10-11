@@ -104,11 +104,12 @@ MonoBehaviour:
   damage: 1
   armor: 0
   name: Recipe
-  description: After use, if you gain points during the next 2 turns, gain 2 additional
-    points.
+  description: After use, the next time you gain points with any weapon, you gain
+    1 additional point.
   sprite: {fileID: 21300000, guid: 4f613fc27d20e614b92c008b7d70c94a, type: 3}
   tiers: []
   tier: 0
+  prize: 0
   toughness: 0
   first_turn:
     m_PersistentCalls:
@@ -204,7 +205,7 @@ MonoBehaviour:
   pick_barks:
   - What are you cooking up?
   - Little hard to make work, but effective when it triggers. 9
-  - You have a favourite food?
+  - Do you have a favourite food?
   executioner_comment: Let's break the machine.
   favourite: At least it didn't overload.
   dont_load: 0

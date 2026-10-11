@@ -17,6 +17,7 @@ public class PaperPlane : MonoBehaviour
 		{
 			GetComponent<EffectDamage>().amount = armor_found;
 			GetComponent<EffectDamage>().DealDamage(GetComponent<Weapon>());
+			GetComponent<WeaponSpawner>().SpawnOnlyWeapon();
 			GetComponent<SelfDestruct>().Destruct();
 		}
 	}

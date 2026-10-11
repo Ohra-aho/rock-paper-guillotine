@@ -16,6 +16,7 @@ GameObject:
   - component: {fileID: 700621214857790383}
   - component: {fileID: -817986702457442356}
   - component: {fileID: -7194538684188236619}
+  - component: {fileID: 7687482221995485651}
   m_Layer: 5
   m_Name: Paperilennokki
   m_TagString: Untagged
@@ -106,10 +107,11 @@ MonoBehaviour:
   armor: 0
   name: Paper plane
   description: After use, deals damage equal to the total amount of armor on all
-    of your weapons and self-destructs.
+    of your weapons and returns to your inventory..
   sprite: {fileID: 21300000, guid: 824ed9c4c421ec34d8dbfaebda92c2b9, type: 3}
   tiers: []
   tier: 0
+  prize: 0
   toughness: 0
   first_turn:
     m_PersistentCalls:
@@ -263,3 +265,18 @@ MonoBehaviour:
   destroyed: 0
   disabled: 0
   toughness: 0
+--- !u!114 &7687482221995485651
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1944698211339908181}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e0a0aefa7bae8d54591f153a0e6ed2f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spawn_limit: 0
+  weapons:
+  - {fileID: 1944698211339908181}
