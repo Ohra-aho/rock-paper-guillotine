@@ -483,6 +483,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!114 &33008129
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -702,6 +703,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!1 &38805232
 GameObject:
   m_ObjectHideFlags: 0
@@ -841,6 +843,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 0.95
   stereo_pan: 0.5
+  clips: []
 --- !u!1001 &74755590
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6917,6 +6920,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0.5
+  clips: []
 --- !u!1 &105054072
 GameObject:
   m_ObjectHideFlags: 0
@@ -7131,6 +7135,7 @@ MonoBehaviour:
   volume_modifier: 10
   pitch: 1
   stereo_pan: 0.5
+  clips: []
 --- !u!1 &116891183
 GameObject:
   m_ObjectHideFlags: 0
@@ -7276,6 +7281,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!114 &135381825
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7731,6 +7737,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0.2
+  clips: []
 --- !u!1 &153629654
 GameObject:
   m_ObjectHideFlags: 0
@@ -7869,6 +7876,7 @@ MonoBehaviour:
   volume_modifier: 2
   pitch: 1.5
   stereo_pan: 0.5
+  clips: []
 --- !u!1 &172741882
 GameObject:
   m_ObjectHideFlags: 0
@@ -8192,6 +8200,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!114 &184569326
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8620,6 +8629,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: -0.5
+  clips: []
 --- !u!1 &229211563
 GameObject:
   m_ObjectHideFlags: 0
@@ -9532,6 +9542,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!1 &262385043
 GameObject:
   m_ObjectHideFlags: 0
@@ -9843,6 +9854,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!1 &280003051
 GameObject:
   m_ObjectHideFlags: 0
@@ -10066,6 +10078,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!1 &282660334
 GameObject:
   m_ObjectHideFlags: 0
@@ -10491,6 +10504,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!1 &302570826
 GameObject:
   m_ObjectHideFlags: 0
@@ -11142,6 +11156,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0.2
+  clips: []
 --- !u!1 &370411299
 GameObject:
   m_ObjectHideFlags: 0
@@ -11274,6 +11289,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: -0.5
+  clips: []
 --- !u!1 &375725918
 GameObject:
   m_ObjectHideFlags: 0
@@ -11327,6 +11343,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: -0.5
+  clips: []
 --- !u!1 &380397179
 GameObject:
   m_ObjectHideFlags: 0
@@ -11836,6 +11853,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!1 &428798174
 GameObject:
   m_ObjectHideFlags: 0
@@ -11893,6 +11911,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!114 &428798177
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12138,6 +12157,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!114 &436738195
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12502,6 +12522,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!1 &486049472
 GameObject:
   m_ObjectHideFlags: 0
@@ -12952,6 +12973,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!114 &497058715
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -13804,6 +13826,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0.5
+  clips: []
 --- !u!1 &540818878
 GameObject:
   m_ObjectHideFlags: 0
@@ -14184,6 +14207,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!1 &590252581
 GameObject:
   m_ObjectHideFlags: 0
@@ -14433,6 +14457,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!114 &597102188
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -14611,6 +14636,8 @@ Transform:
   - {fileID: 1416194258}
   - {fileID: 2120854073}
   - {fileID: 486049473}
+  - {fileID: 1934143680}
+  - {fileID: 1304925581}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &619394800
@@ -14869,6 +14896,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!1 &650838406
 GameObject:
   m_ObjectHideFlags: 0
@@ -15209,6 +15237,7 @@ MonoBehaviour:
   volume_modifier: 0.6
   pitch: 1
   stereo_pan: 0.5
+  clips: []
 --- !u!1 &710133546
 GameObject:
   m_ObjectHideFlags: 0
@@ -15505,6 +15534,7 @@ MonoBehaviour:
   volume_modifier: 2
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!1 &731625934
 GameObject:
   m_ObjectHideFlags: 0
@@ -16305,6 +16335,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!1 &747768331
 GameObject:
   m_ObjectHideFlags: 0
@@ -16663,6 +16694,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!1 &765724443
 GameObject:
   m_ObjectHideFlags: 0
@@ -17354,6 +17386,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!114 &831650637
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -22686,6 +22719,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!1 &922596012
 GameObject:
   m_ObjectHideFlags: 0
@@ -23349,6 +23383,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!1 &967173487
 GameObject:
   m_ObjectHideFlags: 0
@@ -23880,6 +23915,7 @@ MonoBehaviour:
   volume_modifier: 3
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!114 &1009144836
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -24624,6 +24660,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!114 &1058613032
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -25064,6 +25101,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!1 &1066024785
 GameObject:
   m_ObjectHideFlags: 0
@@ -25210,7 +25248,7 @@ MonoBehaviour:
   first_achievement: {fileID: 3768069680275742937, guid: 99006f26adc5acd49abd06638b7162b1, type: 3}
   first_achievement_pick: {fileID: 3768069680275742937, guid: 39c82e93799bfb144b2ce049b6338ea2, type: 3}
   executioner: 0
-  debug: 1
+  debug: 0
   museum_active: 0
   cellar: {fileID: 606367767}
   the_q: {fileID: 1891357473}
@@ -25524,6 +25562,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: -0.5
+  clips: []
 --- !u!1 &1106932223
 GameObject:
   m_ObjectHideFlags: 0
@@ -25735,6 +25774,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!1 &1107023816
 GameObject:
   m_ObjectHideFlags: 0
@@ -25880,6 +25920,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!1 &1123036500
 GameObject:
   m_ObjectHideFlags: 0
@@ -26023,6 +26064,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!1 &1125603469
 GameObject:
   m_ObjectHideFlags: 0
@@ -31052,6 +31094,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!114 &1163912657
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -31275,6 +31318,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!114 &1179282884
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -31665,6 +31709,7 @@ MonoBehaviour:
   volume_modifier: 2
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!1 &1203160100
 GameObject:
   m_ObjectHideFlags: 0
@@ -31722,6 +31767,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!114 &1203160103
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -32017,6 +32063,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!1 &1226821337
 GameObject:
   m_ObjectHideFlags: 0
@@ -32211,6 +32258,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0.5
+  clips: []
 --- !u!1 &1250560723
 GameObject:
   m_ObjectHideFlags: 0
@@ -32718,6 +32766,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0.5
+  clips: []
 --- !u!1 &1284423198
 GameObject:
   m_ObjectHideFlags: 0
@@ -32886,6 +32935,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: -0.5
+  clips: []
 --- !u!1 &1298052907
 GameObject:
   m_ObjectHideFlags: 0
@@ -33109,6 +33159,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!1 &1300552744
 GameObject:
   m_ObjectHideFlags: 0
@@ -33321,6 +33372,176 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0
+  clips: []
+--- !u!1 &1304925580
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1304925581}
+  - component: {fileID: 1304925584}
+  - component: {fileID: 1304925583}
+  - component: {fileID: 1304925582}
+  m_Layer: 0
+  m_Name: idle music
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1304925581
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1304925580}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 606367768}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1304925582
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1304925580}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3dd58932160c3fb4695a3154954103b1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  battle: 0
+--- !u!114 &1304925583
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1304925580}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fafee620d2b721a4e89ec64bdd59f2fe, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  type: Music
+  clip: {fileID: 8300000, guid: 211b5c33122006a48ab12be51375c4a5, type: 3}
+  loop: 1
+  ongoing: 1
+  mute: 0
+  volume: 1
+  volume_modifier: 1
+  pitch: 1
+  stereo_pan: 0
+  clips:
+  - {fileID: 8300000, guid: 211b5c33122006a48ab12be51375c4a5, type: 3}
+  - {fileID: 8300000, guid: c28e2c666146c30458fa71fe5a97cc5f, type: 3}
+  - {fileID: 8300000, guid: 04b335c382eb9e840b8271766ecfcec8, type: 3}
+  - {fileID: 8300000, guid: 1d0fc19ffc51b6b47aea35a091299902, type: 3}
+--- !u!82 &1304925584
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1304925580}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &1314088976 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1371170088414111626, guid: d50a185013fb8f24e90a705f2170d6cd, type: 3}
@@ -33871,9 +34092,6 @@ MonoBehaviour:
   - {fileID: 1944698211339908181, guid: ebf3e4fcc83193d4e9f5d0940b693605, type: 3}
   - {fileID: 1944698211339908181, guid: 405c03564d6157745a18644d35f52eb8, type: 3}
   - {fileID: 1944698211339908181, guid: 7ca9901d0f223e24eb783636c31ed2ef, type: 3}
-  - {fileID: 1944698211339908181, guid: 92260c6108919504fb85524999eb4c0b, type: 3}
-  - {fileID: 1944698211339908181, guid: d13bf3d6526630c4db5fb05ebdbbd059, type: 3}
-  - {fileID: 1944698211339908181, guid: dce2e8d034c82094694ad80e5bb98517, type: 3}
   all: []
   all_weapons: 0
 --- !u!114 &1366762623
@@ -33957,6 +34175,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!114 &1375676443
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -34830,6 +35049,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!114 &1430334446
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -35124,6 +35344,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0.5
+  clips: []
 --- !u!1 &1439083351
 GameObject:
   m_ObjectHideFlags: 0
@@ -41948,6 +42169,7 @@ MonoBehaviour:
   volume_modifier: 2
   pitch: 1
   stereo_pan: -0.1
+  clips: []
 --- !u!1 &1539829269
 GameObject:
   m_ObjectHideFlags: 0
@@ -42703,6 +42925,7 @@ MonoBehaviour:
   volume_modifier: 5
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!1 &1622991873
 GameObject:
   m_ObjectHideFlags: 0
@@ -42925,6 +43148,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!1 &1641378577
 GameObject:
   m_ObjectHideFlags: 0
@@ -44599,6 +44823,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!1 &1718529738
 GameObject:
   m_ObjectHideFlags: 0
@@ -44652,6 +44877,7 @@ MonoBehaviour:
   volume_modifier: 0.6
   pitch: 1
   stereo_pan: 0.5
+  clips: []
 --- !u!1 &1725346263
 GameObject:
   m_ObjectHideFlags: 0
@@ -44789,6 +45015,7 @@ MonoBehaviour:
   volume_modifier: 1.5
   pitch: 1
   stereo_pan: -0.3
+  clips: []
 --- !u!1 &1734062191
 GameObject:
   m_ObjectHideFlags: 0
@@ -45215,6 +45442,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0.5
+  clips: []
 --- !u!1 &1773602589
 GameObject:
   m_ObjectHideFlags: 0
@@ -50459,6 +50687,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!114 &1807013503
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -50752,6 +50981,7 @@ MonoBehaviour:
   volume_modifier: 3
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!1 &1812507806
 GameObject:
   m_ObjectHideFlags: 0
@@ -50983,6 +51213,7 @@ MonoBehaviour:
   volume_modifier: 3
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!1 &1816700566
 GameObject:
   m_ObjectHideFlags: 0
@@ -51193,6 +51424,7 @@ MonoBehaviour:
   volume_modifier: 3
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!1 &1817942851
 GameObject:
   m_ObjectHideFlags: 0
@@ -51369,6 +51601,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!1 &1821691624
 GameObject:
   m_ObjectHideFlags: 0
@@ -57636,6 +57869,179 @@ MeshRenderer:
   m_SortingLayer: 4
   m_SortingOrder: 13
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!1 &1934143679
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1934143680}
+  - component: {fileID: 1934143683}
+  - component: {fileID: 1934143682}
+  - component: {fileID: 1934143681}
+  m_Layer: 0
+  m_Name: combat music
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1934143680
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1934143679}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 606367768}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1934143681
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1934143679}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3dd58932160c3fb4695a3154954103b1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  battle: 1
+--- !u!114 &1934143682
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1934143679}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fafee620d2b721a4e89ec64bdd59f2fe, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  type: Music
+  clip: {fileID: 8300000, guid: 309219cd36a1e0947a720edc96a7affe, type: 3}
+  loop: 1
+  ongoing: 1
+  mute: 0
+  volume: 1
+  volume_modifier: 1
+  pitch: 1
+  stereo_pan: 0
+  clips:
+  - {fileID: 8300000, guid: 309219cd36a1e0947a720edc96a7affe, type: 3}
+  - {fileID: 8300000, guid: 8e17384df187c1d4d9ae22b6f351f9ce, type: 3}
+  - {fileID: 8300000, guid: 196500d704de7404e860bce7ca081ab2, type: 3}
+  - {fileID: 8300000, guid: 42842f49cb869614a9a4fe72ff7c2600, type: 3}
+  - {fileID: 8300000, guid: f19b518bc341c7b499128839c5692dc8, type: 3}
+  - {fileID: 8300000, guid: 24d83de83fd27e04bb1d5865e186744a, type: 3}
+  - {fileID: 8300000, guid: d988796f510dd354e929946e402b97b9, type: 3}
+  - {fileID: 8300000, guid: 4769d1c1722781c45bf2bab639e597bc, type: 3}
+--- !u!82 &1934143683
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1934143679}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &1943056424
 GameObject:
   m_ObjectHideFlags: 0
@@ -58204,6 +58610,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!1 &1980713559
 GameObject:
   m_ObjectHideFlags: 0
@@ -58257,6 +58664,7 @@ MonoBehaviour:
   volume_modifier: 0.1
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!1 &1985048669
 GameObject:
   m_ObjectHideFlags: 0
@@ -58344,6 +58752,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: -0.5
+  clips: []
 --- !u!1 &1995770052 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1371170088414111626, guid: a58b1fb028afc734792da4c072e51e83, type: 3}
@@ -59028,6 +59437,7 @@ MonoBehaviour:
   volume_modifier: 1
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!1 &2053160901
 GameObject:
   m_ObjectHideFlags: 0
@@ -59081,6 +59491,7 @@ MonoBehaviour:
   volume_modifier: 2
   pitch: 1
   stereo_pan: 0
+  clips: []
 --- !u!1 &2065938248
 GameObject:
   m_ObjectHideFlags: 0
@@ -60211,6 +60622,7 @@ MonoBehaviour:
   volume_modifier: 1.5
   pitch: 0.95
   stereo_pan: -0.3
+  clips: []
 --- !u!1 &2140750886
 GameObject:
   m_ObjectHideFlags: 0

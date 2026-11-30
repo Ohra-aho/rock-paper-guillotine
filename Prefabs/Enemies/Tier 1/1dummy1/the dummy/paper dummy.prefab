@@ -105,10 +105,11 @@ MonoBehaviour:
   damage: 1
   armor: 0
   name: Palm
-  description: This weapon is a "paper".
+  description: Try scissors.
   sprite: {fileID: 21300000, guid: ba31cc9918de14f4bbea9568b031ea86, type: 3}
   tiers: []
   tier: 0
+  prize: 0
   toughness: 0
   first_turn:
     m_PersistentCalls:

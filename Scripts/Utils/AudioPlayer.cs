@@ -15,6 +15,8 @@ public class AudioPlayer : MonoBehaviour
     public float stereo_pan;
 
     SoundSettings settings;
+
+	public List<AudioClip> clips;
     
     // Start is called before the first frame update
     void Start()
