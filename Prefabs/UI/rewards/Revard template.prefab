@@ -172,7 +172,7 @@ SpriteRenderer:
   m_SortingLayerID: 363967985
   m_SortingLayer: 4
   m_SortingOrder: 2
-  m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
+  m_Sprite: {fileID: 21300000, guid: a559c5ba4169cb44bb0f7c104b538393, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -209,8 +209,8 @@ Transform:
   m_GameObject: {fileID: 4575257167172277877}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: 0.5, y: -0.03, z: 0}
+  m_LocalScale: {x: 0.871884, y: 0.89008504, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1918855741781788208}
@@ -257,7 +257,7 @@ SpriteRenderer:
   m_SortingLayerID: 363967985
   m_SortingLayer: 4
   m_SortingOrder: 2
-  m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
+  m_Sprite: {fileID: 21300000, guid: a559c5ba4169cb44bb0f7c104b538393, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -348,7 +348,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 21300000, guid: 990488802dae5a541921bab3f94cbe91, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 5ffa1431b98ecbd41852eb7f2c71bfb5, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -356,7 +356,7 @@ SpriteRenderer:
   m_Size: {x: 5, y: 3}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 0
+  m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
 --- !u!114 &1770462993306789582
@@ -373,6 +373,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   actualReward: {fileID: 0}
   Info: {fileID: 3827492144287251575, guid: 41d786849bf95294db81c7960312bfc9, type: 3}
+  info_2: {fileID: 3827492144287251575, guid: e0b01685e92daac44a8752eabe908431, type: 3}
   disabled: 0
   symbols:
   - {fileID: 21300000, guid: 95f724b909ecdb94d88fa04576f68942, type: 3}
@@ -384,7 +385,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 83fc2a79bceb4c249bcf68be3aa43d9a, type: 3}
   - {fileID: 21300000, guid: 8977aab7d46fd6b44856657c7c365274, type: 3}
   - {fileID: 21300000, guid: eff7c6c3752222d46a24cfff4f967015, type: 3}
-  - {fileID: 21300000, guid: eff7c6c3752222d46a24cfff4f967015, type: 3}
+  - {fileID: 21300000, guid: 5ffa1431b98ecbd41852eb7f2c71bfb5, type: 3}
   message: {fileID: 0}
 --- !u!114 &3974445024432155974
 MonoBehaviour:

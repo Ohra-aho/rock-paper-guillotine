@@ -9,6 +9,7 @@ public class Revard : MonoBehaviour
     GameObject player;
     public GameObject actualReward;
     public GameObject Info;
+	public GameObject info_2;
 
     private GameObject visibleInfo;
 
@@ -61,13 +62,19 @@ public class Revard : MonoBehaviour
 		re_re.GetComponent<RewardReroll>().reward_open = false;
 		re_re.GetComponent<Test>().PlayAudio(0);
 		ActivatePickBark();
+		if(actualReward.GetComponent<Weapon>().boss_reward)
+		{
+			GameObject.Find("deck 1").GetComponent<BossRewardDeck>().CheckRewards();
+		}
     }
 
     public void DisplayInfo()
     {
         if(!disabled && (MC.game_state == MainController.State.reward ||  MC.game_state == MainController.State.re_arming))
 		{
-			visibleInfo = Instantiate(Info, GameObject.Find("Canvas").transform);
+			if(!actualReward.GetComponent<Weapon>().boss_reward) visibleInfo = Instantiate(Info, GameObject.Find("Canvas").transform);
+			else visibleInfo = Instantiate(info_2, GameObject.Find("Canvas").transform);
+
 			visibleInfo.transform.position =
 				Camera.main.ScreenToWorldPoint(
 					new Vector3(
@@ -80,46 +87,65 @@ public class Revard : MonoBehaviour
 			//Display actual info into the popup
 			if (actualReward.GetComponent<Weapon>())
 			{
-				visibleInfo.transform.GetChild(0).GetComponent<RectTransform>().sizeDelta = new Vector2(68, 26);
-				visibleInfo.transform.GetChild(0).GetComponent<RectTransform>().localPosition = new Vector2(-11f, 57.3f);
-
-				visibleInfo.transform.GetChild(0)
-					.GetComponent<TextMeshProUGUI>().text = actualReward.GetComponent<Weapon>().name;
-				visibleInfo.transform.GetChild(1).GetChild(0)
-					.GetComponent<TextMeshProUGUI>().text = actualReward.GetComponent<Weapon>().damage.ToString();
-				visibleInfo.transform.GetChild(1).GetChild(1)
-					.GetComponent<TextMeshProUGUI>().text = actualReward.GetComponent<Weapon>().armor.ToString();
-
-				if (actualReward.GetComponent<Stacking>())
+				if(!actualReward.GetComponent<Weapon>().boss_reward)
 				{
-					visibleInfo.transform.GetChild(1).GetChild(2).gameObject.SetActive(true);
-					visibleInfo.GetComponent<RectTransform>().GetChild(1).localScale = new Vector2(0.9f, 0.9f);
-					visibleInfo.transform.GetChild(1).GetChild(2)
-						.GetComponent<TextMeshProUGUI>().text = actualReward.GetComponent<Stacking>().stacks.ToString();
+					visibleInfo.transform.GetChild(0).GetComponent<RectTransform>().sizeDelta = new Vector2(68, 26);
+					visibleInfo.transform.GetChild(0).GetComponent<RectTransform>().localPosition = new Vector2(-11f, 57.3f);
+					
+					visibleInfo.transform.GetChild(0)
+						.GetComponent<TextMeshProUGUI>().text = actualReward.GetComponent<Weapon>().name;
+					visibleInfo.transform.GetChild(1).GetChild(0)
+						.GetComponent<TextMeshProUGUI>().text = actualReward.GetComponent<Weapon>().damage.ToString();
+					visibleInfo.transform.GetChild(1).GetChild(1)
+						.GetComponent<TextMeshProUGUI>().text = actualReward.GetComponent<Weapon>().armor.ToString();	
+
+					if (actualReward.GetComponent<Stacking>())
+					{
+						visibleInfo.transform.GetChild(1).GetChild(2).gameObject.SetActive(true);
+						visibleInfo.GetComponent<RectTransform>().GetChild(1).localScale = new Vector2(0.9f, 0.9f);
+						visibleInfo.transform.GetChild(1).GetChild(2)
+							.GetComponent<TextMeshProUGUI>().text = actualReward.GetComponent<Stacking>().stacks.ToString();
+					}
+					
+
+					visibleInfo.transform.GetChild(2)
+						.GetComponent<TextMeshProUGUI>().text = actualReward.GetComponent<Weapon>().description;
+
+					visibleInfo.transform.GetChild(3).gameObject.SetActive(true);
+					switch(actualReward.GetComponent<Weapon>().type)
+					{
+						case MainController.Choise.kivi:
+							visibleInfo.transform.GetChild(3).GetComponent<Image>().sprite = symbols[0];
+							break;
+						case MainController.Choise.paperi:
+							visibleInfo.transform.GetChild(3).GetComponent<Image>().sprite = symbols[1];
+							break;
+						case MainController.Choise.sakset:
+							visibleInfo.transform.GetChild(3).GetComponent<Image>().sprite = symbols[2];
+							break;
+						case MainController.Choise.useless:
+							visibleInfo.transform.GetChild(3).GetComponent<Image>().sprite = symbols[3];
+							break;
+						case MainController.Choise.voittamaton:
+							visibleInfo.transform.GetChild(3).GetComponent<Image>().sprite = symbols[4];
+							break;
+					}      
+				}
+				else
+				{
+					visibleInfo.transform.GetChild(0).GetComponent<TextMeshProUGUI>().text = actualReward.GetComponent<Weapon>().name;
+					visibleInfo.transform.GetChild(2).GetComponent<TextMeshProUGUI>().text = actualReward.GetComponent<Weapon>().description;
+					if(actualReward.GetComponent<Stacking>())
+					{
+						visibleInfo.transform.GetChild(1).gameObject.SetActive(true);
+						visibleInfo.transform.GetChild(1).GetComponent<TextMeshProUGUI>().text = actualReward.GetComponent<Stacking>().stacks.ToString();
+					} else
+					{
+						visibleInfo.transform.GetChild(1).gameObject.SetActive(false);
+					}
 				}
 
-				visibleInfo.transform.GetChild(2)
-					.GetComponent<TextMeshProUGUI>().text = actualReward.GetComponent<Weapon>().description;
-
-				visibleInfo.transform.GetChild(3).gameObject.SetActive(true);
-				switch(actualReward.GetComponent<Weapon>().type)
-				{
-					case MainController.Choise.kivi:
-						visibleInfo.transform.GetChild(3).GetComponent<Image>().sprite = symbols[0];
-						break;
-					case MainController.Choise.paperi:
-						visibleInfo.transform.GetChild(3).GetComponent<Image>().sprite = symbols[1];
-						break;
-					case MainController.Choise.sakset:
-						visibleInfo.transform.GetChild(3).GetComponent<Image>().sprite = symbols[2];
-						break;
-					case MainController.Choise.useless:
-						visibleInfo.transform.GetChild(3).GetComponent<Image>().sprite = symbols[3];
-						break;
-					case MainController.Choise.voittamaton:
-						visibleInfo.transform.GetChild(3).GetComponent<Image>().sprite = symbols[4];
-						break;
-				}                
+				          
 			}	
 		}
     }

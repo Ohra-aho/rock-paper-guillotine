@@ -138,6 +138,8 @@ public class PlayerContoller : MonoBehaviour
 			WheelHolder.GetComponent<PlayerWheelHolder>().EquipWeapon(new_weapon);
         }
 		WheelHolder.GetComponent<PlayerWheelHolder>().InvokeAllEquipped();
+		
+		GameObject.Find("deck 1").GetComponent<BossRewardDeck>().CheckRewards();
     }
 
 	public void LoadBuffs(int index_1, int index_2, GameObject weapon)
