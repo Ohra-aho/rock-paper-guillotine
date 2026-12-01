@@ -181,9 +181,12 @@ public class InventoryMenu : MonoBehaviour
 			{
 				if(items[i].GetComponent<Weapon>())
 				{
-					GameObject temp = Instantiate(WeaponPref, transform.GetChild(0).GetChild(1));
-					temp.GetComponent<ClaimedWeapon>().weapon = items[i];
-					temp.GetComponent<ClaimedWeapon>().DispalyWeapon();
+					if(!items[i].GetComponent<Weapon>().boss_reward)
+					{
+						GameObject temp = Instantiate(WeaponPref, transform.GetChild(0).GetChild(1));
+						temp.GetComponent<ClaimedWeapon>().weapon = items[i];
+						temp.GetComponent<ClaimedWeapon>().DispalyWeapon();
+					}
 				}	
 			}
         }

@@ -13,9 +13,9 @@ GameObject:
   - component: {fileID: 8405579031819043326}
   - component: {fileID: 3098424137161797902}
   - component: {fileID: 3603452539436064434}
-  - component: {fileID: -4604273136472024359}
+  - component: {fileID: 4544796688378299923}
   m_Layer: 5
-  m_Name: r_paper
+  m_Name: r_scissors
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -102,12 +102,13 @@ MonoBehaviour:
   og_type: 0
   damage: 1
   armor: 0
-  name: The Paper
-  description: After use, heals 14 and self-destructs.
-  sprite: {fileID: 21300000, guid: 6a5e2160997a690439cf85d1952e227d, type: 3}
+  name: The Scissors
+  description: After use, gives +1 damage to the next weapon used and self-destructs.
+  sprite: {fileID: 21300000, guid: a56278f126898b44189be783c511476a, type: 3}
   tiers: []
   tier: 0
   prize: 0
+  boss_reward: 1
   toughness: 0
   first_turn:
     m_PersistentCalls:
@@ -124,9 +125,9 @@ MonoBehaviour:
   endPhase:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: -4604273136472024359}
-        m_TargetAssemblyTypeName: Healing, Assembly-CSharp
-        m_MethodName: Heal
+      - m_Target: {fileID: 4544796688378299923}
+        m_TargetAssemblyTypeName: Anvil, Assembly-CSharp
+        m_MethodName: 
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -232,7 +233,7 @@ MonoBehaviour:
   destroyed: 0
   disabled: 0
   toughness: 0
---- !u!114 &-4604273136472024359
+--- !u!114 &4544796688378299923
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -241,8 +242,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1944698211339908181}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 887b60ef131f09747a7e830915c05a49, type: 3}
+  m_Script: {fileID: 11500000, guid: d3cf5858ab372af47a1ba624bb0c37c5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  disabled: 0
-  amount: 15
+  buff: {fileID: 6801857526931469561, guid: cec5b576c4d00cc4796f048f8604ff81, type: 3}

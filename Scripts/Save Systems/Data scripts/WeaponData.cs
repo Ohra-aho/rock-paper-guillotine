@@ -15,6 +15,7 @@ public class WeaponData
 	public string path;
 	public int special_token;
 	public bool prize = false;
+	public bool boss_reward = false;
 
     public WeaponData(Weapon weapon)
     {
@@ -34,6 +35,7 @@ public class WeaponData
 
         buffs = ExtractBuffInfo(weapon);
 		prize = weapon.prize;
+		boss_reward = weapon.boss_reward;
 		if(weapon.name.Contains("Copy")) copy = true;
 		if(weapon.special_token != null) special_token = weapon.special_token.Invoke();
     }

@@ -154,6 +154,10 @@ public class PlayerInventory : MonoBehaviour
 						case "Sanctuary": folder += "/miracle"; break;
 						case "Smite": folder += "/miracle"; break;
 					}
+					if(loaded_weapons[0][i].boss_reward)
+					{
+						folder += "/boss rewards";
+					}
 				}
 				
 				folder += "/"+loaded_weapons[0][i].name;

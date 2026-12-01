@@ -585,7 +585,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1770462993306789582, guid: 117f0d4f7c45e1c47a96f801c23e260c, type: 3}
       propertyPath: tiers.Array.size
-      value: 3
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 1770462993306789582, guid: 117f0d4f7c45e1c47a96f801c23e260c, type: 3}
       propertyPath: tiers.Array.data[0]
@@ -597,6 +597,10 @@ PrefabInstance:
       objectReference: {fileID: 21300000, guid: 8977aab7d46fd6b44856657c7c365274, type: 3}
     - target: {fileID: 1770462993306789582, guid: 117f0d4f7c45e1c47a96f801c23e260c, type: 3}
       propertyPath: tiers.Array.data[2]
+      value: 
+      objectReference: {fileID: 21300000, guid: eff7c6c3752222d46a24cfff4f967015, type: 3}
+    - target: {fileID: 1770462993306789582, guid: 117f0d4f7c45e1c47a96f801c23e260c, type: 3}
+      propertyPath: tiers.Array.data[3]
       value: 
       objectReference: {fileID: 21300000, guid: eff7c6c3752222d46a24cfff4f967015, type: 3}
     - target: {fileID: 3146055761166103662, guid: 117f0d4f7c45e1c47a96f801c23e260c, type: 3}
