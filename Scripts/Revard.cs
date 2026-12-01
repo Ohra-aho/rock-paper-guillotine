@@ -65,6 +65,12 @@ public class Revard : MonoBehaviour
 		if(actualReward.GetComponent<Weapon>().boss_reward)
 		{
 			GameObject.Find("deck 1").GetComponent<BossRewardDeck>().CheckRewards();
+			GameObject[] reward_menus = GameObject.FindGameObjectsWithTag("Rewards");
+			for(int i = 0; i < reward_menus.Length; i++)
+			{
+				reward_menus[i].GetComponent<Test>().UnPauseAnimation();
+			}
+			MC.SpawnRewardMenu(false);
 		}
     }
 
