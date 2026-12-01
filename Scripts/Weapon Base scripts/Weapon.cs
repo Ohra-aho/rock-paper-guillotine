@@ -306,6 +306,7 @@ public class Weapon : MonoBehaviour
                 GameObject.Find("EventSystem").GetComponent<MainController>().Win(owner.GetComponent<BasicEnemy>().boss);
                 on_death.Invoke();
                 hb.dead = false;
+				GameObject.Find("progression bulbs").GetComponent<ProgressionBulbs>().Advance();
             }
         }
         else
