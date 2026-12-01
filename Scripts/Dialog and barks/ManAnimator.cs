@@ -134,6 +134,7 @@ public class ManAnimator : MonoBehaviour
                         }
                         current_frames.Clear();
                         current_frames = null;
+						dialog_box.GetComponent<DialogBox>().ClearBox();
                     }
                 }
                 else

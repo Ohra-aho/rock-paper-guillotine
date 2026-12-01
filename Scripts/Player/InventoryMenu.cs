@@ -31,9 +31,8 @@ public class InventoryMenu : MonoBehaviour
         transform.parent.GetComponent<Test>().PlayAnimation("OpenDrawer");
 		MC = GameObject.Find("EventSystem").GetComponent<MainController>();	
 		prev_state = MC.game_state;
-		if(MC.game_state != MainController.State.reward)
+		if(MC.game_state != MainController.State.reward && MC.game_state != MainController.State.favourite_pick)
 		{
-			//Debug.Log("QUEEEE");
 			MC.game_state = MainController.State.re_arming;	
 		}
 		GameObject reward_menu = GameObject.FindGameObjectWithTag("Rewards");

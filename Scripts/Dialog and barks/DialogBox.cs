@@ -95,5 +95,6 @@ public class DialogBox : MonoBehaviour
     public void ClearBox()
     {
         transform.GetChild(0).GetComponent<TextMeshProUGUI>().text = "";
+		current_line = "";
     }
 }

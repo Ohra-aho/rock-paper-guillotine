@@ -11,7 +11,6 @@ public class Ender : MonoBehaviour
 
 	public void End()
 	{
-		Debug.Log("QUEEEEEEEEE");
 		GameObject.Find("StartButton").GetComponent<StartButton>().end = true;
 		GameObject.Find("EventSystem").GetComponent<MainController>().SetNewState(MainController.State.favourite_pick);
 	}

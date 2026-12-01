@@ -19,7 +19,7 @@ public class FavouriteWeaponScript : MonoBehaviour
 		{
 			MC = GameObject.Find("EventSystem").GetComponent<MainController>();
 			MC.SetNewState(MainController.State.favourite_pick);
-			GameObject.Find("Canvas").transform.GetChild(17).gameObject.SetActive(true);
+			GameObject.Find("Canvas").transform.GetChild(21).gameObject.SetActive(true);
 			GameObject.Find("cellar scene").transform.GetChild(5).gameObject.SetActive(true);
 			GameObject.Find("PlayerWheelHolder").GetComponent<NonUIButton>().press.Invoke();
 			MC.GetComponent<RLController>().achievements.Add("Winner");

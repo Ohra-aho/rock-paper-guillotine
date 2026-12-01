@@ -166,7 +166,12 @@ public class StoryController : MonoBehaviour
 
     public void InvokeNextEvent()
     {
-        if(story_event_holder.transform.childCount == 0 && storyIndex < events.Count-1)
+		
+        if(
+			story_event_holder.transform.childCount == 0 
+			&& storyIndex < events.Count-1 
+			&& GetComponent<MainController>().game_state != MainController.State.dead
+		)
         {
             storyIndex++;
             Instantiate(events[storyIndex], story_event_holder.transform);
