@@ -35408,7 +35408,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1304925581
 Transform:
   m_ObjectHideFlags: 0
@@ -36282,6 +36282,7 @@ MonoBehaviour:
   - {fileID: 1944698211339908181, guid: 405c03564d6157745a18644d35f52eb8, type: 3}
   - {fileID: 1944698211339908181, guid: 7ca9901d0f223e24eb783636c31ed2ef, type: 3}
   - {fileID: 1944698211339908181, guid: 7dbcfb748d9038140987f46ff98b2830, type: 3}
+  - {fileID: 1944698211339908181, guid: 39dc8fe1bfdc74b4780efd33f0502c94, type: 3}
   all: []
   all_weapons: 0
 --- !u!114 &1366762623
@@ -61641,7 +61642,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1934143680
 Transform:
   m_ObjectHideFlags: 0
