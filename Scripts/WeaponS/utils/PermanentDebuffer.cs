@@ -375,13 +375,18 @@ public class PermanentDebuffer : MonoBehaviour
 
 	public bool RemoveWeaponFromInvetory(string name)
 	{
+		List<Weapon> weapons = GameObject.FindGameObjectWithTag("Player").GetComponent<PlayerContoller>().GetWeapons();
+		
 		GameObject RI = GameObject.FindGameObjectWithTag("RI");
 		for(int i = 0; i < RI.transform.childCount; i++)
 		{
-			if(RI.transform.GetChild(i).GetComponent<Weapon>().name == name)
+			if(!weapons.Contains(RI.transform.GetChild(i).GetComponent<Weapon>()))
 			{
-				DestroyImmediate(RI.transform.GetChild(i).gameObject);
-				return true;
+				if(RI.transform.GetChild(i).GetComponent<Weapon>().name == name)
+				{
+					DestroyImmediate(RI.transform.GetChild(i).gameObject);
+					return true;
+				}	
 			}
 		}
 		return false;
