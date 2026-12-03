@@ -15,7 +15,7 @@ GameObject:
   - component: {fileID: 3603452539436064434}
   - component: {fileID: 4826590487882468641}
   m_Layer: 5
-  m_Name: r_rock
+  m_Name: r_rock 1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
