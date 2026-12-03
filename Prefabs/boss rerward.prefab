@@ -106,7 +106,7 @@ MonoBehaviour:
   rewards1:
   - {fileID: 1944698211339908181, guid: 0697ba367ee3bb74e87bb51e1a7d9f1d, type: 3}
   - {fileID: 1944698211339908181, guid: 11c133ccdb4434c43b70c4bb43b21eb8, type: 3}
-  - {fileID: 1944698211339908181, guid: 255f987e022fc8449b60cf0ad7f9abe5, type: 3}
+  - {fileID: 1944698211339908181, guid: 07618866ef4d66d47a316359641cd4b2, type: 3}
   rewards2: []
   rewards3: []
   healing: []

@@ -16,7 +16,9 @@ public class GearChange : MonoBehaviour
         if(MC.game_state == MainController.State.idle)
         {
 			MC.SetNewState(MainController.State.transition);
-            GameObject.FindGameObjectWithTag("Player").GetComponent<PlayerContoller>().unlocked_wheel++;
+			GameObject player = GameObject.FindGameObjectWithTag("Player");
+           	player.GetComponent<PlayerContoller>().unlocked_wheel++;
+			if(player.GetComponent<PlayerContoller>().unlocked_wheel > 3) player.GetComponent<PlayerContoller>().unlocked_wheel = 3;
             GameObject.Find("Machine").GetComponent<Test>().PlayAnimation("gearChange");
             GetComponent<StoryEvent>().over = true;
         }

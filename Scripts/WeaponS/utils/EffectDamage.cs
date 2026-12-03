@@ -53,6 +53,11 @@ public class EffectDamage : MonoBehaviour
 		}
 	}
 
+	public void ForcedSelfDamage()
+	{
+		GameObject.FindGameObjectWithTag("Player").GetComponent<PlayerContoller>().HB.TakeDamage(GetEffectiveDamage());
+	}
+
 	private int GetEffectiveDamage()
 	{
 		int true_amount = amount;
