@@ -8,7 +8,7 @@ public class Fuming : MonoBehaviour
     void Awake()
 	{
 		GetComponent<BuffController>().buff_requirement = (Weapon w) => { return true; };
-		GetComponent<BuffController>().personal_dm = true;
+		GetComponent<BuffController>().takeDamage = true;
 		GetComponent<BuffController>().special = (Weapon w) => { DealDamage(); };
 	}
 
@@ -16,7 +16,7 @@ public class Fuming : MonoBehaviour
 		TableController TC = GameObject.Find("Table").GetComponent<TableController>();
 		int damage = TC.GiveEffectivePlayerDamage();
 		if(damage < 0) damage = 0; 
-		if(damage + TC.player_direct_damage >= 2)
+		if(damage >= 2)
 		{
 			GetComponent<EffectDamage>().ForcedDamage(); 
 		}

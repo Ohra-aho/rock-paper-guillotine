@@ -69,14 +69,14 @@ public class TableController : MonoBehaviour
         player.GetComponent<PlayerContoller>().EndPhase();
         enemy.GetComponent<EnemyController>().EndPhase();
 
-		MC.enemyChoise.personal_hm.Invoke();
-		MC.playerChoise.personal_dm.Invoke();
-
 		List<Weapon> player_weapons = player.GetComponent<PlayerContoller>().GetWeapons();
 		List<Weapon> enemy_weapons = enemy.GetComponent<EnemyController>().GetWeapons();
 
         ActivateEachTurnEffects(player_weapons);
         ActivateEachTurnEffects(enemy_weapons);
+		
+		MC.enemyChoise.personal_hm.Invoke();
+		MC.playerChoise.personal_dm.Invoke();
 
         if(GiveEffectivePlayerDamage() <= 0) MC.playerChoise.takeNoDamage.Invoke();
         if(GiveEffectiveEnemyDamage() <= 0) MC.enemyChoise.takeNoDamage.Invoke();
@@ -121,6 +121,7 @@ public class TableController : MonoBehaviour
 
 	public void ApplyModifiers(List<Weapon> weapons)
 	{
+
 		for(int i = 0; i < weapons.Count; i++)
         {
 			weapons[i].heal_modifier.Invoke();
