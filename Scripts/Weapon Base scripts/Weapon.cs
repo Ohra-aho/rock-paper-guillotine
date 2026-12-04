@@ -57,6 +57,9 @@ public class Weapon : MonoBehaviour
 	public UnityEvent damage_modifier;
 	public UnityEvent heal_modifier;
 
+	public UnityEvent personal_dm;
+	public UnityEvent personal_hm;
+
     public UnityEvent unequipped;
 
     public UnityEvent on_pick;

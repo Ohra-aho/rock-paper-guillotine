@@ -28,6 +28,8 @@ public class Buff : MonoBehaviour
 	public bool each_turn;
 	public bool damage_modifier;
 	public bool heal_modifier;
+	public bool personal_dm;
+	public bool personal_hm;
     public bool victory;
 
     public bool takeDamage;
@@ -169,7 +171,10 @@ public class Buff : MonoBehaviour
 				}
 			});
 		}	
-		
+		if (personal_dm)
+			transform.parent.GetComponent<Weapon>().personal_dm.AddListener(() => special(weapon));
+		if (personal_hm)
+			transform.parent.GetComponent<Weapon>().personal_hm.AddListener(() => special(weapon));
     }
 
     public void RemoveBuff()
@@ -244,6 +249,11 @@ public class Buff : MonoBehaviour
                 }
             });
         }
+		if (personal_dm)
+			transform.parent.GetComponent<Weapon>().personal_dm.RemoveListener(() => special(weapon));
+		if (personal_hm)
+			transform.parent.GetComponent<Weapon>().personal_hm.RemoveListener(() => special(weapon));
+
 
         if (special_removal != null) special_removal(weapon);
 

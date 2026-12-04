@@ -75,7 +75,8 @@ public class BuffController : MonoBehaviour
 	[HideInInspector] public bool visible_buff;
 	[HideInInspector] public bool visible_debuff;
 
-
+	[HideInInspector] public bool personal_dm;
+	[HideInInspector] public bool personal_hm;
 
     private void Awake()
     {
@@ -193,6 +194,8 @@ public class BuffController : MonoBehaviour
 			new_buff.reminder = reminder;
 			new_buff.visible_buff = visible_buff;
 			new_buff.visible_debuff = visible_debuff;
+			new_buff.personal_dm = personal_dm;
+			new_buff.personal_hm = personal_hm;
             if (special != null) new_buff.GetComponent<Buff>().special = special;
             if (special_removal != null) new_buff.GetComponent<Buff>().special_removal = special_removal;
             new_buff.GetComponent<Buff>().AddBuff();

@@ -69,6 +69,9 @@ public class TableController : MonoBehaviour
         player.GetComponent<PlayerContoller>().EndPhase();
         enemy.GetComponent<EnemyController>().EndPhase();
 
+		MC.enemyChoise.personal_hm.Invoke();
+		MC.playerChoise.personal_dm.Invoke();
+
 		List<Weapon> player_weapons = player.GetComponent<PlayerContoller>().GetWeapons();
 		List<Weapon> enemy_weapons = enemy.GetComponent<EnemyController>().GetWeapons();
 
