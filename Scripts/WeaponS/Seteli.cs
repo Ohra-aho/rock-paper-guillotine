@@ -15,7 +15,10 @@ public class Seteli : MonoBehaviour
 				possible_weapons.Add(weapons[i]);
 			}
 		}
-		int index = Random.Range(0, possible_weapons.Count);
-		possible_weapons[index].GetComponent<Stacking>().IncreaseStacks(1);
+		if(possible_weapons.Count > 0)
+		{
+			int index = Random.Range(0, possible_weapons.Count);
+			possible_weapons[index].GetComponent<Stacking>().IncreaseStacks(1);	
+		}
 	}
 }
