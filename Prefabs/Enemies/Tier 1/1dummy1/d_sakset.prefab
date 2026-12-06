@@ -100,7 +100,7 @@ MonoBehaviour:
   spammable: 0
   type: 2
   og_type: 0
-  damage: 2
+  damage: 1
   armor: 0
   name: Sakset
   description: 
@@ -174,6 +174,12 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   heal_modifier:
+    m_PersistentCalls:
+      m_Calls: []
+  personal_dm:
+    m_PersistentCalls:
+      m_Calls: []
+  personal_hm:
     m_PersistentCalls:
       m_Calls: []
   unequipped:
