@@ -27,6 +27,7 @@ public class Weapon : MonoBehaviour
 	public int tier = 0;
 	public bool prize = false;
 	public bool boss_reward = false;
+	public bool debuff = false;
 
 	[HideInInspector] public int toughness = 0; 
 

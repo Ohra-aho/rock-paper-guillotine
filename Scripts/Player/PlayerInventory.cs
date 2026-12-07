@@ -140,7 +140,7 @@ public class PlayerInventory : MonoBehaviour
 						case "paperi": folder += "paperi"; break;
 						case "sakset": folder += "sakset"; break;
 						case "useless": folder += "hyödytön"; break;
-						case "voittamaton": folder += "voittamaton"; break;
+						case "voittamaton": if(!loaded_weapons[0][i].boss_reward) folder += "voittamaton"; break;
 					}
 					switch(loaded_weapons[0][i].name)
 					{
@@ -156,7 +156,7 @@ public class PlayerInventory : MonoBehaviour
 					}
 					if(loaded_weapons[0][i].boss_reward)
 					{
-						folder += "/boss rewards";
+						folder += "boss rewards";
 					}
 				}
 				

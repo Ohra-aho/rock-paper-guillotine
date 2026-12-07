@@ -6,14 +6,26 @@ public class StartingWeapons : MonoBehaviour
 {
     [HideInInspector] public List<GameObject> all_weapons = new List<GameObject>();
 
+	[HideInInspector] public List<GameObject> all_scissors = new List<GameObject>();
+	[HideInInspector] public List<GameObject> all_rocks = new List<GameObject>();
+	[HideInInspector] public List<GameObject> all_papers = new List<GameObject>();
+	[HideInInspector] public List<GameObject> all_useless = new List<GameObject>();
+	[HideInInspector] public List<GameObject> all_unbeatables = new List<GameObject>();
+
+
     private void Awake()
     {
-        all_weapons.AddRange(Resources.LoadAll<GameObject>("weapons/sakset"));
-        all_weapons.AddRange(Resources.LoadAll<GameObject>("weapons/hyödytön"));
-        all_weapons.AddRange(Resources.LoadAll<GameObject>("weapons/paperi"));
-        all_weapons.AddRange(Resources.LoadAll<GameObject>("weapons/kivi"));
-        all_weapons.AddRange(Resources.LoadAll<GameObject>("weapons/voittamaton"));
-        all_weapons.AddRange(Resources.LoadAll<GameObject>("weapons/hyödytön/Debuffs"));
+        all_scissors.AddRange(Resources.LoadAll<GameObject>("weapons/sakset"));
+        all_useless.AddRange(Resources.LoadAll<GameObject>("weapons/hyödytön"));
+        all_papers.AddRange(Resources.LoadAll<GameObject>("weapons/paperi"));
+        all_rocks.AddRange(Resources.LoadAll<GameObject>("weapons/kivi"));
+        all_unbeatables.AddRange(Resources.LoadAll<GameObject>("weapons/voittamaton"));
+
+		all_weapons.AddRange(all_papers);
+		all_weapons.AddRange(all_scissors);
+		all_weapons.AddRange(all_rocks);
+		all_weapons.AddRange(all_useless);
+		all_weapons.AddRange(all_unbeatables);
     }
 
     public List<GameObject> GiveStartingWeapons()

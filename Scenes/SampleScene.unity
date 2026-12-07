@@ -27207,6 +27207,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   all_weapons: []
+  all_scissors: []
+  all_rocks: []
+  all_papers: []
+  all_useless: []
+  all_unbeatables: []
 --- !u!1 &1084314081
 GameObject:
   m_ObjectHideFlags: 0
@@ -36284,7 +36289,9 @@ MonoBehaviour:
   - {fileID: 1944698211339908181, guid: d13bf3d6526630c4db5fb05ebdbbd059, type: 3}
   - {fileID: 1944698211339908181, guid: 404895a729ca9784ea429b7c184ebd1b, type: 3}
   - {fileID: 1944698211339908181, guid: 7dbcfb748d9038140987f46ff98b2830, type: 3}
-  - {fileID: 1944698211339908181, guid: e3a17cb343d58d94e9dcb281e914b282, type: 3}
+  - {fileID: 1944698211339908181, guid: 4d4c993050a2325429c1e72828fb1071, type: 3}
+  - {fileID: 1944698211339908181, guid: 34712795abd6a844d92943d2b05af5fa, type: 3}
+  - {fileID: 1944698211339908181, guid: 02faeedc78bf44e408a7b9177f5fe424, type: 3}
   all: []
   all_weapons: 0
 --- !u!114 &1366762623
