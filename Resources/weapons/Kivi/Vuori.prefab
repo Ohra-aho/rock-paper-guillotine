@@ -107,6 +107,8 @@ MonoBehaviour:
   sprite: {fileID: 21300000, guid: 8965124cc100b46408ec61bd1b357794, type: 3}
   tiers: []
   tier: 0
+  prize: 0
+  boss_reward: 0
   toughness: 0
   first_turn:
     m_PersistentCalls:
@@ -210,6 +212,12 @@ MonoBehaviour:
   heal_modifier:
     m_PersistentCalls:
       m_Calls: []
+  personal_dm:
+    m_PersistentCalls:
+      m_Calls: []
+  personal_hm:
+    m_PersistentCalls:
+      m_Calls: []
   unequipped:
     m_PersistentCalls:
       m_Calls: []
@@ -243,7 +251,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b528c9add8506e74192aac87c7001b8b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  amount: 3
+  amount: 10
   in_view: 0
 --- !u!114 &-9001256545332247908
 MonoBehaviour:
