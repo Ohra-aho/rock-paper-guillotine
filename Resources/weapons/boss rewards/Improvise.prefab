@@ -105,7 +105,7 @@ MonoBehaviour:
   armor: 0
   name: Improvisation
   description: Whenever one of your weapons is destroyed, get a random weapon to
-    your inventory.
+    your inventory. Does not trigger from debuffs.
   sprite: {fileID: 21300000, guid: 7eac5f4e953b4e84bb8cae2040a8078f, type: 3}
   tiers: []
   tier: 0
