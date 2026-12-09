@@ -76,6 +76,15 @@ public class Howler : MonoBehaviour
 			dummy_weapon.GetComponent<Weapon>().description = "Resets at the end of the fight.";
 			player.chosenWeapon = dummy_weapon;
 
+			for(int i = 0; i < GetComponent<Weapon>().opponent.transform.childCount; i++)
+			{
+				if(GetComponent<Weapon>().opponent.transform.GetChild(i).GetComponent<Buff>())
+				{
+					Buff new_buff = Instantiate(GetComponent<Weapon>().opponent.transform.GetChild(i).gameObject, dummy_weapon.transform).GetComponent<Buff>();
+					new_buff.AddBuff();
+				}
+			}
+
 			GameObject.Find("EventSystem").GetComponent<MainController>().playerChoise = dummy_weapon.GetComponent<Weapon>();
 			if(GetComponent<Weapon>().opponent.GetComponent<BuffController>())
 			{

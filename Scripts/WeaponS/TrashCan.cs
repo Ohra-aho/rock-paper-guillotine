@@ -16,9 +16,10 @@ public class TrashCan : MonoBehaviour
 		if(GetComponent<Stacking>().stacks > 0)
 		{
 			GetComponent<Stacking>().DecreaseStacks(1);
-			GetComponent<WeaponSpawner>().weapons.Add(Instantiate(w.gameObject));
-			GetComponent<WeaponSpawner>().SpawnOnlyWeapon();
-			GetComponent<WeaponSpawner>().weapons.Clear();
+			GetComponent<WeaponSpawner>().SendBackToInventory(w.gameObject);
+			//GetComponent<WeaponSpawner>().weapons.Add(Instantiate(w.gameObject));
+			//GetComponent<WeaponSpawner>().SpawnOnlyWeapon();
+			//GetComponent<WeaponSpawner>().weapons.Clear();
 		}
 	}
 }

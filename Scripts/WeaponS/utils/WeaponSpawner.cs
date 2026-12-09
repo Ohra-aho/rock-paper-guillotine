@@ -80,4 +80,66 @@ public class WeaponSpawner : MonoBehaviour
 			spawns++;
         }
     }
+
+	public void SendBackToInventory(GameObject weapon)
+	{
+		GameObject RI = GameObject.FindGameObjectWithTag("RI");
+		GameObject.FindGameObjectWithTag("Player").GetComponent<PlayerInventory>().AddItem(weapon);
+		GameObject new_weapon = null;
+		for(int i = 0; i < RI.transform.childCount; i++)
+		{
+			if(
+				RI.transform.GetChild(i).GetComponent<Weapon>().name == weapon.GetComponent<Weapon>().name && 
+				RI.transform.GetChild(i).gameObject != weapon
+			)
+			{
+				new_weapon = RI.transform.GetChild(i).gameObject;
+				new_weapon.name = new_weapon.name.Replace("(Clone)", "");
+			}
+		}
+
+		for(int i = 0; i < weapon.transform.childCount; i++)
+		{
+			if(!weapon.transform.GetChild(i).GetComponent<Buff>().temporary)
+			{
+				if(!new_weapon.GetComponent<Weapon>().FindCertainBuff(weapon.transform.GetChild(i).GetComponent<Buff>().id))
+				{
+					Buff new_buff = Instantiate(weapon.transform.GetChild(i).gameObject, new_weapon.transform).GetComponent<Buff>();
+					new_buff.name = new_buff.name.Replace("(Clone)", "");
+					new_buff.AddBuff();
+				}
+			}
+		}
+	}
+
+	public void SendSelfBack()
+	{
+		GameObject RI = GameObject.FindGameObjectWithTag("RI");
+		GameObject.FindGameObjectWithTag("Player").GetComponent<PlayerInventory>().AddItem(gameObject);
+		GameObject new_weapon = null;
+
+		for(int i = 0; i < RI.transform.childCount; i++)
+		{
+			if(
+				RI.transform.GetChild(i).GetComponent<Weapon>().name == GetComponent<Weapon>().name && 
+				RI.transform.GetChild(i).gameObject != gameObject
+			)
+			{
+				new_weapon = RI.transform.GetChild(i).gameObject;
+				new_weapon.name = new_weapon.name.Replace("(Clone)", "");
+			}
+		}
+		for(int i = 0; i < transform.childCount; i++)
+		{
+			if(!transform.GetChild(i).GetComponent<Buff>().temporary)
+			{
+				if(!new_weapon.GetComponent<Weapon>().FindCertainBuff(transform.GetChild(i).GetComponent<Buff>().id))
+				{
+					Buff new_buff = Instantiate(transform.GetChild(i).gameObject, new_weapon.transform).GetComponent<Buff>();
+					new_buff.name = new_buff.name.Replace("(Clone)", "");
+					new_buff.AddBuff();
+				}
+			}
+		}
+	}
 }

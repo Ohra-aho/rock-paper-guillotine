@@ -29,6 +29,8 @@ public class Weapon : MonoBehaviour
 	public bool boss_reward = false;
 	public bool debuff = false;
 
+	[HideInInspector] public bool to_destroy = false;
+
 	[HideInInspector] public int toughness = 0; 
 
     public UnityEvent first_turn;
@@ -339,7 +341,13 @@ public class Weapon : MonoBehaviour
             if(dead)
             {
                 GameObject.Find("EventSystem").GetComponent<MainController>().Loose();
-            }
+            } else
+			{
+				if(to_destroy)
+				{
+					GetComponent<SelfDestruct>().DestructCheck();
+				}
+			}
         }
     }
 

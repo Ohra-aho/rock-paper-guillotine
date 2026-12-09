@@ -21,15 +21,20 @@ public class Anvil : MonoBehaviour
 				{
 					Buff old_buff = w.GetCertainBuff("Anvil_2").GetComponent<Buff>();
 					old_buff.damage_buff++;
+					old_buff.visible_buff = false;
+					old_buff.reminder = "";
+					old_buff.AddBuff();
 				} else
 				{
+					Debug.Log("QUE");
 					Buff buff_two = Instantiate(new_buff.gameObject, w.transform).GetComponent<Buff>();
 					buff_two.temporary = false;
 					buff_two.timer = 0;
 					buff_two.damage_buff = 1;
 					buff_two.id = "Anvil_2";
-					new_buff.visible_buff = false;
-					new_buff.reminder = "";
+					buff_two.visible_buff = false;
+					buff_two.reminder = "";
+					buff_two.AddBuff();
 				}
 			};
 			new_buff.id = GetComponent<Weapon>().name;

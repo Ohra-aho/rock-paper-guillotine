@@ -10,12 +10,9 @@ public class SelfDestruct : MonoBehaviour
     [HideInInspector] public bool disabled = false;
     [HideInInspector] public int toughness = 0;
 
-    public void Destruct()
-    {
-
-        if(!disabled && GetComponent<Weapon>().name != "Diamond" && !GetComponent<Weapon>().FindCertainBuff("Ducktape"))
-        {
-            bool nessessary = true;
+	public void DestructCheck()
+	{
+		bool nessessary = true;
             if (GetComponent<Weapon>().player)
             {
                 if(GetComponent<Weapon>().player_owner.HB.CheckIfDead()) nessessary = false;
@@ -53,6 +50,13 @@ public class SelfDestruct : MonoBehaviour
                 }
             }
             GetComponent<Weapon>().toughness--;
+	}
+
+    public void Destruct()
+    {
+        if(!disabled && GetComponent<Weapon>().name != "Diamond" && !GetComponent<Weapon>().FindCertainBuff("Ducktape"))
+        {
+			GetComponent<Weapon>().to_destroy = true;
         }
     }
 

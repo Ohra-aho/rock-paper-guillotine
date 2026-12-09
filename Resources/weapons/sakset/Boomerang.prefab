@@ -110,6 +110,9 @@ MonoBehaviour:
   tiers: []
   tier: 0
   prize: 0
+  boss_reward: 0
+  debuff: 0
+  to_destroy: 0
   toughness: 0
   first_turn:
     m_PersistentCalls:
@@ -133,18 +136,6 @@ MonoBehaviour:
         m_Arguments:
           m_ObjectArgument: {fileID: 3098424137161797902}
           m_ObjectArgumentAssemblyTypeName: Weapon, Assembly-CSharp
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: -4737891733591073241}
-        m_TargetAssemblyTypeName: WeaponSpawner, Assembly-CSharp
-        m_MethodName: SpawnOnlyWeapon
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
@@ -203,7 +194,19 @@ MonoBehaviour:
       m_Calls: []
   onDestruction:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: -4737891733591073241}
+        m_TargetAssemblyTypeName: WeaponSpawner, Assembly-CSharp
+        m_MethodName: SendSelfBack
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   eachTurn:
     m_PersistentCalls:
       m_Calls: []
@@ -211,6 +214,12 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   heal_modifier:
+    m_PersistentCalls:
+      m_Calls: []
+  personal_dm:
+    m_PersistentCalls:
+      m_Calls: []
+  personal_hm:
     m_PersistentCalls:
       m_Calls: []
   unequipped:

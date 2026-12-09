@@ -111,6 +111,10 @@ MonoBehaviour:
   sprite: {fileID: 21300000, guid: 066cbec547d40154a851a331c4ea74be, type: 3}
   tiers: []
   tier: 0
+  prize: 0
+  boss_reward: 0
+  debuff: 0
+  to_destroy: 0
   toughness: 0
   first_turn:
     m_PersistentCalls:
@@ -126,19 +130,7 @@ MonoBehaviour:
       m_Calls: []
   endPhase:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: -4969264796874221006}
-        m_TargetAssemblyTypeName: TrashCan, Assembly-CSharp
-        m_MethodName: GiveWeaponsBack
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
   victory:
     m_PersistentCalls:
       m_Calls: []
@@ -188,6 +180,12 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   heal_modifier:
+    m_PersistentCalls:
+      m_Calls: []
+  personal_dm:
+    m_PersistentCalls:
+      m_Calls: []
+  personal_hm:
     m_PersistentCalls:
       m_Calls: []
   unequipped:
@@ -265,6 +263,8 @@ MonoBehaviour:
   stackable: 0
   visible_buff: 0
   visible_debuff: 0
+  personal_dm: 0
+  personal_hm: 0
 --- !u!114 &-4969264796874221006
 MonoBehaviour:
   m_ObjectHideFlags: 0
