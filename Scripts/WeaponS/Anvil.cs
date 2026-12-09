@@ -26,13 +26,13 @@ public class Anvil : MonoBehaviour
 					old_buff.AddBuff();
 				} else
 				{
-					Debug.Log("QUE");
 					Buff buff_two = Instantiate(new_buff.gameObject, w.transform).GetComponent<Buff>();
 					buff_two.temporary = false;
 					buff_two.timer = 0;
 					buff_two.damage_buff = 1;
 					buff_two.id = "Anvil_2";
 					buff_two.visible_buff = false;
+					buff_two.endPhase = false;
 					buff_two.reminder = "";
 					buff_two.AddBuff();
 				}
