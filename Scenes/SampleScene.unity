@@ -26951,7 +26951,7 @@ MonoBehaviour:
   first_achievement: {fileID: 3768069680275742937, guid: 99006f26adc5acd49abd06638b7162b1, type: 3}
   first_achievement_pick: {fileID: 3768069680275742937, guid: 39c82e93799bfb144b2ce049b6338ea2, type: 3}
   executioner: 0
-  debug: 1
+  debug: 0
   museum_active: 0
   cellar: {fileID: 606367767}
   the_q: {fileID: 1891357473}
@@ -27324,9 +27324,9 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 1786268061
   m_SortingLayer: -1
-  m_SortingOrder: 1
+  m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: f9dc10538687efe46b87d49836c7495d, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 0}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -36286,11 +36286,6 @@ MonoBehaviour:
   - {fileID: 1944698211339908181, guid: ebf3e4fcc83193d4e9f5d0940b693605, type: 3}
   - {fileID: 1944698211339908181, guid: 405c03564d6157745a18644d35f52eb8, type: 3}
   - {fileID: 1944698211339908181, guid: 7ca9901d0f223e24eb783636c31ed2ef, type: 3}
-  - {fileID: 1944698211339908181, guid: d13bf3d6526630c4db5fb05ebdbbd059, type: 3}
-  - {fileID: 1944698211339908181, guid: 404895a729ca9784ea429b7c184ebd1b, type: 3}
-  - {fileID: 1944698211339908181, guid: 7dbcfb748d9038140987f46ff98b2830, type: 3}
-  - {fileID: 1944698211339908181, guid: 754148e55473539499ec52bc16344300, type: 3}
-  - {fileID: 1944698211339908181, guid: 754148e55473539499ec52bc16344300, type: 3}
   all: []
   all_weapons: 0
 --- !u!114 &1366762623

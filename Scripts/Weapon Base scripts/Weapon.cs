@@ -78,6 +78,7 @@ public class Weapon : MonoBehaviour
 	public string favourite;
 
 	public bool dont_load = false;
+	public bool indestructible = false;
 
 	public delegate int SpecialToken();
     public SpecialToken special_token;
@@ -312,7 +313,7 @@ public class Weapon : MonoBehaviour
                 GameObject.Find("EventSystem").GetComponent<MainController>().Win(owner.GetComponent<BasicEnemy>().boss);
                 on_death.Invoke();
                 hb.dead = false;
-				GameObject.Find("progression bulbs").GetComponent<ProgressionBulbs>().Advance();
+				if(!owner.GetComponent<BasicEnemy>().tutorial) GameObject.Find("progression bulbs").GetComponent<ProgressionBulbs>().Advance();
             }
         }
         else

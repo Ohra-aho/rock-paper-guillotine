@@ -45,6 +45,7 @@ public class BasicEnemy : MonoBehaviour
     [HideInInspector] public bool off_balance_triggered = false;
 
 	public bool boss = false;
+	public bool tutorial = false;
 
     private void Awake()
     {

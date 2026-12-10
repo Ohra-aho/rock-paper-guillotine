@@ -99,16 +99,20 @@ MonoBehaviour:
   draw_winner: 0
   spammable: 0
   type: 1
+  og_type: 0
   damage: 1
-  armor: 1
-  real_damage: 0
-  real_armor: 0
+  armor: 0
   name: Hang
   description: If wins, takes 2 damage. If the opposing weapon is used again, you
     take 1 damage.
   sprite: {fileID: 21300000, guid: b812fb393f3b38648ae0f127f30bb5e5, type: 3}
   tiers: []
   tier: 0
+  prize: 0
+  boss_reward: 0
+  debuff: 0
+  to_destroy: 0
+  toughness: 0
   first_turn:
     m_PersistentCalls:
       m_Calls: []
@@ -199,6 +203,12 @@ MonoBehaviour:
   heal_modifier:
     m_PersistentCalls:
       m_Calls: []
+  personal_dm:
+    m_PersistentCalls:
+      m_Calls: []
+  personal_hm:
+    m_PersistentCalls:
+      m_Calls: []
   unequipped:
     m_PersistentCalls:
       m_Calls: []
@@ -208,11 +218,16 @@ MonoBehaviour:
   on_death:
     m_PersistentCalls:
       m_Calls: []
+  any_equip:
+    m_PersistentCalls:
+      m_Calls: []
   used_this_game: 0
   pick_barks: []
   executioner_comment: 
   favourite: 
-  damage_soft_cap: 7
+  dont_load: 0
+  indestructible: 0
+  token: 0
 --- !u!114 &642691772556485876
 MonoBehaviour:
   m_ObjectHideFlags: 0

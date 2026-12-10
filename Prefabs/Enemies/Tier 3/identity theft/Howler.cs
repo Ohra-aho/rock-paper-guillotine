@@ -81,6 +81,7 @@ public class Howler : MonoBehaviour
 				if(GetComponent<Weapon>().opponent.transform.GetChild(i).GetComponent<Buff>())
 				{
 					Buff new_buff = Instantiate(GetComponent<Weapon>().opponent.transform.GetChild(i).gameObject, dummy_weapon.transform).GetComponent<Buff>();
+					new_buff.special = GetComponent<Weapon>().opponent.transform.GetChild(i).GetComponent<Buff>().special;
 					new_buff.AddBuff();
 				}
 			}

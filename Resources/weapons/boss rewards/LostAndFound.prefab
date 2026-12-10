@@ -109,6 +109,8 @@ MonoBehaviour:
   tier: 0
   prize: 0
   boss_reward: 1
+  debuff: 0
+  to_destroy: 0
   toughness: 0
   first_turn:
     m_PersistentCalls:

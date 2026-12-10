@@ -85,6 +85,7 @@ MonoBehaviour:
   HB: {fileID: 0}
   off_balance_triggered: 0
   boss: 0
+  tutorial: 1
 --- !u!212 &9126511307194648938
 SpriteRenderer:
   m_ObjectHideFlags: 0

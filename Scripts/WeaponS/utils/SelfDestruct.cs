@@ -54,7 +54,7 @@ public class SelfDestruct : MonoBehaviour
 
     public void Destruct()
     {
-        if(!disabled && GetComponent<Weapon>().name != "Diamond" && !GetComponent<Weapon>().FindCertainBuff("Ducktape"))
+        if(!disabled && GetComponent<Weapon>().name != "Diamond" && !GetComponent<Weapon>().FindCertainBuff("Ducktape") && !GetComponent<Weapon>().indestructible)
         {
 			GetComponent<Weapon>().to_destroy = true;
         }

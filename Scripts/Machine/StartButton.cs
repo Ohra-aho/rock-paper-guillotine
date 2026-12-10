@@ -115,6 +115,7 @@ public class StartButton : MonoBehaviour
 		if(end)
 		{
 			MC.game_state = MainController.State.dead;
+	        MC.GetComponent<StoryController>().playthroughts++;
 			PlayAudio();
             
 			if(!museum) GetComponent<SpriteRenderer>().sprite = active;
