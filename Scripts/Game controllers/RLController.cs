@@ -75,7 +75,7 @@ public class RLController : MonoBehaviour
 		}
 
         ActivateAchievements();
-		RemoveMartyrWeapons();
+		//RemoveMartyrWeapons();
 		ActivateLoadedBuffs();
     }
 
@@ -155,6 +155,50 @@ public class RLController : MonoBehaviour
                 case "Hoarder": background.transform.GetChild(14).gameObject.SetActive(true); break;
 				case "Winner": background.transform.GetChild(15).gameObject.SetActive(true); break;
 				default:
+					/*char type = achievements[i][0];
+					string path = "weapons/";
+					switch(type)
+					{
+						case 'k': path += "Kivi";  break;
+						case 'p': path += "paperi";  break;
+						case 's': path += "sakset";  break;
+						case 'v': path += "voittamaton";  break;
+						case 'h': path += "hyödytön";  break;
+					}
+					Debug.Log(path + "/" + achievements[i].Substring(1, achievements[i].Length-1));
+					GameObject weapon = Resources.Load<GameObject>(path + "/" + achievements[i].Substring(1, achievements[i].Length-1));
+					if(weapon != null)
+					{
+						GameObject.FindGameObjectWithTag("Player").GetComponent<PlayerInventory>().items.Add(weapon);	
+					}*/
+					break;
+            }
+        }
+    }
+
+	public void GetMartyrWeapon()
+	{
+		for(int i = 0; i < achievements.Count; i++)
+        {
+            switch(achievements[i])
+            {
+                case "Tough": break;
+                case "Collector": break;
+                case "Slaughterer": break;
+                case "Slow": break;
+                case "Experimentor": break;
+                case "Madman": break;
+                case "Martyr": break;
+                case "Risk taker": break;
+                case "Neurotic": break;
+                case "Plotter": break;
+                case "Survivor": break;
+                case "Relentless": break;
+                case "Unyielding": break;
+                case "Picky": break;
+                case "Hoarder": break;
+				case "Winner": break;
+				default:
 					char type = achievements[i][0];
 					string path = "weapons/";
 					switch(type)
@@ -165,6 +209,7 @@ public class RLController : MonoBehaviour
 						case 'v': path += "voittamaton";  break;
 						case 'h': path += "hyödytön";  break;
 					}
+					//Debug.Log(path + "/" + achievements[i].Substring(1, achievements[i].Length-1));
 					GameObject weapon = Resources.Load<GameObject>(path + "/" + achievements[i].Substring(1, achievements[i].Length-1));
 					if(weapon != null)
 					{
@@ -173,9 +218,9 @@ public class RLController : MonoBehaviour
 					break;
             }
         }
-    }
+	}
 
-	private void RemoveMartyrWeapons()
+	public void RemoveMartyrWeapons()
 	{
 		bool found = false;
 		for (int i = 0; i < achievements.Count; i++)

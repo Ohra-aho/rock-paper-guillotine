@@ -12,6 +12,7 @@ public class StartWeapons : MonoBehaviour
 		{
 			MainController MC = GameObject.Find("EventSystem").GetComponent<MainController>();
 			List<GameObject> starting_weapons = MC.GetComponent<StartingWeapons>().GiveStartingWeapons();
+			
 			if(starting_weapons.Count > 0)
 			{
 				GameObject.FindGameObjectWithTag("Player").GetComponent<PlayerInventory>().ClearInventory();
@@ -20,6 +21,10 @@ public class StartWeapons : MonoBehaviour
 					GameObject.FindGameObjectWithTag("Player").GetComponent<PlayerInventory>().AddItem(starting_weapons[i]);
 				}
 			}
+
+			MC.GetComponent<RLController>().GetMartyrWeapon();
+			MC.GetComponent<RLController>().RemoveMartyrWeapons();
+
 			Instantiate(death_barks, event_system.transform);
 			GetComponent<StoryEvent>().over = true;	
 		} else

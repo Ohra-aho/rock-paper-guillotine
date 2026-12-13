@@ -52,7 +52,6 @@ public class CameraNQuilliotine : MonoBehaviour
 
     public void DeathSave()
     {
-		Debug.Log("QUE");
 		eventSystem.GetComponent<StoryController>().achievements_picked = false;
 		eventSystem.GetComponent<StoryController>().picked_achievements.Clear();
         SaveSystem.SaveStoryData(
