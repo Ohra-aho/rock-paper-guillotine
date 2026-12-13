@@ -39,6 +39,7 @@ public class BossRewardRack : MonoBehaviour
 			transform.GetChild(0).GetChild(i).gameObject.SetActive(false);
 		}
 		deck.SetActive(true);
+		deck.GetComponent<SpriteRenderer>().color = new Color(1,1,1,1);
 		gameObject.SetActive(false);
 	}
 

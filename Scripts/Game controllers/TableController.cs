@@ -103,6 +103,7 @@ public class TableController : MonoBehaviour
         MC.enemyChoise.GetComponent<Weapon>().CheckUp();
 
 		MC.first_turn = false;
+		Debug.Log(MC.first_turn + " talbe");
 
         //New battle mechanics
 		if(!MC.victory)
@@ -157,7 +158,10 @@ public class TableController : MonoBehaviour
 					if(MC.playerChoise != null) MC.enemyChoise.dealDamage.Invoke();	
 
 					//Achievements
-					if(MC.first_turn) MC.GetComponent<RLController>().CheckForSlow();
+					Debug.Log(MC.first_turn);
+					if(MC.first_turn) { 
+						MC.GetComponent<RLController>().CheckForSlow(); 
+					}
 					if(!player.GetComponent<PlayerContoller>().HB.CheckIfDead()) MC.GetComponent<RLController>().CHeckForTough();
 				}
             }

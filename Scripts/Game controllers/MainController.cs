@@ -242,7 +242,6 @@ public class MainController : MonoBehaviour
 
     public void EndGame()
     {
-        first_turn = true;
         SetNewState(State.dead);
         GetComponent<StoryController>().playthroughts++;
         if(GetComponent<StoryController>().executioner)
@@ -254,6 +253,7 @@ public class MainController : MonoBehaviour
 
     public void EndRound()
     {
+		Debug.Log("End round");
         first_turn = true;
         EnableObject(startButton);
         startButton.GetComponent<StartButton>().EndRound();

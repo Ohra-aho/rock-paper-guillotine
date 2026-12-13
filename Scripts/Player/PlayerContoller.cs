@@ -272,6 +272,15 @@ public class PlayerContoller : MonoBehaviour
 			equipped_weapons[i].heal_modifier.Invoke();
 			equipped_weapons[i].damage_modifier.Invoke();
         }
+
+		for(int i = 0; i <  MC.GetComponent<RLController>().chosen_buffs.Count; i++)
+		{
+			if(MC.GetComponent<RLController>().chosen_buffs[i].GetComponent<RLReward>().name == "Survivor")
+			{
+				MC.GetComponent<RLController>().chosen_buffs[i].GetComponent<Survivor>().Heal();
+				break;
+			}
+		}
     }
 
     private void ActivateUnequippedEffects()

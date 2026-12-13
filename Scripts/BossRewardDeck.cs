@@ -7,10 +7,6 @@ public class BossRewardDeck : MonoBehaviour
 	public GameObject player_inventory;
 	public List<Sprite> sprites;
     // Start is called before the first frame update
-    void Awake()
-    {
-		//CheckRewards();
-    }
 
     public void CheckRewards()
 	{

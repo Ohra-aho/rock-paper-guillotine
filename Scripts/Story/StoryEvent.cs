@@ -18,6 +18,7 @@ public class StoryEvent : MonoBehaviour
 
     public void Procceed()
     {
+		Debug.Log("WTFFF");
         eventFunction.Invoke();
     }
 }

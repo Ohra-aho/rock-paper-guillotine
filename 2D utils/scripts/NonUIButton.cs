@@ -37,7 +37,7 @@ public class NonUIButton : MonoBehaviour
     {
         if(usable_states.Contains(MC.game_state) || usable_states.Contains(MainController.State.any))
 		{
-			if (press != null && interactable)
+			if (press != null && interactable && individual_interactable)
 			{
 				press.Invoke();
 			}

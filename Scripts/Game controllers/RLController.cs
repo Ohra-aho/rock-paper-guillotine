@@ -333,13 +333,13 @@ public class RLController : MonoBehaviour
 			if(!achievements.Contains("Slow"))
 			{
 				slow_counter++;
+				Debug.Log(slow_counter);
 				if (slow_counter >= 4)
 				{
 					AddAchievement("Slow");
-					Bark("That's the third time you have taken hit right away. Unlucky I guess. 17");
+					Bark("That's the fourth time you have taken hit right away. Unlucky I guess. 17");
 					achievement_unlocked = true;
 				}
-				GetComponent<MainController>().first_turn = false;
 			}
 		}
     }
