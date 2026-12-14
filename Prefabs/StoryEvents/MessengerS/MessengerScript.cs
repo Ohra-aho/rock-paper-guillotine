@@ -78,7 +78,11 @@ public class MessengerScript : MonoBehaviour
 
 	public void AchievementPick()
 	{
-		if (!SCL.first_achievement_pick && main_controller.GetComponent<RLController>().picks > 0)
+		if (
+			!SCL.first_achievement_pick && 
+			main_controller.GetComponent<RLController>().picks > 0 && 
+			main_controller.GetComponent<RLController>().achievements.Count > 0
+		)
 		{
 			SCL.first_achievement_pick = true;
 			tutorial_needed = true;

@@ -158,7 +158,6 @@ public class TableController : MonoBehaviour
 					if(MC.playerChoise != null) MC.enemyChoise.dealDamage.Invoke();	
 
 					//Achievements
-					Debug.Log(MC.first_turn);
 					if(MC.first_turn) { 
 						MC.GetComponent<RLController>().CheckForSlow(); 
 					}
