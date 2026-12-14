@@ -103,7 +103,6 @@ public class TableController : MonoBehaviour
         MC.enemyChoise.GetComponent<Weapon>().CheckUp();
 
 		MC.first_turn = false;
-		Debug.Log(MC.first_turn + " talbe");
 
         //New battle mechanics
 		if(!MC.victory)
@@ -116,6 +115,7 @@ public class TableController : MonoBehaviour
 		}
 	    player.GetComponent<PlayerContoller>().DisplayBuffs();
 
+		MC.playerChoise = null;
 
         if (table != null) StopCoroutine(table);
     }

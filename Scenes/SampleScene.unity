@@ -26857,7 +26857,7 @@ MonoBehaviour:
   - {fileID: 4163066812587896230, guid: 815fa85bc2b2f534faa2e5ae2c1c5333, type: 3}
   - {fileID: 4163066812587896230, guid: 30f2cc8a86e48c343bf5132f70b1ea52, type: 3}
   - {fileID: 4163066812587896230, guid: 45797e3894bd11c44be3900ed4574bb8, type: 3}
-  - {fileID: 4163066812587896230, guid: 9a9f98a7ab931aa498a6840c376fba1c, type: 3}
+  - {fileID: 4163066812587896230, guid: 0db93014473a88d4a884a2acf424b7dd, type: 3}
   reward_tier: 1
   rewards_disabled: 0
   victory_barks: []

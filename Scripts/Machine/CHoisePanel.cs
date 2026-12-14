@@ -28,7 +28,7 @@ public class CHoisePanel : MonoBehaviour
 
     private void Update()
     {
-        if(MC.game_state == MainController.State.in_battle && (weapon != null || weapon_name != ""))
+        if(MC.game_state == MainController.State.in_battle && (weapon != null || weapon_name != "") && MC.playerChoise == null)
         {
             GetComponent<NonUIButton>().interactable = true;
         } else
