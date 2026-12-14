@@ -109,6 +109,10 @@ MonoBehaviour:
   sprite: {fileID: 21300000, guid: 4ef17831000f73749aacd8de3de32cb2, type: 3}
   tiers: []
   tier: 0
+  prize: 0
+  boss_reward: 0
+  debuff: 0
+  to_destroy: 0
   toughness: 0
   first_turn:
     m_PersistentCalls:
@@ -121,19 +125,10 @@ MonoBehaviour:
       m_Calls: []
   resultPhase:
     m_PersistentCalls:
+      m_Calls: []
+  endPhase:
+    m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: WeaponSpawner, Assembly-CSharp
-        m_MethodName: SpawnMultipleWeapons
-        m_Mode: 3
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 2
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
       - m_Target: {fileID: 2990761805401394327}
         m_TargetAssemblyTypeName: EffectDamage, Assembly-CSharp
         m_MethodName: DealDamage
@@ -158,9 +153,6 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-  endPhase:
-    m_PersistentCalls:
-      m_Calls: []
   victory:
     m_PersistentCalls:
       m_Calls: []
@@ -229,7 +221,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 2825492698963220642}
         m_TargetAssemblyTypeName: HealthIncrease, Assembly-CSharp
-        m_MethodName: Decrease
+        m_MethodName: ForceHealthDecrease
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -246,6 +238,12 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   heal_modifier:
+    m_PersistentCalls:
+      m_Calls: []
+  personal_dm:
+    m_PersistentCalls:
+      m_Calls: []
+  personal_hm:
     m_PersistentCalls:
       m_Calls: []
   unequipped:
@@ -268,6 +266,7 @@ MonoBehaviour:
   executioner_comment: ---
   favourite: No it's not, but if you say so.
   dont_load: 1
+  indestructible: 0
   token: 0
 --- !u!114 &24049621770383846
 MonoBehaviour:
