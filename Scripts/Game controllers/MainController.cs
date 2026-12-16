@@ -334,6 +334,13 @@ public class MainController : MonoBehaviour
 		GameObject death_bark = GameObject.Find("Death Barks(Clone)");
         if(death_bark != null) death_bark.GetComponent<DeathBark>().IncreaseRounds();
 
+		if(boss)
+		{
+			MusicController music = GameObject.Find("combat music").GetComponent<MusicController>();
+			music.region++;
+			music.BossVictory();
+		}
+
         //Achievement checks
         GetComponent<RLController>().CheckForMadman();		
         GetComponent<RLController>().CheckForRiskTaker();

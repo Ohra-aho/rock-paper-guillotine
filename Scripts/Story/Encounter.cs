@@ -19,6 +19,7 @@ public class Encounter : MonoBehaviour
     private void Awake()
     {
         MakeEnemyList();
+		HandleMusic();
     }
 
     public void MakeEnemyList()
@@ -145,4 +146,15 @@ public class Encounter : MonoBehaviour
             }
         }
     }
+
+	private void HandleMusic()
+	{
+		if(GetComponent<BossBattle>())
+		{
+			GameObject.Find("Music").GetComponent<MusicController>().SetToBossBattle();
+		} else
+		{
+			GameObject.Find("Music").GetComponent<MusicController>().SelectClip();
+		}
+	}
 }

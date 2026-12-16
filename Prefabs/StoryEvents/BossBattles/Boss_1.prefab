@@ -53,6 +53,7 @@ MonoBehaviour:
   immideate_over: 0
   last: 0
   surprices: []
+  first_vistory: {fileID: 0}
 --- !u!114 &1705922441453647033
 MonoBehaviour:
   m_ObjectHideFlags: 0

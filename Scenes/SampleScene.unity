@@ -15792,8 +15792,7 @@ Transform:
   - {fileID: 1416194258}
   - {fileID: 2120854073}
   - {fileID: 486049473}
-  - {fileID: 1934143680}
-  - {fileID: 1304925581}
+  - {fileID: 694795700}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &619394800
@@ -16214,6 +16213,64 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 650838406}
   m_CullTransparentMesh: 1
+--- !u!1 &652228906
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 652228907}
+  - component: {fileID: 652228908}
+  m_Layer: 0
+  m_Name: idle music (3)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &652228907
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 652228906}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 694795700}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &652228908
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 652228906}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fafee620d2b721a4e89ec64bdd59f2fe, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  type: Music
+  clip: {fileID: 8300000, guid: 1d0fc19ffc51b6b47aea35a091299902, type: 3}
+  loop: 1
+  ongoing: 0
+  mute: 0
+  volume: 1
+  volume_modifier: 1
+  pitch: 1
+  stereo_pan: 0
+  clips:
+  - {fileID: 8300000, guid: 211b5c33122006a48ab12be51375c4a5, type: 3}
+  - {fileID: 8300000, guid: c28e2c666146c30458fa71fe5a97cc5f, type: 3}
+  - {fileID: 8300000, guid: 04b335c382eb9e840b8271766ecfcec8, type: 3}
+  - {fileID: 8300000, guid: 1d0fc19ffc51b6b47aea35a091299902, type: 3}
 --- !u!1 &659286821
 GameObject:
   m_ObjectHideFlags: 0
@@ -16426,6 +16483,65 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9ea426e9ac8ccb74281b7bcb3ee4af63, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!1 &694795699
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 694795700}
+  - component: {fileID: 694795701}
+  m_Layer: 0
+  m_Name: Music
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &694795700
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 694795699}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1934143680}
+  - {fileID: 1506721139}
+  - {fileID: 850527303}
+  - {fileID: 1377454562}
+  - {fileID: 1731390645}
+  - {fileID: 1079343179}
+  - {fileID: 2121521004}
+  - {fileID: 1501400072}
+  - {fileID: 1304925581}
+  - {fileID: 732011561}
+  - {fileID: 1310593224}
+  - {fileID: 652228907}
+  m_Father: {fileID: 606367768}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &694795701
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 694795699}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3dd58932160c3fb4695a3154954103b1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  battle: 0
+  region: 1
+  stopped: 0
 --- !u!1 &705022913
 GameObject:
   m_ObjectHideFlags: 0
@@ -16951,6 +17067,64 @@ SpriteRenderer:
   m_WasSpriteAssigned: 0
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!1 &732011560
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 732011561}
+  - component: {fileID: 732011562}
+  m_Layer: 0
+  m_Name: idle music (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &732011561
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 732011560}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 694795700}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &732011562
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 732011560}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fafee620d2b721a4e89ec64bdd59f2fe, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  type: Music
+  clip: {fileID: 8300000, guid: c28e2c666146c30458fa71fe5a97cc5f, type: 3}
+  loop: 1
+  ongoing: 0
+  mute: 0
+  volume: 1
+  volume_modifier: 1
+  pitch: 1
+  stereo_pan: 0
+  clips:
+  - {fileID: 8300000, guid: 211b5c33122006a48ab12be51375c4a5, type: 3}
+  - {fileID: 8300000, guid: c28e2c666146c30458fa71fe5a97cc5f, type: 3}
+  - {fileID: 8300000, guid: 04b335c382eb9e840b8271766ecfcec8, type: 3}
+  - {fileID: 8300000, guid: 1d0fc19ffc51b6b47aea35a091299902, type: 3}
 --- !u!1001 &734694054
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -23903,6 +24077,68 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 842168853}
   m_CullTransparentMesh: 1
+--- !u!1 &850527302
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 850527303}
+  - component: {fileID: 850527304}
+  m_Layer: 0
+  m_Name: combat music (2)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &850527303
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 850527302}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 694795700}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &850527304
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 850527302}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fafee620d2b721a4e89ec64bdd59f2fe, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  type: Music
+  clip: {fileID: 8300000, guid: 196500d704de7404e860bce7ca081ab2, type: 3}
+  loop: 1
+  ongoing: 0
+  mute: 0
+  volume: 1
+  volume_modifier: 1
+  pitch: 1
+  stereo_pan: 0
+  clips:
+  - {fileID: 8300000, guid: 309219cd36a1e0947a720edc96a7affe, type: 3}
+  - {fileID: 8300000, guid: 8e17384df187c1d4d9ae22b6f351f9ce, type: 3}
+  - {fileID: 8300000, guid: 196500d704de7404e860bce7ca081ab2, type: 3}
+  - {fileID: 8300000, guid: 42842f49cb869614a9a4fe72ff7c2600, type: 3}
+  - {fileID: 8300000, guid: f19b518bc341c7b499128839c5692dc8, type: 3}
+  - {fileID: 8300000, guid: 24d83de83fd27e04bb1d5865e186744a, type: 3}
+  - {fileID: 8300000, guid: d988796f510dd354e929946e402b97b9, type: 3}
+  - {fileID: 8300000, guid: 4769d1c1722781c45bf2bab639e597bc, type: 3}
 --- !u!1001 &864813119
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -27200,6 +27436,68 @@ MonoBehaviour:
   all_papers: []
   all_useless: []
   all_unbeatables: []
+--- !u!1 &1079343178
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1079343179}
+  - component: {fileID: 1079343180}
+  m_Layer: 0
+  m_Name: combat music (5)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1079343179
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1079343178}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 694795700}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1079343180
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1079343178}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fafee620d2b721a4e89ec64bdd59f2fe, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  type: Music
+  clip: {fileID: 8300000, guid: 24d83de83fd27e04bb1d5865e186744a, type: 3}
+  loop: 1
+  ongoing: 0
+  mute: 0
+  volume: 1
+  volume_modifier: 1
+  pitch: 1
+  stereo_pan: 0
+  clips:
+  - {fileID: 8300000, guid: 309219cd36a1e0947a720edc96a7affe, type: 3}
+  - {fileID: 8300000, guid: 8e17384df187c1d4d9ae22b6f351f9ce, type: 3}
+  - {fileID: 8300000, guid: 196500d704de7404e860bce7ca081ab2, type: 3}
+  - {fileID: 8300000, guid: 42842f49cb869614a9a4fe72ff7c2600, type: 3}
+  - {fileID: 8300000, guid: f19b518bc341c7b499128839c5692dc8, type: 3}
+  - {fileID: 8300000, guid: 24d83de83fd27e04bb1d5865e186744a, type: 3}
+  - {fileID: 8300000, guid: d988796f510dd354e929946e402b97b9, type: 3}
+  - {fileID: 8300000, guid: 4769d1c1722781c45bf2bab639e597bc, type: 3}
 --- !u!1 &1084314081
 GameObject:
   m_ObjectHideFlags: 0
@@ -35392,16 +35690,14 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1304925581}
-  - component: {fileID: 1304925584}
   - component: {fileID: 1304925583}
-  - component: {fileID: 1304925582}
   m_Layer: 0
-  m_Name: idle music
+  m_Name: idle music (0)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1304925581
 Transform:
   m_ObjectHideFlags: 0
@@ -35410,26 +35706,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1304925580}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 606367768}
+  m_Father: {fileID: 694795700}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1304925582
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1304925580}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3dd58932160c3fb4695a3154954103b1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  battle: 0
 --- !u!114 &1304925583
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -35445,7 +35728,7 @@ MonoBehaviour:
   type: Music
   clip: {fileID: 8300000, guid: 211b5c33122006a48ab12be51375c4a5, type: 3}
   loop: 1
-  ongoing: 1
+  ongoing: 0
   mute: 0
   volume: 1
   volume_modifier: 1
@@ -35456,102 +35739,64 @@ MonoBehaviour:
   - {fileID: 8300000, guid: c28e2c666146c30458fa71fe5a97cc5f, type: 3}
   - {fileID: 8300000, guid: 04b335c382eb9e840b8271766ecfcec8, type: 3}
   - {fileID: 8300000, guid: 1d0fc19ffc51b6b47aea35a091299902, type: 3}
---- !u!82 &1304925584
-AudioSource:
+--- !u!1 &1310593223
+GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1304925580}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1310593224}
+  - component: {fileID: 1310593225}
+  m_Layer: 0
+  m_Name: idle music (2)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1310593224
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1310593223}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 694795700}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1310593225
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1310593223}
   m_Enabled: 1
-  serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 0}
-  m_PlayOnAwake: 0
-  m_Volume: 1
-  m_Pitch: 1
-  Loop: 0
-  Mute: 0
-  Spatialize: 0
-  SpatializePostEffects: 0
-  Priority: 128
-  DopplerLevel: 1
-  MinDistance: 1
-  MaxDistance: 500
-  Pan2D: 0
-  rolloffMode: 0
-  BypassEffects: 0
-  BypassListenerEffects: 0
-  BypassReverbZones: 0
-  rolloffCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 1
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    - serializedVersion: 3
-      time: 1
-      value: 0
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  panLevelCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 0
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  spreadCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 0
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  reverbZoneMixCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 1
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fafee620d2b721a4e89ec64bdd59f2fe, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  type: Music
+  clip: {fileID: 8300000, guid: 04b335c382eb9e840b8271766ecfcec8, type: 3}
+  loop: 1
+  ongoing: 0
+  mute: 0
+  volume: 1
+  volume_modifier: 1
+  pitch: 1
+  stereo_pan: 0
+  clips:
+  - {fileID: 8300000, guid: 211b5c33122006a48ab12be51375c4a5, type: 3}
+  - {fileID: 8300000, guid: c28e2c666146c30458fa71fe5a97cc5f, type: 3}
+  - {fileID: 8300000, guid: 04b335c382eb9e840b8271766ecfcec8, type: 3}
+  - {fileID: 8300000, guid: 1d0fc19ffc51b6b47aea35a091299902, type: 3}
 --- !u!1 &1314088976 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1371170088414111626, guid: d50a185013fb8f24e90a705f2170d6cd, type: 3}
@@ -36590,6 +36835,68 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1375928751}
   m_CullTransparentMesh: 1
+--- !u!1 &1377454561
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1377454562}
+  - component: {fileID: 1377454563}
+  m_Layer: 0
+  m_Name: combat music (3)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1377454562
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1377454561}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 694795700}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1377454563
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1377454561}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fafee620d2b721a4e89ec64bdd59f2fe, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  type: Music
+  clip: {fileID: 8300000, guid: 42842f49cb869614a9a4fe72ff7c2600, type: 3}
+  loop: 1
+  ongoing: 0
+  mute: 0
+  volume: 1
+  volume_modifier: 1
+  pitch: 1
+  stereo_pan: 0
+  clips:
+  - {fileID: 8300000, guid: 309219cd36a1e0947a720edc96a7affe, type: 3}
+  - {fileID: 8300000, guid: 8e17384df187c1d4d9ae22b6f351f9ce, type: 3}
+  - {fileID: 8300000, guid: 196500d704de7404e860bce7ca081ab2, type: 3}
+  - {fileID: 8300000, guid: 42842f49cb869614a9a4fe72ff7c2600, type: 3}
+  - {fileID: 8300000, guid: f19b518bc341c7b499128839c5692dc8, type: 3}
+  - {fileID: 8300000, guid: 24d83de83fd27e04bb1d5865e186744a, type: 3}
+  - {fileID: 8300000, guid: d988796f510dd354e929946e402b97b9, type: 3}
+  - {fileID: 8300000, guid: 4769d1c1722781c45bf2bab639e597bc, type: 3}
 --- !u!1 &1380851354
 GameObject:
   m_ObjectHideFlags: 0
@@ -43240,6 +43547,68 @@ Transform:
   m_Children: []
   m_Father: {fileID: 172741883}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1501400071
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1501400072}
+  - component: {fileID: 1501400073}
+  m_Layer: 0
+  m_Name: combat music (7)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1501400072
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1501400071}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 694795700}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1501400073
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1501400071}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fafee620d2b721a4e89ec64bdd59f2fe, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  type: Music
+  clip: {fileID: 8300000, guid: 4769d1c1722781c45bf2bab639e597bc, type: 3}
+  loop: 1
+  ongoing: 0
+  mute: 0
+  volume: 1
+  volume_modifier: 1
+  pitch: 1
+  stereo_pan: 0
+  clips:
+  - {fileID: 8300000, guid: 309219cd36a1e0947a720edc96a7affe, type: 3}
+  - {fileID: 8300000, guid: 8e17384df187c1d4d9ae22b6f351f9ce, type: 3}
+  - {fileID: 8300000, guid: 196500d704de7404e860bce7ca081ab2, type: 3}
+  - {fileID: 8300000, guid: 42842f49cb869614a9a4fe72ff7c2600, type: 3}
+  - {fileID: 8300000, guid: f19b518bc341c7b499128839c5692dc8, type: 3}
+  - {fileID: 8300000, guid: 24d83de83fd27e04bb1d5865e186744a, type: 3}
+  - {fileID: 8300000, guid: d988796f510dd354e929946e402b97b9, type: 3}
+  - {fileID: 8300000, guid: 4769d1c1722781c45bf2bab639e597bc, type: 3}
 --- !u!1001 &1502356328
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -43982,6 +44351,68 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!1 &1506721138
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1506721139}
+  - component: {fileID: 1506721140}
+  m_Layer: 0
+  m_Name: combat music (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1506721139
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1506721138}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 694795700}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1506721140
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1506721138}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fafee620d2b721a4e89ec64bdd59f2fe, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  type: Music
+  clip: {fileID: 8300000, guid: 8e17384df187c1d4d9ae22b6f351f9ce, type: 3}
+  loop: 1
+  ongoing: 0
+  mute: 0
+  volume: 1
+  volume_modifier: 1
+  pitch: 1
+  stereo_pan: 0
+  clips:
+  - {fileID: 8300000, guid: 309219cd36a1e0947a720edc96a7affe, type: 3}
+  - {fileID: 8300000, guid: 8e17384df187c1d4d9ae22b6f351f9ce, type: 3}
+  - {fileID: 8300000, guid: 196500d704de7404e860bce7ca081ab2, type: 3}
+  - {fileID: 8300000, guid: 42842f49cb869614a9a4fe72ff7c2600, type: 3}
+  - {fileID: 8300000, guid: f19b518bc341c7b499128839c5692dc8, type: 3}
+  - {fileID: 8300000, guid: 24d83de83fd27e04bb1d5865e186744a, type: 3}
+  - {fileID: 8300000, guid: d988796f510dd354e929946e402b97b9, type: 3}
+  - {fileID: 8300000, guid: 4769d1c1722781c45bf2bab639e597bc, type: 3}
 --- !u!1 &1507886512
 GameObject:
   m_ObjectHideFlags: 0
@@ -48218,6 +48649,68 @@ MonoBehaviour:
   pitch: 1
   stereo_pan: -0.3
   clips: []
+--- !u!1 &1731390644
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1731390645}
+  - component: {fileID: 1731390646}
+  m_Layer: 0
+  m_Name: combat music (4)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1731390645
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1731390644}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 694795700}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1731390646
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1731390644}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fafee620d2b721a4e89ec64bdd59f2fe, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  type: Music
+  clip: {fileID: 8300000, guid: f19b518bc341c7b499128839c5692dc8, type: 3}
+  loop: 1
+  ongoing: 0
+  mute: 0
+  volume: 1
+  volume_modifier: 1
+  pitch: 1
+  stereo_pan: 0
+  clips:
+  - {fileID: 8300000, guid: 309219cd36a1e0947a720edc96a7affe, type: 3}
+  - {fileID: 8300000, guid: 8e17384df187c1d4d9ae22b6f351f9ce, type: 3}
+  - {fileID: 8300000, guid: 196500d704de7404e860bce7ca081ab2, type: 3}
+  - {fileID: 8300000, guid: 42842f49cb869614a9a4fe72ff7c2600, type: 3}
+  - {fileID: 8300000, guid: f19b518bc341c7b499128839c5692dc8, type: 3}
+  - {fileID: 8300000, guid: 24d83de83fd27e04bb1d5865e186744a, type: 3}
+  - {fileID: 8300000, guid: d988796f510dd354e929946e402b97b9, type: 3}
+  - {fileID: 8300000, guid: 4769d1c1722781c45bf2bab639e597bc, type: 3}
 --- !u!1 &1734062191
 GameObject:
   m_ObjectHideFlags: 0
@@ -61626,16 +62119,14 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1934143680}
-  - component: {fileID: 1934143683}
   - component: {fileID: 1934143682}
-  - component: {fileID: 1934143681}
   m_Layer: 0
-  m_Name: combat music
+  m_Name: combat music (0)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1934143680
 Transform:
   m_ObjectHideFlags: 0
@@ -61644,26 +62135,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1934143679}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 606367768}
+  m_Father: {fileID: 694795700}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1934143681
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1934143679}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3dd58932160c3fb4695a3154954103b1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  battle: 1
 --- !u!114 &1934143682
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -61679,7 +62157,7 @@ MonoBehaviour:
   type: Music
   clip: {fileID: 8300000, guid: 309219cd36a1e0947a720edc96a7affe, type: 3}
   loop: 1
-  ongoing: 1
+  ongoing: 0
   mute: 0
   volume: 1
   volume_modifier: 1
@@ -61694,102 +62172,6 @@ MonoBehaviour:
   - {fileID: 8300000, guid: 24d83de83fd27e04bb1d5865e186744a, type: 3}
   - {fileID: 8300000, guid: d988796f510dd354e929946e402b97b9, type: 3}
   - {fileID: 8300000, guid: 4769d1c1722781c45bf2bab639e597bc, type: 3}
---- !u!82 &1934143683
-AudioSource:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1934143679}
-  m_Enabled: 1
-  serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 0}
-  m_PlayOnAwake: 0
-  m_Volume: 1
-  m_Pitch: 1
-  Loop: 0
-  Mute: 0
-  Spatialize: 0
-  SpatializePostEffects: 0
-  Priority: 128
-  DopplerLevel: 1
-  MinDistance: 1
-  MaxDistance: 500
-  Pan2D: 0
-  rolloffMode: 0
-  BypassEffects: 0
-  BypassListenerEffects: 0
-  BypassReverbZones: 0
-  rolloffCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 1
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    - serializedVersion: 3
-      time: 1
-      value: 0
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  panLevelCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 0
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  spreadCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 0
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  reverbZoneMixCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 1
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
 --- !u!1 &1943056424
 GameObject:
   m_ObjectHideFlags: 0
@@ -64691,6 +65073,68 @@ MonoBehaviour:
   UI: {fileID: 0}
   favourite: {fileID: 0}
   favourite_2: {fileID: 0}
+--- !u!1 &2121521003
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2121521004}
+  - component: {fileID: 2121521005}
+  m_Layer: 0
+  m_Name: combat music (6)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2121521004
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2121521003}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 694795700}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2121521005
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2121521003}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fafee620d2b721a4e89ec64bdd59f2fe, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  type: Music
+  clip: {fileID: 8300000, guid: d988796f510dd354e929946e402b97b9, type: 3}
+  loop: 1
+  ongoing: 0
+  mute: 0
+  volume: 1
+  volume_modifier: 1
+  pitch: 1
+  stereo_pan: 0
+  clips:
+  - {fileID: 8300000, guid: 309219cd36a1e0947a720edc96a7affe, type: 3}
+  - {fileID: 8300000, guid: 8e17384df187c1d4d9ae22b6f351f9ce, type: 3}
+  - {fileID: 8300000, guid: 196500d704de7404e860bce7ca081ab2, type: 3}
+  - {fileID: 8300000, guid: 42842f49cb869614a9a4fe72ff7c2600, type: 3}
+  - {fileID: 8300000, guid: f19b518bc341c7b499128839c5692dc8, type: 3}
+  - {fileID: 8300000, guid: 24d83de83fd27e04bb1d5865e186744a, type: 3}
+  - {fileID: 8300000, guid: d988796f510dd354e929946e402b97b9, type: 3}
+  - {fileID: 8300000, guid: 4769d1c1722781c45bf2bab639e597bc, type: 3}
 --- !u!1 &2129121659
 GameObject:
   m_ObjectHideFlags: 0

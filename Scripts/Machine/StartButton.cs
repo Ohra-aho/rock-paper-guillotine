@@ -131,6 +131,7 @@ public class StartButton : MonoBehaviour
             GameObject ec = GameObject.Find("EnemyHolder");
             ec.GetComponent<EnemyController>().victory = false;
 
+
             if(!museum) GetComponent<SpriteRenderer>().sprite = active;
 			else GetComponent<SpriteRenderer>().sprite = museum_2;
 
@@ -152,6 +153,12 @@ public class StartButton : MonoBehaviour
             DisplayEmptyGearBark();
 
 			MC.GetComponent<StoryController>().achievements_picked = true;
+
+			//Control music
+			/*MusicController battle_music = GameObject.Find("combat music").GetComponent<MusicController>();
+			MusicController idle_music = GameObject.Find("idle music").GetComponent<MusicController>();
+			battle_music.SelectClip();
+			idle_music.SelectClip();*/
 
         } 
     }

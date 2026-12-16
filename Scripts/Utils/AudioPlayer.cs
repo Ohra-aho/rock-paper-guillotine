@@ -69,23 +69,23 @@ public class AudioPlayer : MonoBehaviour
 
     public void StopLoop()
     {
-        GetComponent<AudioSource>().loop = false;
+        if(GetComponent<AudioSource>()) GetComponent<AudioSource>().loop = false;
     }
 
     public void PlayClip()
     {
-        GetComponent<AudioSource>().loop = loop; 
-        GetComponent<AudioSource>().Play();
+        if(GetComponent<AudioSource>()) GetComponent<AudioSource>().loop = loop; 
+        if(GetComponent<AudioSource>()) GetComponent<AudioSource>().Play();
     }
 
     public void PauseClip()
     {
-        GetComponent<AudioSource>().Pause();
+        if(GetComponent<AudioSource>()) GetComponent<AudioSource>().Pause();
     }
 
     public void StopClip()
     {
-        GetComponent<AudioSource>().Stop();
+        if(GetComponent<AudioSource>()) GetComponent<AudioSource>().Stop();
     }
 
 
