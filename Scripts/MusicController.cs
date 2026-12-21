@@ -9,7 +9,7 @@ public class MusicController : MonoBehaviour
 
 	public int region = 1;
 
-	public bool stopped = false;
+	public bool stopped = true;
 
 	AudioPlayer combat_1;
 	AudioPlayer combat_2;
@@ -23,8 +23,19 @@ public class MusicController : MonoBehaviour
 	AudioPlayer boss_2;
 	AudioPlayer boss_3;
 	AudioPlayer boss_4;
+	AudioPlayer radio_1;
+	AudioPlayer radio_2;
 
+	AudioPlayer combat_1_loop;
+	AudioPlayer combat_2_loop;
+	AudioPlayer combat_3_loop;
+	AudioPlayer combat_4_loop;
+	AudioPlayer boss_1_loop;
+	AudioPlayer boss_2_loop;
+	AudioPlayer boss_3_loop;
+	AudioPlayer boss_4_loop;
 
+	MainController.State prev_state;
 
 	void Awake()
 	{
@@ -44,6 +55,19 @@ public class MusicController : MonoBehaviour
 		idle_3 = transform.GetChild(10).GetComponent<AudioPlayer>();
 		idle_4 = transform.GetChild(11).GetComponent<AudioPlayer>();
 
+		radio_1 = transform.GetChild(12).GetComponent<AudioPlayer>();
+		radio_2 = transform.GetChild(13).GetComponent<AudioPlayer>();
+
+		combat_1_loop = transform.GetChild(14).GetComponent<AudioPlayer>();
+		combat_2_loop = transform.GetChild(15).GetComponent<AudioPlayer>();
+		combat_3_loop = transform.GetChild(16).GetComponent<AudioPlayer>();
+		combat_4_loop = transform.GetChild(17).GetComponent<AudioPlayer>();
+
+		boss_1_loop = transform.GetChild(18).GetComponent<AudioPlayer>();
+		boss_2_loop = transform.GetChild(19).GetComponent<AudioPlayer>();
+		boss_3_loop = transform.GetChild(20).GetComponent<AudioPlayer>();
+		boss_4_loop = transform.GetChild(21).GetComponent<AudioPlayer>();
+
 		ControlMusic();
 		//SelectClip();
 	}
@@ -59,56 +83,71 @@ public class MusicController : MonoBehaviour
 		switch(MC.game_state)
 		{
 			case MainController.State.in_battle:
+				if(prev_state != MainController.State.in_battle) radio_1.PlayClip();
 				switch(region)
 				{
 					case 1:
-						combat_1.volume_modifier = 1;
-						boss_1.volume_modifier = 1;
-						idle_1.volume_modifier = 0;
+						//combat_1.volume_modifier = 1;
+						if(!combat_1.GetComponent<AudioSource>().isPlaying) ActivateAudioPlayer(combat_1_loop);
+						if(!boss_1.GetComponent<AudioSource>().isPlaying) ActivateAudioPlayer(boss_1_loop);
+						DeactivateAudioPlayer(idle_1);
 						break;
 					case 2:
-						combat_2.volume_modifier = 1;
-						boss_2.volume_modifier = 1;
-						idle_2.volume_modifier = 0;
+						//combat_2.volume_modifier = 1;
+						if(!combat_2.GetComponent<AudioSource>().isPlaying) ActivateAudioPlayer(combat_2_loop);
+						if(!boss_2.GetComponent<AudioSource>().isPlaying) ActivateAudioPlayer(boss_2_loop);
+						DeactivateAudioPlayer(idle_2);
 						break;
 					case 3:
-						combat_3.volume_modifier = 1;
-						boss_3.volume_modifier = 1;
-						idle_3.volume_modifier = 0;
+						//combat_3.volume_modifier = 1;
+						if(!combat_3.GetComponent<AudioSource>().isPlaying) ActivateAudioPlayer(combat_3_loop);
+						if(!boss_3.GetComponent<AudioSource>().isPlaying) ActivateAudioPlayer(boss_3_loop);
+						DeactivateAudioPlayer(idle_3);
 						break;
 					case 4:
-						combat_4.volume_modifier = 1;
-						boss_4.volume_modifier = 1;
-						idle_4.volume_modifier = 0;
+						//combat_4.volume_modifier = 1;
+						if(!combat_4.GetComponent<AudioSource>().isPlaying) ActivateAudioPlayer(combat_4_loop);
+						if(!boss_4.GetComponent<AudioSource>().isPlaying) ActivateAudioPlayer(boss_4_loop);
+						DeactivateAudioPlayer(idle_4);
 						break;
 				}
 				break;
 			default:
+				if(prev_state == MainController.State.in_battle) radio_2.PlayClip();
 				switch(region)
 				{
 					case 1:
-						combat_1.volume_modifier = 0;
-						boss_1.volume_modifier = 0;
-						idle_1.volume_modifier = 1;
+						DeactivateAudioPlayer(combat_1);
+						DeactivateAudioPlayer(combat_1_loop);
+						DeactivateAudioPlayer(boss_1);
+						DeactivateAudioPlayer(boss_1_loop);
+						ActivateAudioPlayer(idle_1);
 						break;
 					case 2:
-						combat_2.volume_modifier = 0;
-						boss_2.volume_modifier = 0;
-						idle_2.volume_modifier = 1;
+						DeactivateAudioPlayer(combat_2);
+						DeactivateAudioPlayer(combat_2_loop);
+						DeactivateAudioPlayer(boss_2);
+						DeactivateAudioPlayer(boss_2_loop);
+						ActivateAudioPlayer(idle_2);
 						break;
 					case 3:
-						combat_3.volume_modifier = 0;
-						boss_3.volume_modifier = 0;
-						idle_3.volume_modifier = 1;
+						DeactivateAudioPlayer(combat_3);
+						DeactivateAudioPlayer(combat_3_loop);
+						DeactivateAudioPlayer(boss_3);
+						DeactivateAudioPlayer(boss_3_loop);
+						ActivateAudioPlayer(idle_3);
 						break;
 					case 4:
-						combat_4.volume_modifier = 0;
-						boss_4.volume_modifier = 0;
-						idle_4.volume_modifier = 1;
+						DeactivateAudioPlayer(combat_4);
+						DeactivateAudioPlayer(combat_4_loop);
+						DeactivateAudioPlayer(boss_4);
+						DeactivateAudioPlayer(boss_4_loop);
+						ActivateAudioPlayer(idle_4);
 						break;
 				}
 				break;
 		}
+		prev_state = MC.game_state;
 	}
 
 	public void BossVictory()
@@ -135,31 +174,65 @@ public class MusicController : MonoBehaviour
 		switch(region)
 		{
 			case 1:
-				combat_1.ongoing = true;
+				combat_1_loop.ongoing = true;
 				idle_1.ongoing = true;
+				break;
+			case 2:
+				combat_2_loop.ongoing = true;
+				idle_2.ongoing = true;
+				break;
+			case 3:
+				combat_3_loop.ongoing = true;
+				idle_3.ongoing = true;
+				break;
+			case 4:
+				combat_4_loop.ongoing = true;
+				idle_4.ongoing = true;
+				break;
+		}
+		
+	}
+
+	public void StartBasicMusic()
+	{
+		switch(region)
+		{
+			case 1:
 				combat_1.PlayClip();
 				idle_1.PlayClip();
 				break;
 			case 2:
-				combat_2.ongoing = true;
-				idle_2.ongoing = true;
 				combat_2.PlayClip();
 				idle_2.PlayClip();
 				break;
 			case 3:
-				combat_3.ongoing = true;
-				idle_3.ongoing = true;
 				combat_3.PlayClip();
 				idle_3.PlayClip();
 				break;
 			case 4:
-				combat_4.ongoing = true;
-				idle_4.ongoing = true;
 				combat_4.PlayClip();
 				idle_4.PlayClip();
 				break;
 		}
-		
+	}
+
+	public void StartBossMusic()
+	{
+		switch(region)
+		{
+			case 1:
+				boss_1.PlayClip();
+				break;
+			case 2:
+				boss_2.PlayClip();
+				break;
+			case 3:
+				boss_3.PlayClip();
+				break;
+			case 4:
+				boss_4.PlayClip();
+				break;
+		}
 	}
 
 	public void SetToBossBattle()
@@ -176,20 +249,44 @@ public class MusicController : MonoBehaviour
 		{
 			case 1:
 				boss_1.ongoing = true;
-				boss_1.PlayClip();
+				boss_1_loop.ongoing = true;
 				break;
 			case 2:
 				boss_2.ongoing = true;
-				boss_2.PlayClip();
+				boss_2_loop.ongoing = true;
 				break;
 			case 3:
 				boss_3.ongoing = true;
-				boss_3.PlayClip();
+				boss_3_loop.ongoing = true;
 				break;
 			case 4:
 				boss_4.ongoing = true;
-				boss_4.PlayClip();
+				boss_4_loop.ongoing = true;
 				break;
+		}
+	}
+
+	private void ActivateAudioPlayer(AudioPlayer AP)
+	{
+		if(AP.ongoing)
+		{
+			AP.volume_modifier = 1;
+			if(!AP.GetComponent<AudioSource>().isPlaying)
+			{
+				AP.PlayClip();
+			}
+		}
+	}
+
+	private void DeactivateAudioPlayer(AudioPlayer AP)
+	{
+		if(AP.ongoing)
+		{
+			AP.volume_modifier = 0;
+			if(AP.GetComponent<AudioSource>().isPlaying)
+			{
+				//AP.StopClip();
+			}
 		}
 	}
 }

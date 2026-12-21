@@ -155,6 +155,7 @@ public class StartButton : MonoBehaviour
 			MC.GetComponent<StoryController>().achievements_picked = true;
 
 			//Control music
+			GameObject.Find("Music").GetComponent<MusicController>().StartNextRegion();
 			/*MusicController battle_music = GameObject.Find("combat music").GetComponent<MusicController>();
 			MusicController idle_music = GameObject.Find("idle music").GetComponent<MusicController>();
 			battle_music.SelectClip();
