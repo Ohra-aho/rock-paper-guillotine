@@ -22,10 +22,12 @@ public class BossRewardDeck : MonoBehaviour
 		{
 			GetComponent<SpriteRenderer>().sprite = sprites[amount-1];
 			GetComponent<SpriteRenderer>().color = new Color(1,1,1,1);
+			GetComponent<NonUIButton>().OG_color = new Color(1,1,1,1);
 			GetComponent<NonUIButton>().individual_interactable = true;
 		} else
 		{
 			GetComponent<SpriteRenderer>().color = new Color(1,1,1,0);
+			GetComponent<NonUIButton>().OG_color = new Color(1,1,1,0);
 			GetComponent<NonUIButton>().individual_interactable = false;
 		}
 	}

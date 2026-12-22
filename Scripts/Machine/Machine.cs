@@ -27,6 +27,8 @@ public class Machine : MonoBehaviour
     //Look some time if there is better way
     bool reverse = false;
 
+	public MusicController music_controller;
+
     public void FirstTurn()
     {
         if(round_started)
@@ -106,6 +108,7 @@ public class Machine : MonoBehaviour
         {
             MC.GetComponent<MainController>().SetNewState(MainController.State.transition);
         }
+		//music_controller.ControlMusic();
     }
 
     public void ToggleIdle()
@@ -117,6 +120,7 @@ public class Machine : MonoBehaviour
         {
             MC.GetComponent<MainController>().SetNewState(MainController.State.transition);
         }
+		//music_controller.ControlMusic();
     }
 
 	public void SetIdle()

@@ -336,9 +336,13 @@ public class MainController : MonoBehaviour
 
 		if(boss)
 		{
-			MusicController music = GameObject.Find("combat music").GetComponent<MusicController>();
+			MusicController music = GameObject.Find("Music").GetComponent<MusicController>();
 			music.region++;
 			music.BossVictory();
+		} else
+		{
+			MusicController music = GameObject.Find("Music").GetComponent<MusicController>();
+			music.FirstRegionVictory();
 		}
 
         //Achievement checks

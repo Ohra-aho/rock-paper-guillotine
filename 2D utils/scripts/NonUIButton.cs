@@ -13,6 +13,7 @@ public class NonUIButton : MonoBehaviour
     public bool individual_interactable = true;
     private MainController MC;
 	public bool manual = false;
+	public Color OG_color;
 
 	public List<MainController.State> usable_states;
 
@@ -24,6 +25,7 @@ public class NonUIButton : MonoBehaviour
 			individual_interactable = true;
 			MC = GameObject.Find("EventSystem").GetComponent<MainController>();	
 		}
+		OG_color = GetComponent<SpriteRenderer>().color;
     }
 
 	public void Inisiate()
@@ -53,15 +55,18 @@ public class NonUIButton : MonoBehaviour
     {
 		if(usable_states.Contains(MC.game_state) || usable_states.Contains(MainController.State.any))
 		{
-			if (over != null && interactable)
+			if (over != null && interactable && individual_interactable)
 			{
 				over.Invoke();
 				GetComponent<SpriteRenderer>().color = new Color(hoverTint, hoverTint, hoverTint);
 			}
 			else
 			{
-				GetComponent<SpriteRenderer>().color = new Color(1, 1, 1);
+				GetComponent<SpriteRenderer>().color = OG_color;
 			}
+		} else
+		{
+			GetComponent<SpriteRenderer>().color = OG_color;
 		}
     }
 
@@ -69,14 +74,19 @@ public class NonUIButton : MonoBehaviour
     {
 		if(usable_states.Contains(MC.game_state) || usable_states.Contains(MainController.State.any))
 		{
-			if (exit != null)
+			if (exit != null && interactable && individual_interactable)
 			{
 				exit.Invoke();
 				GetComponent<SpriteRenderer>().color = new Color(1, 1, 1);
 			}
-		} else
+			else
+			{
+				GetComponent<SpriteRenderer>().color = OG_color;
+			}
+		} 
+		else
 		{
-			GetComponent<SpriteRenderer>().color = new Color(1, 1, 1);
+			GetComponent<SpriteRenderer>().color = OG_color;
 		}
     }
 }

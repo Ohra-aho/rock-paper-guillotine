@@ -37,6 +37,9 @@ public class MusicController : MonoBehaviour
 
 	MainController.State prev_state;
 
+	bool new_region = true;
+	bool boss_opening = false;
+
 	void Awake()
 	{
 		MC = GameObject.Find("EventSystem").GetComponent<MainController>();
@@ -78,41 +81,75 @@ public class MusicController : MonoBehaviour
         if(!stopped) ControlMusic();
     }
 
-	private void ControlMusic()
+	public void ControlMusic()
 	{
-		switch(MC.game_state)
-		{
-			case MainController.State.in_battle:
+		//if(!stopped)
+		//{
+			if(MC.game_state == MainController.State.in_battle) 
+			{
 				if(prev_state != MainController.State.in_battle) radio_1.PlayClip();
 				switch(region)
 				{
 					case 1:
-						//combat_1.volume_modifier = 1;
+						if(new_region) {
+							ActivateAudioPlayer(combat_1);
+							new_region = false;
+						}
 						if(!combat_1.GetComponent<AudioSource>().isPlaying) ActivateAudioPlayer(combat_1_loop);
+						if(boss_opening)
+						{
+							ActivateAudioPlayer(boss_1);
+							boss_opening = false;
+						}
 						if(!boss_1.GetComponent<AudioSource>().isPlaying) ActivateAudioPlayer(boss_1_loop);
 						DeactivateAudioPlayer(idle_1);
 						break;
 					case 2:
-						//combat_2.volume_modifier = 1;
+						if(new_region) {
+							ActivateAudioPlayer(combat_2);
+							new_region = false;
+						}
 						if(!combat_2.GetComponent<AudioSource>().isPlaying) ActivateAudioPlayer(combat_2_loop);
+						if(boss_opening)
+						{
+							ActivateAudioPlayer(boss_2);
+							boss_opening = false;
+						}
 						if(!boss_2.GetComponent<AudioSource>().isPlaying) ActivateAudioPlayer(boss_2_loop);
 						DeactivateAudioPlayer(idle_2);
 						break;
 					case 3:
-						//combat_3.volume_modifier = 1;
+						if(new_region) {
+							ActivateAudioPlayer(combat_3);
+							new_region = false;
+						}
 						if(!combat_3.GetComponent<AudioSource>().isPlaying) ActivateAudioPlayer(combat_3_loop);
+						if(boss_opening)
+						{
+							ActivateAudioPlayer(boss_3);
+							boss_opening = false;
+						}
 						if(!boss_3.GetComponent<AudioSource>().isPlaying) ActivateAudioPlayer(boss_3_loop);
 						DeactivateAudioPlayer(idle_3);
 						break;
 					case 4:
-						//combat_4.volume_modifier = 1;
+						if(new_region) {
+							ActivateAudioPlayer(combat_4);
+							new_region = false;
+						}
 						if(!combat_4.GetComponent<AudioSource>().isPlaying) ActivateAudioPlayer(combat_4_loop);
+						if(boss_opening)
+						{
+							ActivateAudioPlayer(boss_4);
+							boss_opening = false;
+						}
 						if(!boss_4.GetComponent<AudioSource>().isPlaying) ActivateAudioPlayer(boss_4_loop);
 						DeactivateAudioPlayer(idle_4);
 						break;
 				}
-				break;
-			default:
+			}
+			else
+			{
 				if(prev_state == MainController.State.in_battle) radio_2.PlayClip();
 				switch(region)
 				{
@@ -121,39 +158,64 @@ public class MusicController : MonoBehaviour
 						DeactivateAudioPlayer(combat_1_loop);
 						DeactivateAudioPlayer(boss_1);
 						DeactivateAudioPlayer(boss_1_loop);
-						ActivateAudioPlayer(idle_1);
+						if(!new_region && !boss_opening) ActivateAudioPlayer(idle_1);
 						break;
 					case 2:
 						DeactivateAudioPlayer(combat_2);
 						DeactivateAudioPlayer(combat_2_loop);
 						DeactivateAudioPlayer(boss_2);
 						DeactivateAudioPlayer(boss_2_loop);
-						ActivateAudioPlayer(idle_2);
+						if(!new_region && !boss_opening) ActivateAudioPlayer(idle_2);
 						break;
 					case 3:
 						DeactivateAudioPlayer(combat_3);
 						DeactivateAudioPlayer(combat_3_loop);
 						DeactivateAudioPlayer(boss_3);
 						DeactivateAudioPlayer(boss_3_loop);
-						ActivateAudioPlayer(idle_3);
+						if(!new_region && !boss_opening) ActivateAudioPlayer(idle_3);
 						break;
 					case 4:
 						DeactivateAudioPlayer(combat_4);
 						DeactivateAudioPlayer(combat_4_loop);
 						DeactivateAudioPlayer(boss_4);
 						DeactivateAudioPlayer(boss_4_loop);
-						ActivateAudioPlayer(idle_4);
+						if(!new_region && !boss_opening) ActivateAudioPlayer(idle_4);
 						break;
 				}
-				break;
-		}
-		prev_state = MC.game_state;
+			}
+			prev_state = MC.game_state;	
+		//}
 	}
 
 	public void BossVictory()
 	{
 		SelectClip();
 		stopped = true;
+		new_region = true;
+		boss_opening = false;
+	}
+
+	public void FirstRegionVictory()
+	{
+		switch(region)
+		{
+			case 1:
+				DeactivateAudioPlayer(combat_1);
+				combat_1.StopClip();
+				break;
+			case 2:
+				DeactivateAudioPlayer(combat_2);
+				combat_2.StopClip();
+				break;
+			case 3:
+				DeactivateAudioPlayer(combat_3);
+				combat_3.StopClip();
+				break;
+			case 4:
+				DeactivateAudioPlayer(combat_4);
+				combat_4.StopClip();
+				break;
+		}
 	}
 
 	public void StartNextRegion()
@@ -176,18 +238,30 @@ public class MusicController : MonoBehaviour
 			case 1:
 				combat_1_loop.ongoing = true;
 				idle_1.ongoing = true;
+				if(new_region) {
+					combat_1.ongoing = true; 
+				}
 				break;
 			case 2:
 				combat_2_loop.ongoing = true;
 				idle_2.ongoing = true;
+				if(new_region) {
+					combat_2.ongoing = true; 
+				}
 				break;
 			case 3:
 				combat_3_loop.ongoing = true;
 				idle_3.ongoing = true;
+				if(new_region) {
+					combat_3.ongoing = true; 
+				}
 				break;
 			case 4:
 				combat_4_loop.ongoing = true;
 				idle_4.ongoing = true;
+				if(new_region) {
+					combat_4.ongoing = true; 
+				}
 				break;
 		}
 		
@@ -237,6 +311,7 @@ public class MusicController : MonoBehaviour
 
 	public void SetToBossBattle()
 	{
+		boss_opening = true;
 		for(int i = 0; i < transform.childCount; i++)
 		{
 			transform.GetChild(i).GetComponent<AudioPlayer>().StopClip();

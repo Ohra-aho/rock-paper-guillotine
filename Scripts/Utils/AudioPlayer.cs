@@ -17,6 +17,7 @@ public class AudioPlayer : MonoBehaviour
     SoundSettings settings;
 
 	public List<AudioClip> clips;
+
     
     // Start is called before the first frame update
     void Start()
@@ -74,8 +75,8 @@ public class AudioPlayer : MonoBehaviour
 
     public void PlayClip()
     {
-        if(GetComponent<AudioSource>()) GetComponent<AudioSource>().loop = loop; 
-        if(GetComponent<AudioSource>()) GetComponent<AudioSource>().Play();
+        GetComponent<AudioSource>().loop = loop; 
+        GetComponent<AudioSource>().Play();
     }
 
     public void PauseClip()
