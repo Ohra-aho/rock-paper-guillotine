@@ -13,6 +13,7 @@ public class AudioPlayer : MonoBehaviour
     public float volume_modifier = 1f;
     public float pitch = 1;
     public float stereo_pan;
+	public float fade_timer = 1f;
 
     SoundSettings settings;
 
@@ -23,7 +24,7 @@ public class AudioPlayer : MonoBehaviour
     void Start()
     {
         //Add audio source
-        gameObject.AddComponent<AudioSource>();
+        if(!gameObject.GetComponent<AudioSource>()) gameObject.AddComponent<AudioSource>();
         settings = GameObject.Find("EventSystem").GetComponent<SoundSettings>();
 
         //Set parameters
@@ -89,5 +90,53 @@ public class AudioPlayer : MonoBehaviour
         if(GetComponent<AudioSource>()) GetComponent<AudioSource>().Stop();
     }
 
+	Coroutine fading;
+	IEnumerator FadeOutRoutine()
+	{
+		float time_increments = fade_timer / 10f;
+		float volume_increments = volume_modifier / 10f;
+		while(volume_modifier > 0)
+		{
+			volume_modifier -= volume_increments;			
+			yield return new WaitForSeconds(time_increments);	
+		}
+		if(volume_modifier < 0)
+		{
+			volume_modifier = 0;
+		}
+		yield return true;
+		StopCoroutine(fading);
+	}
 
+	IEnumerator FadeInRoutine(float target_volume)
+	{
+		float time_increments = fade_timer / 10f;
+		float volume_increments = target_volume / 10f;
+	
+		while(volume_modifier < target_volume)
+		{
+			volume_modifier += volume_increments;
+			yield return new WaitForSeconds(time_increments);
+		}
+		if(volume_modifier > target_volume)
+		{
+			volume_modifier = target_volume;
+			yield return true;
+			StopCoroutine(fading);
+		} else if(volume_modifier == target_volume)
+		{
+			yield return true;
+			StopCoroutine(fading);
+		}
+	}
+
+	public void FadeOut()
+	{
+		fading = StartCoroutine(FadeOutRoutine());
+	}
+
+	public void FadeIn(float target_volume)
+	{
+		fading = StartCoroutine(FadeInRoutine(target_volume));
+	}
 }
